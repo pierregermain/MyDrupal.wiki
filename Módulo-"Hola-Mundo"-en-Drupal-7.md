@@ -23,6 +23,7 @@ Vamos a añadir a una liga el típico "Hola Mundo"
   /**
   * Holamundo con código tipo Hola Mundo 
   * Es importante que "holamundo" sea el nombre del package
+  * Implementa hook_help()
   */
   function holamundo_help($path,$arg) {
     if ($path == 'admin') {
