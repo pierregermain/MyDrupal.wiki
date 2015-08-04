@@ -5,7 +5,7 @@ Pasos a seguir:
 1. Crear la carpeta siguiente en nuestra instancia de drupal:
 `sites/all/modules/holamundo`
 
-2. Añadir el fichero `helloworld.info`
+2. Añadir el fichero `holamundo.info`
 
   ```
   name = Hola Mundo
