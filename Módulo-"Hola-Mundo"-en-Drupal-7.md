@@ -17,9 +17,9 @@ Pasos a seguir:
 
 3. Añadir el fichero `holamundo.module`
 
-```
-<?php
-/**
- * Helloworld module contains some tutorial code 
- */
-```
+  ``` 
+  <?php
+  /**
+  * Helloworld module contains some tutorial code 
+  */
+  ```
