@@ -23,7 +23,7 @@ Vamos a añadir a una liga el típico "Hola Mundo"
   /**
   * Holamundo con código tipo Hola Mundo 
   */
-  function example_help($path,$arg) {
+  function holamundo_help($path,$arg) {
     if ($path == 'admin') {
       $output = '<p>' . t('Hola Mundo') . '</p>';
       return $output;
