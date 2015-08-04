@@ -2,8 +2,9 @@
 
 Example: replace `/sites/all/modules` with `/sites/all/modules/contrib`
 
-1. Move the files.
-2. From the DB.
+1. Move the folders from your OS.
+
+2. From the DB udate the following tables:
 
 ```
 UPDATE system SET filename = REPLACE(filename, 'sites/all/modules', 'sites/all/modules/contrib');
