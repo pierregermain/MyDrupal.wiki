@@ -16,10 +16,17 @@ Pasos a seguir:
   ```
 
 3. Añadir el fichero `holamundo.module`
+Vamos a añadir a una liga el típico "Hola Mundo"
 
   ``` 
   <?php
   /**
-  * Helloworld module contains some tutorial code 
+  * Holamundo con código tipo Hola Mundo 
   */
+  function example_help($path,$arg) {
+    if ($path == 'admin/help#example') {
+      $output = '<h3>' . t('Hola Mundo') . '</h3>';
+      return $output;
+    }
+  }
   ```
