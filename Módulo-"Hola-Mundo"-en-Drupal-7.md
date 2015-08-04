@@ -24,11 +24,12 @@ Vamos a añadir a una liga el típico "Hola Mundo"
   * Holamundo con código tipo Hola Mundo 
   */
   function example_help($path,$arg) {
-    if ($path == 'admin/help#example') {
-      $output = '<h3>' . t('Hola Mundo') . '</h3>';
+    if ($path == 'admin') {
+      $output = '<p>' . t('Hola Mundo') . '</p>';
       return $output;
     }
   }
   ```
-4. Habilar el módulo
-5. Ir a la siguiente ruta */admin/help/example*
+4. Habilitar el módulo `drush en holamundo`
+5. Ir a la siguiente ruta */admin*
+6. Verás el string *Hola Mundo*
