@@ -31,4 +31,4 @@ Vamos a añadir a una liga el típico "Hola Mundo"
   }
   ```
 4. Habilar el módulo
-5. Ir a la siguiente ruta ´admin/help/example´
+5. Ir a la siguiente ruta */admin/help/example*
