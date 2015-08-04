@@ -37,4 +37,7 @@ Vamos a añadir a una liga el típico "Hola Mundo"
 5. Ir a la siguiente ruta */admin*
 6. Verás el string *Hola Mundo*
 
+Este Wiki esta basado en el siguiente:
+https://speakerdeck.com/igasi/training-how-begin-drupal-7-modules-development-introduccion
+
   
