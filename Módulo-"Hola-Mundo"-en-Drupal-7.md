@@ -33,6 +33,7 @@ Vamos a añadir a una liga el típico "Hola Mundo"
   }
   ```
 4. Habilitar el módulo `drush en holamundo`
+5. `drush cc all`
 5. Ir a la siguiente ruta */admin*
 6. Verás el string *Hola Mundo*
 
