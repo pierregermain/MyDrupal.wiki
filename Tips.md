@@ -1,4 +1,6 @@
-# Howto replace `/sites/all/modules` with `/sites/all/modules/contrib`
+## Moving modules
+
+Example: replace `/sites/all/modules` with `/sites/all/modules/contrib`
 
 1. Move the files.
 2. From the DB.
