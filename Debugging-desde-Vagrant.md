@@ -31,6 +31,13 @@ xdebug.idekey = "vagrant"
 
 1. Edit configurations (Icono Play)
 
- - Php Remote Debug
- - añadir server (con dominio, no ip)
+ - Seleccionar View > Toolbar para ver el Toolbar
+ - Ahora si, podemos ir a preferencias, una vez dentro buscar "server"
+   - añadir server (con dominio, no ip)
+   - use path mapping:
+      - usar absolute path para el path absolute de vagrant
+
+2. Meter un breakpoint en el IDE.
+
+3. Darle a "listen"
 
