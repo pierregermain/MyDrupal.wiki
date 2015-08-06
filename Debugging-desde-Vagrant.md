@@ -22,3 +22,7 @@ xdebug.remote_connect_back = 1
 xdebug.idekey = "vagrant"
   ```
 
+4. Reiniciar php desde vagrant
+
+
+
