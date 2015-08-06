@@ -43,15 +43,15 @@ xdebug.remote_log="/var/log/xdebug/xdebug.log"
 
 ## Desde PHPStorm
 
-1. Edit configurations (Icono Play)
-
- - Seleccionar View > Toolbar para ver el Toolbar
- - Ahora si, podemos ir a preferencias, una vez dentro buscar "server"
+1. Seleccionar *View > Toolbar* para ver el Toolbar
+ - Ahora si, podemos ir a preferencias, una vez dentro buscar **server**
    - añadir server (con IP y puerto)
-   - use path mapping:
-      - usar absolute path para el path absolute de vagrant
+   - darle a *use path mapping*
+      - añadir el absolute path para el path absolute de vagrant
 
 2. Meter un breakpoint en el IDE.
 
 3. Darle a "listen"
+
+4. Ir en el navegador a la parte donde hayamos puesto el breakpoint para ver que este funcionando
 
