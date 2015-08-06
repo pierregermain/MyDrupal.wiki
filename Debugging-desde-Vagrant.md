@@ -28,7 +28,7 @@ zend_extension="/usr/lib/php5/20090626/xdebug.so"
 xdebug.default_enable = 1
 xdebug.remote_enable = 1
 xdebug.remote_handler=dbgp
-xdebug.remote_host=33.33.33.1
+xdebug.remote_host=33.33.33.1;sería nuestro local
 xdebug.remote_port = 9000
 xdebug.remote_autostart = 1
 xdebug.idekey = "vagrant"
@@ -46,7 +46,7 @@ xdebug.remote_log="/var/log/xdebug/xdebug.log"
 
  - Seleccionar View > Toolbar para ver el Toolbar
  - Ahora si, podemos ir a preferencias, una vez dentro buscar "server"
-   - añadir server (con dominio, no ip)
+   - añadir server (con IP y puerto)
    - use path mapping:
       - usar absolute path para el path absolute de vagrant
 
