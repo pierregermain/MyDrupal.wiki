@@ -49,9 +49,9 @@ xdebug.remote_log="/var/log/xdebug/xdebug.log"
    - darle a *use path mapping*
       - añadir el absolute path para el path absolute de vagrant
 
-2. Meter un breakpoint en el IDE.
+2. Meter un breakpoint por ejemplo en el theme desde el IDE.
 
-3. Darle a "listen"
+3. Darle al botón *listen* desde el IDE.
 
-4. Ir en el navegador a la parte donde hayamos puesto el breakpoint para ver que este funcionando
+4. Recargar la página correspondiente al theme donde este el breakpoint.
 
