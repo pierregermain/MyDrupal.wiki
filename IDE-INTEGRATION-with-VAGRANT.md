@@ -69,3 +69,7 @@ xdebug.remote_log="/var/log/xdebug/xdebug.log"
 - Drupal API
 
 http://knackforge.com/blog/vannia/setting-aptana-studio-3-ide-drupal-development
+
+- Ruble
+
+http://www.hollyit.net/blog/announcing-drupal-7-ruble-aptana-studio-3-0
