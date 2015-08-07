@@ -70,9 +70,12 @@ xdebug.remote_log="/var/log/xdebug/xdebug.log"
 
 http://knackforge.com/blog/vannia/setting-aptana-studio-3-ide-drupal-development
 
-- Ruble Drupal-Bundle-for-Aptana
+- Ruble Drupal-Bundle-for-Aptana:
 
-```
+Hay dos formas de instalarlo. Esta es la forma manual:
+
+  ```
 cd Documents/Aptana\ Rubles/
 git clone clone git@github.com:HollyIT/Drupal-Bundle-for-Aptana.git
-```
+  ```
+
