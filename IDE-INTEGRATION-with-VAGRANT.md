@@ -70,6 +70,9 @@ xdebug.remote_log="/var/log/xdebug/xdebug.log"
 
 http://knackforge.com/blog/vannia/setting-aptana-studio-3-ide-drupal-development
 
-- Ruble
+- Ruble Drupal-Bundle-for-Aptana
 
-http://www.hollyit.net/blog/announcing-drupal-7-ruble-aptana-studio-3-0
+```
+cd Documents/Aptana\ Rubles/
+git clone clone git@github.com:HollyIT/Drupal-Bundle-for-Aptana.git
+```
