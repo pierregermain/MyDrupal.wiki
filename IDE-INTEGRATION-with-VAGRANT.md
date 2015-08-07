@@ -57,4 +57,15 @@ xdebug.remote_log="/var/log/xdebug/xdebug.log"
 
 ## Configuración de Aptana
 
+- Primero ver si los siguientes ficheros se abren con el *Internat PHP Editor*
+  - *.module
+  - *.install
+  - *.theme
 
+- Si no funciona el autocomplete:
+  Bajar y Extraer Drupal en alguna ruta
+  Window->Preferences->Aptana Studio->Editors->PHP->Libraries seleccionar"New user library". Meter el Drupal extraído.
+
+- Drupal API
+
+http://knackforge.com/blog/vannia/setting-aptana-studio-3-ide-drupal-development
