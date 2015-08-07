@@ -41,7 +41,7 @@ xdebug.remote_log="/var/log/xdebug/xdebug.log"
   5. vagrant halt
   6. vagrant up
 
-## Desde PHPStorm
+## Configuración de PHPStorm
 
 1. Seleccionar *View > Toolbar* para ver el Toolbar
  - Ahora si, podemos ir a preferencias, una vez dentro buscar **server**
@@ -54,4 +54,7 @@ xdebug.remote_log="/var/log/xdebug/xdebug.log"
 3. Darle al botón *listen* desde el IDE.
 
 4. Recargar la página correspondiente al theme donde este el breakpoint.
+
+## Configuración de Aptana
+
 
