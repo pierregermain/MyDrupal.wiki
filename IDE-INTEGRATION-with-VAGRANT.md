@@ -36,7 +36,13 @@ xdebug.remote_connect_back = 1
 xdebug.remote_log="/var/log/xdebug/xdebug.log"
   ```
 
-4. Reinciar Php. Si no sabemos hacerlo simplemente ...
+4. Reinciar Php. 
+
+```
+ sudo service apache2 reload
+ sudo service apache2 restart
+```
+Si no sabemos hacerlo simplemente ...
   4. vagrant provision
   5. vagrant halt
   6. vagrant up
