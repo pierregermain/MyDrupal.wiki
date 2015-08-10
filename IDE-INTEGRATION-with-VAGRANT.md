@@ -85,3 +85,5 @@ http://drupal.stackexchange.com/questions/6909/what-php-ide-do-you-use-that-auto
   Window->Preferences->Aptana Studio->Editors->PHP->Libraries seleccionar"New user library". Meter el Drupal extraído.
 
 First, you attach Drupal as a PHP resource for projects (Preferences -> Aptana Studio -> Editors -> PHP -> Libraries). Personally, I keep copies of most of the versions of Drupal on my machine. I then create a resource for each version, as I may be working on sites that aren't always at the latest version. I then configure my project buildpath (Project -> Properties -> PHP Buildpath) to use project specific settings (Libraries tab) and select the version of Drupal I am using. This will give you autocomplete.
+
+## Debugger
