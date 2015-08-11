@@ -23,9 +23,9 @@ Example: replace `/sites/all/modules` with `/sites/all/modules/contrib`
 
 ## Logging with drush
 
-`drush_log('Log an event using drush', 'warning');`
-`drush_set_error('Set an error with drush.');`
-`dt('Translate strings with drush');`
-`drush_print('Print to command line with drush');`
-`drush_print_table($rows, TRUE);` //print a command line table with drush
-`drush_confirm('Are you sure you want to continue?', $indent = 0);` //Add drush confirmation
+`drush_log('Log an event using drush', 'warning');`  
+`drush_set_error('Set an error with drush.');`  
+`dt('Translate strings with drush');`  
+`drush_print('Print to command line with drush');`  
+`drush_print_table($rows, TRUE);` //print a command line table with drush  
+`drush_confirm('Are you sure you want to continue?', $indent = 0);` //Add drush confirmation  
