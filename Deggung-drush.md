@@ -1,0 +1,12 @@
+# Debuggear el instalador de un módulo.
+
+Es práctico usar mensajes del tipo:
+```
+  drush_log('Valor Variable: '.$variable, 'warning');
+```
+
+Instalar e desinstalar de la siguiente forma el módulo:
+```
+clear;drush cc all; drush en -y NOMBRE_MODULO;drush cc all;
+clear;drush cc all; drush pm-disable -y NOMBRE_MODULO;drush pm-uninstall -y NOMBRE_MODULO;
+```
