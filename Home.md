@@ -208,3 +208,6 @@ Copy this in the installer:
 
 http://randyfay.com/node/88
 
+## Wysiwyg
+
+https://www.drupal.org/project/ckeditor
