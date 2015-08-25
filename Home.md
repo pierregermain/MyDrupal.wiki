@@ -148,6 +148,27 @@ drush dl -y shs
 drush en -y shs
 ```
 
+## Define Vocabularies
+
+`dronixBase/admin/structure/taxonomy_manager/voc`
+
+## Video Embed
+
+https://www.drupal.org/project/video_embed_field
+
+## Create CT's
+
+`/admin/structure/types/add`
+
+## Create CT's with features
+
+  Enable Features
+  go to `/admin/structure/features/create
+
+Use `Advanced > Path to Generate feature module: sites/all/modules/features` 
+ ` Advanced > Generate feature`
+
+
 ## Profile Builder
 
 ```
@@ -157,6 +178,12 @@ drush pm-download profiler_builder
 drush pm-enable profiler_builder --yes
 drush generate-distro ProfileName --untar
 
+```
+
+### Installation
+
+```
+/usr/bin/env PHP_OPTIONS="-d sendmail_path=`which true`" drush site-install nameProfile --db-url='mysql://root:root@localhost/nameProyect' --account-name=admin --account-pass=admin --site-name=nameProyect
 ```
 
 ## Custom Theme
