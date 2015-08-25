@@ -203,3 +203,8 @@ Copy this in the installer:
       'cache' => -1,
     ),
 ```
+
+## Multilang
+
+http://randyfay.com/node/88
+
