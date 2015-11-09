@@ -29,3 +29,22 @@ Example: replace `/sites/all/modules` with `/sites/all/modules/contrib`
 `drush_print('Print to command line with drush');`  
 `drush_print_table($rows, TRUE);` //print a command line table with drush  
 `drush_confirm('Are you sure you want to continue?', $indent = 0);` //Add drush confirmation  
+
+## Removing nodes from taxonomy pages
+
+```
+function XXXX_preprocess_page(&$vars, $hook) {
+
+(...)
+
+    //Only for Sections
+    if (!empty($vars['page']['content']['system_main']['term_heading'])) {
+            if ($vars['page']['content']['system_main']['term_heading']['term']['#bundle'] == 'section'){
+              unset($vars['page']['content']['system_main']['nodes']);
+            }
+    }
+
+(...)
+
+}
+```
