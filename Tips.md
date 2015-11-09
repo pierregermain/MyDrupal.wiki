@@ -48,3 +48,30 @@ function XXXX_preprocess_page(&$vars, $hook) {
 
 }
 ```
+
+## Debugging Drupal
+
+#### Debuggear en Drupal sin devel
+
+   print '<pre>';
+   var_dump(get_defined_vars());
+   print'</pre>';
+
+#### Debuggear en Drupal con devel
+
+
+function XXXX_html(&$variables) {
+         //dpm($variables);
+         dpm(get_defined_vars());
+         print ($messages);
+}
+
+### Acceder a variables desde bloques y views
+
+Ejemplo:
+
+```
+  $link = $GLOBALS['base_url'];
+  dpm($link);
+  echo '$link';
+```
