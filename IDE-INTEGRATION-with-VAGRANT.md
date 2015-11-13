@@ -57,7 +57,7 @@ Si no sabemos hacerlo simplemente ...
 
 2. Meter un breakpoint por ejemplo en el theme desde el IDE.
 
-3. Darle al botón *listen* desde el IDE.
+3. Darle al botón *listen* desde el IDE.![Listen Button](https://ixquick-proxy.com/do/spg/show_picture.pl?l=francais&rais=1&oiu=http%3A%2F%2Fi.stack.imgur.com%2FWQKhf.png&sp=98ceedc602a80a0f76d93cf6e71bfdc6)
 
 4. Recargar la página correspondiente al theme donde este el breakpoint.
 
