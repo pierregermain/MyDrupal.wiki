@@ -1,18 +1,19 @@
 # FRASES QUE ME GUSTARON DEL DRUPAL KEYNOTE
 
-- El aburrimiento del Developer: 
+- El *aburrimiento* del Developer: 
 Muchas veces el Developer quiere trabajar en lo más nuevo. La gente simplemente se aburre si siempre usa las mismas herramientas una y otra vez despúes de los años.
 
-- Pasarse a D8 desde ya es un deber si queremos seguir siendo competitivos. Ahora es el momento de gastar dinero en el entrenamiento aunque parezca en primer plano contraproducente.
+- Pasarse a *D8* desde ya es un deber si queremos seguir siendo competitivos. Ahora es el momento de gastar dinero en el entrenamiento aunque parezca en primer plano contraproducente.
 
-- Al ser competitivos es posible atraer también talento que no le importe ganar un poco menos de dinero a cambio de estar usando herramientas de moda.
+- Al ser *competitivos* es posible atraer también talento que no le importe ganar un poco menos de dinero a cambio de estar usando herramientas de moda.
 
 - Es bueno diversificar nuestros equipos para que cada uno tenga sus puntos fuertes.
 
 ---------------------------------------------------------------------------------------------
-# CHARLA: PORQUE LAS GRANDES COMPAÑÍAS FALLAN EN DAR UN SOFTWARE 100% FUNCIONAL? CÓMO GENERAR UN BUEN AMBIENTE DE TECNOLOGÍA.
+# CHARLA: PORQUE LAS GRANDES COMPAÑÍAS FALLAN EN DAR UN SOFTWARE 100% FUNCIONAL? 
+### CÓMO GENERAR UN BUEN AMBIENTE DE TECNOLOGÍA.
 
- - Frase de Alan Curtis, pionero de OOP: La mayoría del SW hoy en día esta realizado sin integridad estructural. Realizado por fuerza bruta por miles de esclavos.
+ - Frase de *Alan Curtis*, pionero de OOP: La mayoría del SW hoy en día esta realizado sin integridad estructural. Realizado por fuerza bruta por miles de esclavos.
 
  - Vamos a imaginarnos una gran empresa de Tecnología: 
     - Tiene presencia en los medios de comunicación
@@ -29,6 +30,7 @@ Muchas veces el Developer quiere trabajar en lo más nuevo. La gente simplemente
     - No hay recursos para usar nuevos Frameworks.
     - Despues de ciertos años te cansas, estas todo el día parcheando fallos
     - Al cabo de unos años la empresa se va a la ruina porque no hay manera de hacer crecer su SW.
+
  - Porque las compañías fallan
     - Por usar Spaghetti Code. No puedes crecer el SW
     - Malos Deadlines y presión sobre el Desarollador.
@@ -39,6 +41,7 @@ Muchas veces el Developer quiere trabajar en lo más nuevo. La gente simplemente
     - No usar Control de Versiones.
     - Mala comunicación (Ejemplo del Columpio).
     - No usar un Método Ágil de desarollo. Hay que tener un sistema para poder meter mejoras día a día.
+
  - Cómo hacer que la compañía sea de mejor calidad:
     - Usar POO
        - Fue inventado hace muchos años y sabemos que funciona bien
@@ -48,6 +51,7 @@ Muchas veces el Developer quiere trabajar en lo más nuevo. La gente simplemente
        - Hay que usar conceptos y reglas sólidas.
        - Facilita usar el código en otros proyectos. Reutilizar código.
        - Ayuda a no hacer código spaguetti.
+
  - Consejos
    - Debes
       - Usar estándares. Documentar
@@ -60,6 +64,7 @@ Muchas veces el Developer quiere trabajar en lo más nuevo. La gente simplemente
       - Poner un límite al sistema. Si no se hace llega un día que ya no se puede hacer crecer. Hay veces que el cliente no sabe lo que quiere entonces poner límites.
       - QA Team para hacer pruebas.(Quality Assurance) 
       - Tener un ambiente de desarrollo. No sirve decir "funciona en local"
+
   - Mantener motivado al Desarrollador y capacitado
       --> Sino baja la productividad
       - Hace que el equipo se mantenga con salud
@@ -78,6 +83,7 @@ Muchas veces el Developer quiere trabajar en lo más nuevo. La gente simplemente
       - De que sirve capacitar al Desarrollador si luego se nos van a ir ? Y que pasa si no lo haces ? Es una arma de dos filos, pero si consigues que se quede tendrás un buen developer. Mejor hacer algo para tu beneficio y no algo que te vaya perjudicar.
       - Platicas cada semana sobre nuevo conocimiento adquirido. esto nos va a unir mucho
       - Un equipo unido puede con lo que sea.
+
  - Cómo ser mejor desarrollador:
    - Antes de cambiarse de empresa hay que autoevaluarse.
    - Que hiciste para mejorar ?
@@ -129,7 +135,6 @@ Muchas veces el Developer quiere trabajar en lo más nuevo. La gente simplemente
 
 ##BENEFICIONS PARA COMPAÑÍAS
  - No sólo que no se te vea el talento
- - 
 
 #### EJEMPLO
 
@@ -156,29 +161,29 @@ OpenXino en cambio lo que hacen es buscar un módulo que ya existe y mejorarlo. 
 ### OTRO PROBLEMA DE DRUPAL
  - No hay talento drupalero
 
-Volvamos al ejemplo, nadie sabe que Xino DIY usa Drupal, por eso los talentos ni saben que existen.
-Cómo no son transparentes tampoco sabes si las personas que trabajan en esas empresas son buenos drupaleros
-No atraen talento porque no te ayudan a mejorar cómo programador
-Es díficil para ellos atraer talentos
+ - Volvamos al ejemplo, nadie sabe que Xino DIY usa Drupal, por eso los talentos ni saben que existen. No tienen *reputación*.Cómo no son transparentes tampoco sabes si las personas que trabajan en esas empresas son buenos drupaleros
+ - No atraen talento porque no te ayudan a mejorar cómo programador
+ - Es difícil para ellos atraer talentos
 
-OpenXino en cambio están todo el rato haciendo meetups, por lo tanto los talentos conocen a eesa empresa, la gente sabe que haces cosas guays, los talentos quieren ser parte de esa empresa, son transparentes, sabemos cómo trabaja esa empresa. Realmente la gente quiere trabajar en esas empresas.
+ - OpenXino en cambio están todo el rato haciendo meetups, por lo tanto los talentos conocen a esa empresa, la gente sabe que haces cosas guays, los talentos quieren ser parte de esa empresa, son transparentes, sabemos cómo trabaja esa empresa. Realmente la gente quiere trabajar en esas empresas.
 
-Hay que abrir el 80% de nuestro código, eso va atraer a los talentos más grandes del mercado. Hay talento, pero atraerlo hay que cambiar nuestra manera de trabajar.
+ - Hay que abrir el 80% de nuestro código, eso va atraer a los talentos más grandes del mercado. Hay talento, pero atraerlo hay que cambiar nuestra manera de trabajar.
 
-Lo primero que se hace si buscas talento, vas a Drupal.org y ves el nick. Pero lo mismo pasa con el talento, el también pueda ir a la empresa y ver su perfil. En drupal vemos cuanto tiempo lleva el talento/empresa en la comunidad.
+ - Lo primero que se hace si buscas talento, vas a Drupal.org y ves el nick. Pero lo mismo pasa con el talento, el también pueda ir a la empresa y ver su perfil. En drupal vemos cuanto tiempo lleva el talento/empresa en la comunidad.
 
-Podemos ver cómo trabaja online ese talento, podemos ver si responde a preguntas, podemos ver si hace preguntas, podemos ver exactamente cómo programa porque podemos ver su código
+ - Podemos ver cómo trabaja online ese talento, podemos ver si responde a preguntas, podemos ver si hace preguntas, podemos ver exactamente cómo programa porque podemos ver su código
 
-DRUPAL no solo es SW:
-Drupal es una comunidad que intenta integrar las mejoras prácticas para trabajar juntos.
+### DRUPAL NO SOLO ES SW:
 
-DIFERENCIARSE DE LA COMPETENCIA
-Tenemos que hacernos ver cómo expertos, eso lo conseguimos contribuyendo
-Hay compañías que tienen empleados que trabajan al 100% del tiempo al Core de Drupal
-Esas compañías reciben propuestas de negocios todos los días por estar posicionado en la comunidad
-Son los developers que hacen que esas compañías vayan a tener mejores ventas
-Puedes venderte cómo Premium porque tienes a los mejores developers.
-Al tener mejores developers puedes hacer las desarollos con mejor calidad y en menor tiempo poor lo que puedes ganar más dinero
+ - Drupal es una comunidad que intenta integrar las mejoras prácticas para trabajar juntos.
+
+### DIFERENCIARSE DE LA COMPETENCIA
+ - Tenemos que hacernos ver cómo expertos, eso lo conseguimos contribuyendo
+ - Hay compañías que tienen empleados que trabajan al 100% del tiempo al Core de Drupal
+ - Esas compañías reciben propuestas de negocios todos los días por estar posicionado en la comunidad
+ - Son los developers que hacen que esas compañías vayan a tener mejores ventas
+ - Puedes venderte cómo Premium porque tienes a los mejores developers.
+ - Al tener mejores developers puedes hacer las desarollos con mejor calidad y en menor tiempo poor lo que puedes ganar más dinero
 
 MEETUPS
  - Tenemos que empezar desde ya a realizar esos meetups para ser el referente de Drupal en Monterrey, y porque no de Mexico y toda America Látina
@@ -195,5 +200,4 @@ TODOS PODEMOS CONTRIBUIR
  - Contribuir con dinero si no puedes ayduar de otra forma
  - Ahora es muy fácil al hacer commit que uses el nombre de la empresa, cliente y programadora
  - www.drupal.org/contribute
-
 
