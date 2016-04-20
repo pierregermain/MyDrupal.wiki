@@ -1,4 +1,4 @@
-## My Drupal Notes
+## My Drupal 7 Notes
 
 ```
 drush site-install minimal --db-url='mysql://root:root@localhost/dronixbasics' --site-name=SiteName --account-name=admin --account-pass=admin
