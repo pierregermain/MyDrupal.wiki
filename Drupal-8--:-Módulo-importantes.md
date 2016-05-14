@@ -2,274 +2,272 @@ En Drupal 8 no hace falta instalar tantos módulos porque en el núcleo ya viene
 
 # Núcleo
 
-*Automated Cron*
+**Automated Cron**
 Provides an automated way to run cron jobs, by executing them at the end of a server response.
 
-*Block*
+**Block**
 Controla el montaje visual de los bloques con los que se construye una página. Los bloques son cajas de contenido que se representan en una zona o región de una página web.
 
-
-*Breakpoint*
+**Breakpoint**
 Gestiona puntos de salto y grupos de puntos de salto para diseños adaptables.
 
-*CKEditor*
+**CKEditor**
 Edición WYSIWYG en los campos de texto enriquecido usando CKEditor.
 
-*Color*
+**Color**
 Permite a los administradores cambiar el esquema de color de los temas compatibles con él..
 
-*Comment*
+**Comment**
 Permite a los usuarios comentar y discutir contenido publicado.
 
-*Configuration Manager*
+**Configuration Manager**
 Permite a los administradores gestionar los cambios de configuración.
 
-*Contact*
+**Contact**
 Habilita el uso de formularios de contacto personal y a nivel sitio.
 
-*Contextual Links*
+**Contextual Links**
 Proporciona enlaces contextuales para ejecutar acciones relacionadas con los elementos de una página.
 
-*Custom Block*
+**Custom Block**
 Permite la creación de bloques personalizados a través del interfaz de usuario.
 
-*Custom Menu Links*
+**Custom Menu Links**
 Permitir a los administradores crear enlaces de menu personalizados.
 
-*Database Logging*
+**Database Logging**
 Anota y registra eventos del sistema en la base de datos.
 
-*Field*
+**Field**
 API para añadir campos a entidades tales como nodos y usuarios.
 
-*Field UI*
+**Field UI**
 Interfaz de usuario para el API de campos.
 
-*Filter*
+**Filter**
 Filtra el contenido preparándolo para presentación.
 
-*Help*
+**Help**
 Administra la presentación de la ayuda en pantalla.
 
-*History*
+**History**
 Registra qué usuario ha leído qué contenido.
 
-*Internal Dynamic Page Cache*
+**Internal Dynamic Page Cache**
 Caches pages for any user, handling dynamic content correctly.
 
-*Internal Page Cache*
+**Internal Page Cache**
 Caches pages for anonymous users. Use when an external page cache is not available.
 
-*Menu UI*
+**Menu UI**
 Permite a los administradores personalizar el menú de navegación del sitio.
 
-*Node*
+**Node**
 Permite que se envíe contenido al sitio y que se despliegue en páginas.
 
-*Path*
+**Path**
 Permitir a los usuarios renombrar las URLs.
 
-*Quick Edit*
+**Quick Edit**
 Edición in situ del contenido.
 
-*RDF*
+**RDF**
 Enriquece su contenido con metadatos para que otros programas (como motores de búsqueda o agregadores) entiendan mejor sus relaciones y atributos.
 
-*Responsive Image*
+**Responsive Image**
 Provides an image formatter and breakpoint mappings to output responsive images using the HTML5 picture tag.
 
-*Search*
+**Search**
 Permite la búsqueda de palabras en todo el sitio.
 
-*Shortcut*
+**Shortcut**
 Permitir a los usuarios gestionar las listas personalizables de enlaces de atajos,
 
-*Statistics*
+**Statistics**
 Registra estadísticas del contenido de su sitio web.
 
-*System*
+**System**
 Gestión de la configuración general del sitio por administradores.
 
-*Taxonomy*
+**Taxonomy**
 Permite la categorización del contenido.
 
-*Text Editor*
+**Text Editor**
 Proporciona un medio para asociar formatos de texto a librerías de edición de texto como los WYSIWIG o las de barras de herramientas.
 
-*Toolbar*
+**Toolbar**
 Proporciona una barra de herramientas que muestra los elementos de menú de administración y los enlaces de otros módulos.
 
-*Tour*
+**Tour**
 Proporciona visitas guiadas.
 
-*Update Manager*
+**Update Manager**
 Comprueba las actualizaciones disponibles y puede instalar módulos y temas de forma segura a través de una interfaz web.
 
-*User*
+**User**
 Administra el registro de usuarios y el sistema de inicio de sesión.
 
-*Views*
+**Views**
 Crear listas y consultas personalizadas de la base de datos.
 
-*Views UI*
+**Views UI**
 Interfaz administrativa para Views
 
 # Administración
 
-*Admin Toolbar*
+**Admin Toolbar**
 Admin Toolbar improve the default Drupal Toolbar,it lets the hover of sub menus.
 
-*Chaos tools*
+**Chaos tools**
 Provides a number of utility and helper APIs for Drupal developers and site builders.
 
 # COMPOSER
 
-*Composer Manager*
+**Composer Manager**
 Allows contributed modules to require external libraries via Composer.
 
 #DISPLAY SUITE
 
-*Display Suite*
+**Display Suite**
 Extend the display options for every entity type.
 
-
-*Display Suite Extras*
+**Display Suite Extras**
 Contains additional features for Display Suite.
 
 #ENTITYQUEUE
 
-*Entityqueue*
+**Entityqueue**
 Allows users to collect entities in arbitrarily ordered lists.
 
 #FIELDS
 
-*Inline Entity Form*
+**Inline Entity Form**
 Provides a widget for inline management (creation, modification, removal) of referenced entities.
 
 #FILTROS
 
-*Entity Embed*
+**Entity Embed**
 Allows entities to be embedded using a text editor.
 
 #LAYOUT
 
-*Layout Plugin*
+**Layout Plugin**
 A registry for layout plugins.
 
 #MENU
 
-*Taxonomy Menu*
+**Taxonomy Menu**
 Embed a taxonomy tree into a menu
 
 #MULTI IDIOMA
 
-*Configuration Translation*
+**Configuration Translation**
 Provee un interfaz de traducción para la configuración.
 
-*Content Translation*
+**Content Translation**
 Permite a los usuarios traducir entidades de contenidos.
 
-*Interface Translation*
+**Interface Translation**
 Traduce la interfaz de usuario.
 
-*Language*
+**Language**
 Permite que los usuarios configuren idiomas y los apliquen al contenido.
 
 # Multimedia
 
-*Entity Browser*
+**Entity Browser**
 Entity browsing and selecting component.
 
-*Entity Browser IEF*
+**Entity Browser IEF**
 Entity browser inline entity form integration.
 
 #OTRO(S)
 
-*Embed*
+**Embed**
 Provides a framework for different types of embeds in text editors.
 
-*Pathauto*
+**Pathauto**
 Provides a mechanism for modules to automatically generate aliases for the content they manage.
 
-*Redirect*
+**Redirect**
 Allows users to redirect from old URLs to new URLs.
 
-*Token*
+**Token**
 Provides a user interface for the Token API and some missing core tokens.
 
-*Toolbar Menu*
+**Toolbar Menu**
 Add your favorite menu (Structure > Menu) in the Drupal Toolbar
 
 #PARAGRAPHS
 
-*Paragraphs*
+**Paragraphs**
 Implements the Paragraphs entity types, Entity Reference selection type and Entity Reference field widget.
 
 #SEARCH
 
-*Core Search Facets*
+**Core Search Facets**
 Facets integration for Core.
 
-*Facets*
+**Facets**
 Faceted search interfaces that can be used on Search API searchers.
 
-*Search API*
+**Search API**
 Provides a generic framework for modules offering search capabilities.
 
-*Solr search*
+**Solr search**
 Offers an implementation of the Search API that uses an Apache Solr server for indexing content.
 
 # Servicios Web
 
-*RESTful Web Services*
+**RESTful Web Services**
 Exponer entidades y otros recursos como una API web RESTful
 
-*Serialization*
+**Serialization**
 Provides a service for (de)serializing data to/from formats such as JSON and XML
 
 #SOUNDCLOUD
 
-*SoundCloud field*
+**SoundCloud field**
 Field for SoundCloud tracks and sets.
 
 #TAXONOMÍA
 
-*Taxonomy access fix*
+**Taxonomy access fix**
 Fixes the crooked access checks for Taxonomy pages
 
 #TIPOS DE CAMPO
 
-*Color Field*
+**Color Field**
 Provides a color field type to store the color value and opacity
 
-*Datetime*
+**Datetime**
 Define elementos de formulario de fecha y hora y un tipo de campo de fecha y hora.
 
-*Entity Reference Revisions*
+**Entity Reference Revisions**
 Adds a Entity Reference field type with revision support.
 
-*File*
+**File**
 Define un tipo de campo de archivo.
 
-*Image*
+**Image**
 Define un tipo de campo de imagen y proporciona herramientas de manipulación de imágenes.
 
-*Link*
+**Link**
 Proporciona un tipo de campo de enlace simple.
 
-*Options*
+**Options**
 Define controles de selección, casillas de selección y botones de opciones para los campos de textos y números.
 
-*Text*
+**Text**
 Define tipos de campo de texto simple.
 
-*Video Embed Field*
+**Video Embed Field**
 A field type for storing videos.
 
 #Vistas
 
-*Views Slideshow*
+**Views Slideshow**
 Provides a View style that displays rows as a jQuery slideshow. This is an API and requires Views Slideshow Cycle or another module that supports the API.
 
-*Views Slideshow Cycle*
+**Views Slideshow Cycle**
 Adds a Rotating slideshow mode to Views Slideshow.
