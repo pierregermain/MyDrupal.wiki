@@ -1,4 +1,4 @@
-En Drupal 8 no hace falta instalar tantos módulos porque en el núcleo ya viene casi todo lo que necesitamos. Aún así aqui una lista de los módulos que hemos usado en el sitio web letras libres:
+En Drupal 8 no hace falta instalar tantos módulos porque en el núcleo ya viene casi todo lo que necesitamos. Aún así aqui una lista de los módulos que hemos usado en el sitio web de [letras libres](www.letraslibres.com):
 
 # Núcleo
 
