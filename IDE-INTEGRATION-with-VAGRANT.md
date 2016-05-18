@@ -50,8 +50,8 @@ Si no sabemos hacerlo simplemente ...
 ## Configuración de PHPStorm
 
 1. Seleccionar *View > Toolbar* para ver el Toolbar
- - Ahora si, podemos ir a preferencias, una vez dentro buscar **server**
-   - añadir server (con IP y puerto)
+ - Ahora si, podemos ir a preferencias/configuración, una vez dentro añadir
+   - un servidor: añadir server (con IP y puerto)
    - darle a *use path mapping*
       - añadir el absolute path para el path absolute de vagrant
 
