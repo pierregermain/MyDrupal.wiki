@@ -10,11 +10,19 @@ Pasos:
 
 2. Ver donde esta el php.ini
 
+Desde página web
+
   ```
 <?php
 phpinfo();
 ?>
   ```
+
+Con la terminal
+
+```
+php --ini
+```
 
 3. Modificar fichero ini. Debe aparecer al final del mismo lo siguiente:
 
