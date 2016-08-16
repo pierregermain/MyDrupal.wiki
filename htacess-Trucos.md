@@ -1,5 +1,3 @@
-Hola Chicos
-
 ### Redireccionar de un /autores/.* a /autor/.*
 
 Meter este código justo después de la línea que dice **RewriteEngine on**
