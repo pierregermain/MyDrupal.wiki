@@ -78,3 +78,11 @@ Ejemplo:
   dpm($link);
   echo '$link';
 ```
+
+# Error
+
+Fatal error: Class 'FeedsPlugin' not found in C:\Users\pierre.betram\Sites\marriott-dev\docroot\sites\default\modules\contrib\feeds\feeds.module on line 1089
+
+Ver
+https://www.drupal.org/project/registry_rebuild
+
