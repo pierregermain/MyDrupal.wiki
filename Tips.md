@@ -79,7 +79,7 @@ Ejemplo:
   echo '$link';
 ```
 
-# Error
+# Errores Comunes
 
 `Fatal error: Class 'FeedsPlugin' not found in C:\Users\pierre.betram\Sites\marriott-dev\docroot\sites\default\modules\contrib\feeds\feeds.module on line 1089`
 
