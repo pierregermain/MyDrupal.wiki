@@ -121,6 +121,11 @@ truncate table cache_views                                     ;
 truncate table cache_views_data;
 ```
 
-  - 2 - Deshabilitar módulo desde la table de módulos desde la DB
+  - 2 - Deshabilitar módulo desde la table de módulos desde la DB`
+```
+UPDATE `system` SET `status` = '0' WHERE `system`.`name` = 'feeds'
+UPDATE `system` SET `status` = '0' WHERE `system`.`name` = 'feeds_tamper'
+```
+
   - 3 - `drush dis feeds -y`
 
