@@ -89,6 +89,38 @@ https://www.drupal.org/project/registry_rebuild
 Pasos manuales
 
   - 1 - Borrar tables de caché desde la DB
+
+```
+truncate table cache;
+truncate table cache_apachesolr                                ;
+truncate table cache_block                                     ;
+truncate table cache_bootstrap                                 ;
+truncate table cache_entity_message                            ;
+truncate table cache_entity_message_type                       ;
+truncate table cache_entity_message_type_category              ;
+truncate table cache_entity_og_membership                      ;
+truncate table cache_entity_og_membership_type                 ;
+truncate table cache_features                                 ;
+truncate table cache_feeds_http                              ;
+truncate table cache_field                                  ;
+truncate table cache_filter                                ;
+truncate table cache_form                                      ;
+truncate table cache_http_request                              ;
+truncate table cache_image                                    ;
+truncate table cache_libraries                                 ;
+truncate table cache_location                                  ;
+truncate table cache_menu                                      ;
+truncate table cache_metatag                                   ;
+truncate table cache_page                                      ;
+truncate table cache_path                                      ;
+truncate table cache_rules                                     ;
+truncate table cache_search_api_solr                           ;
+truncate table cache_token                                     ;
+truncate table cache_update                                    ;
+truncate table cache_views                                     ;
+truncate table cache_views_data;
+```
+
   - 2 - Deshabilitar módulo desde la table de módulos desde la DB
   - 3 - `drush dis feeds -y`
 
