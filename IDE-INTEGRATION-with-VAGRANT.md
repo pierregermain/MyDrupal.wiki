@@ -100,4 +100,21 @@ http://drupal.stackexchange.com/questions/6909/what-php-ide-do-you-use-that-auto
 
 First, you attach Drupal as a PHP resource for projects (Preferences -> Aptana Studio -> Editors -> PHP -> Libraries). Personally, I keep copies of most of the versions of Drupal on my machine. I then create a resource for each version, as I may be working on sites that aren't always at the latest version. I then configure my project buildpath (Project -> Properties -> PHP Buildpath) to use project specific settings (Libraries tab) and select the version of Drupal I am using. This will give you autocomplete.
 
-## Debugger
+## Windows
+
+php.ini
+
+```
+zend_extension="C:\Program Files (x86)\DevDesktop\php5_6\ext\php_opcache.dll"
+zend_extension="C:\Program Files (x86)\DevDesktop\php5_6\ext\php_xdebug-2.3.2-5.6-vc11.dll"
+
+(...)
+
+[Xdebug]
+xdebug.remote_enable=1
+xdebug.remote_port="9000"
+xdebug.profiler_enable=1
+xdebug.profiler_output_dir="C:\temp"
+```
+
+Y configurar el Interprete en la configuración de tu IDE, nada de remote servers.
