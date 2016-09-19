@@ -86,3 +86,9 @@ Ejemplo:
 Ver
 https://www.drupal.org/project/registry_rebuild
 
+Pasos manuales
+
+ 1 - Borrar tables de caché desde la DB
+ 2 - Deshabilitar módulo desde la table de módulos desde la DB
+ 3 - `drush dis feeds -y`
+
