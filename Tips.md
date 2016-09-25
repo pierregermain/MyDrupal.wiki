@@ -128,4 +128,6 @@ UPDATE `system` SET `status` = '0' WHERE `system`.`name` = 'feeds_tamper'
 ```
 
   - 3 - `drush dis feeds -y`
-
+`drush cc drush` y 
+`drush rr` y 
+`drush cc all`
