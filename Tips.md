@@ -97,6 +97,8 @@ WHERE TABLE_NAME LIKE 'cache%'
 AND TABLE_SCHEMA = "nombre-db"
 ```
 
+Este código sólo nos da los truncates que debemos de ejecutar
+
   - 2 - Deshabilitar módulo desde la table de módulos desde la DB`
 ```
 UPDATE `system` SET `status` = '0' WHERE `system`.`name` = 'feeds'
