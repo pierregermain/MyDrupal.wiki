@@ -16,7 +16,7 @@ function bs_callback($form, $form_state){
   // Obtener algún valor actual del Form
   $node = $form_state['node'];
 
-  // Update the data Field Collection of the Property
+  // Update de algun dato (ver funciones de field collection)
   bs_set_algo($node);
 }
 ```
@@ -33,7 +33,7 @@ function bs_form($form, &$form_state, $node, $valor) {
   // by Ajax
   $form['display_section'] = array(
     '#type' => 'checkbox',
-    '#title' => t('Algun titulo'),
+    '#title' => t('Algún título'),
     '#default_value' => $valor,
     '#ajax' => array(
       'callback' => 'bs_callback',
