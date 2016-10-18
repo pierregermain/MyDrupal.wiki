@@ -11,8 +11,8 @@ drupal_bootstrap(DRUPAL_BOOTSTRAP_FULL);
 module_load_include('nombre_del_modululo_a_ser_probado');
 ```
 
-todas las funciones nuevas, anteponerles un namespace nuevo para que no choquen contra otras funciones.
-
+ * todas las funciones nuevas, anteponerles un namespace nuevo para que no choquen contra otras funciones.
+ * poner die en el que vamos a renderizar
 
 # Trabajo con Ajax
 
