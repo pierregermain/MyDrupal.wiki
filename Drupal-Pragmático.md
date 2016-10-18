@@ -1,3 +1,19 @@
+# Hacking Drupal
+
+Con este truco podemos ejecutar drupal sin cargar toda la instancia. En el docroot crear `functions.php`
+
+```
+<?php
+define('DRUPAL_ROOT', getcwd());
+require_once DRUPAL_ROOT . '/includes/bootstrap.inc';
+drupal_bootstrap(DRUPAL_BOOTSTRAP_FULL);
+
+module_load_include('nombre_del_modululo_a_ser_probado');
+```
+
+todas las funciones nuevas, anteponerles un namespace nuevo para que no choquen contra otras funciones.
+
+
 # Trabajo con Ajax
 
 ### Callback
