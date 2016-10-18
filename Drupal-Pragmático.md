@@ -1,3 +1,19 @@
+# Pasar Variables a JS desde Drupal en plan global
+
+### Desde tu php
+
+```
+drupal_add_js(array('nombre-de-mi-array' => array('term_tid' => $term->tid)), 'setting');
+drupal_add_js(array('mnombre-de-mi-array' => array('term_name' => $term->name)), 'setting');
+
+```
+
+### Desde tu JS
+
+```
+Drupal.settings.nombre-de-mi-array.term_name
+```
+
 # Hacking Drupal
 
 Con este truco podemos ejecutar drupal sin cargar toda la instancia. En el docroot crear `functions.php`
