@@ -1,4 +1,30 @@
-# Uso de UUID's
+# Trabajo con Taxonomías
+
+## Obtener Nombre
+```
+/**
+ * Get the taxonomy name
+ */
+function bs_get_taxonomy_name($tid){
+    $term = taxonomy_term_load($tid);
+    $name = $term->name;
+    return array('taxonomy_name' => $name);
+}
+```
+
+# Otras Funciones interesantes
+
+```
+/**
+ * Get the User Email
+ */
+function bs_get_user_mail($uid){
+    $user=user_load($uid);
+    return array('user_email' => $user->mail);
+}
+```
+
+Uso de UUID's
 
 desde `/sites/default/config`
 
