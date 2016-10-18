@@ -1,6 +1,6 @@
 # Trabajo con Taxonomías
 
-## Obtener Nombre
+### Obtener Nombre
 ```
 /**
  * Get the taxonomy name
@@ -14,6 +14,7 @@ function bs_get_taxonomy_name($tid){
 
 # Otras Funciones interesantes
 
+### Mail
 ```
 /**
  * Get the User Email
@@ -24,7 +25,7 @@ function bs_get_user_mail($uid){
 }
 ```
 
-Uso de UUID's
+### Uso de UUID's
 
 desde `/sites/default/config`
 
