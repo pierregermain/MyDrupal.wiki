@@ -1,3 +1,83 @@
+# Trabajo con Ajax
+
+### Callback
+
+Esta es la función que se ejecuta al hacer Ajax
+
+```
+/**
+ * Ajax Callback Function to change the value in DB
+ * @param $form
+ * @param $form_state
+ * @return mixed
+ */
+function bs_callback($form, $form_state){
+
+  // Obtener algún valor actual del Form
+  $node = $form_state['node'];
+
+  // Update the data Field Collection of the Property
+  bs_set_algo($node);
+}
+```
+
+Dicha función es llamada desde nuestro Form
+
+```
+function bs_form($form, &$form_state, $node, $valor) {
+  $form = array();
+
+  $form_state['node'] = $node;
+
+  // We construct the Checkbox Form with the necessary information used later
+  // by Ajax
+  $form['display_section'] = array(
+    '#type' => 'checkbox',
+    '#title' => t('Algun titulo'),
+    '#default_value' => $valor,
+    '#ajax' => array(
+      'callback' => 'bs_callback',
+      'event' => 'change',
+      'progress' => array(
+        'message' => NULL,
+      )
+    )
+  );
+
+  return $form;
+}
+```
+
+### Form Padre
+
+```
+(...)
+
+  // Custom Checkbox used to Enable/Disable Photo Sections
+  $custom_bs = drupal_get_form('bs_form', $node, $valor);
+
+(...) 
+
+      return theme(
+        'nombre_del_theme', array(
+          'filters' => drupal_get_form(...),
+          'bs' => $custom_bs,
+          'view' => $view_preview,
+          'view_wrapper' => ... ,
+        )
+
+```
+
+### Imprimir en el tpl
+
+```
+
+      print render($bs);
+
+```
+
+```
+
 # Trabajo con Field Collection
 
 ## Set de Field Collection
