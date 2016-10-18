@@ -1,13 +1,13 @@
 # Uso de UUID's
 
-`/sites/default/config`
+desde `/sites/default/config`
 
 ```
 $conf['vid_machine_name']['tax1'] = '5d9f1331-f4d3-40c3-9a22-f47711a69a8b';
 $conf['vid_machine_name']['tax2'] = '6d09fcc7-7455-48ad-a186-58b28fd04e16';
 ```
 
-from `hook_init`
+desde `hook_init`
 
 ```
 /**
