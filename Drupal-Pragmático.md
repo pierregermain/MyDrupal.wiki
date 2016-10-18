@@ -76,8 +76,6 @@ function bs_form($form, &$form_state, $node, $valor) {
 
 ```
 
-```
-
 # Trabajo con Field Collection
 
 ## Set de Field Collection
