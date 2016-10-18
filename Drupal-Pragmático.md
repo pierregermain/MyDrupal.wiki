@@ -12,19 +12,6 @@ function bs_get_taxonomy_name($tid){
 }
 ```
 
-# Otras Funciones interesantes
-
-### Mail
-```
-/**
- * Get the User Email
- */
-function bs_get_user_mail($uid){
-    $user=user_load($uid);
-    return array('user_email' => $user->mail);
-}
-```
-
 ### Uso de UUID's
 
 desde `/sites/default/config`
@@ -71,3 +58,18 @@ function mrt_photodashboard_init(){
   }
 }
 ```
+
+# Otras Funciones interesantes
+
+### Mail
+```
+/**
+ * Get the User Email
+ */
+function bs_get_user_mail($uid){
+    $user=user_load($uid);
+    return array('user_email' => $user->mail);
+}
+```
+
+
