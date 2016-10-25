@@ -107,8 +107,8 @@ UPDATE `system` SET `status` = '0' WHERE `system`.`name` = 'feeds_tamper'
 
   - 3 - Ejecutar con drush
 ```
-   drush dis feeds -y;
-   drush cc drush;
-   drush rr;
+   drush dis feeds -y
+   drush cc drush
+   drush rr
    drush cc all
 ```
