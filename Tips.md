@@ -101,11 +101,14 @@ Este código sólo nos da los truncates que debemos de ejecutar
 
   - 2 - Deshabilitar módulo desde la table de módulos desde la DB`
 ```
-UPDATE `system` SET `status` = '0' WHERE `system`.`name` = 'feeds'
+UPDATE `system` SET `status` = '0' WHERE `system`.`name` = 'feeds';
 UPDATE `system` SET `status` = '0' WHERE `system`.`name` = 'feeds_tamper'
 ```
 
-  - 3 - `drush dis feeds -y`
-`drush cc drush` y 
-`drush rr` y 
-`drush cc all`
+  - 3 - Ejecutar con drush
+```
+   drush dis feeds -y;
+   drush cc drush;
+   drush rr;
+   drush cc all
+```
