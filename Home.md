@@ -1,3 +1,4 @@
+
 ## My Drupal 7 Notes
 
 ```
@@ -211,3 +212,11 @@ http://randyfay.com/node/88
 ## Wysiwyg
 
 https://www.drupal.org/project/ckeditor
+
+# Automatización de Testing en Drupal
+
+Simpletest
+https://www.drupal.org/simpletest-tutorial-drupal7  
+PHPUnit
+https://www.drupal.org/phpunit
+
