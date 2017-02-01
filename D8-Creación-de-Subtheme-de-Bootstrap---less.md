@@ -8,7 +8,9 @@ Pasos a seguir:
   1. cambiar el nombre de ciertos ficheros: 
    ```
 cd themes/unesco; rename 's/^THEMENAME/unesco/' THEMENAME.*
+
 cd themes/unesco/config/install;rename 's/^THEMENAME/unesco/' THEMENAME.*
+
 cd themes/unesco/config/schema;rename 's/^THEMENAME/unesco/' THEMENAME.*
    ```
   5. Renombrar `unesco.starterkit.yml` a `unesco.info.yml`
