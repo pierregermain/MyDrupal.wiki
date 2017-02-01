@@ -1,3 +1,5 @@
+Fuente:http://valuebound.com/resources/blog/how-to-build-your-drupal-8-theme-using-bootstrap-less
+
 Pasos a seguir:
 
   1. descargar bootstrap a `themes` en el root de drupal 8
@@ -11,6 +13,24 @@ cd themes/unesco/config/install;rename 's/^THEMENAME/unesco/' THEMENAME.*
 
 cd themes/unesco/config/schema;rename 's/^THEMENAME/unesco/' THEMENAME.*
 ```
+  5. Renombrar `unesco.starterkit.yml` a `unesco.info.yml`
+  6. Modificar unesco.info.yml con la info pertinente (decidir que regiones vamos a tener)
+
+
+
+6. Download Bootstrap Source and upload it to “bling” folder. The source directory is named as bootstrap, which  contains the Source Less, JavaScript, and font files.
+
+7. Next compile the less file which will create the style.css file. On compilation the style.css will be filled up all the Drupal specific overrides, Bootstrap CSS and also your custom css.
+lessc less/style.less > css/style.css
+
+8. Enable your theme from Drupal UI and you should see the base Bootstrap theme in action.
+
+
+
+
+
+
+
 
 
 
