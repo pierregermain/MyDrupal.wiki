@@ -2,7 +2,7 @@ Fuente:http://valuebound.com/resources/blog/how-to-build-your-drupal-8-theme-usi
 
 Pasos a seguir:
 
-  1. descargar bootstrap a `themes` en el root de drupal 8
+  1. descargar [bootstrap](https://www.drupal.org/project/bootstrap) a `themes` en el root de drupal 8
   1. `cd themes; mkdir unesco` (donde unesco es el nombre de nuestro subtheme)
   1. `cd themes; cp -r bootstrap/starterkits/less/* unesco/` (ojo con el asterisco)
   1. cambiar el nombre de ciertos ficheros: 
