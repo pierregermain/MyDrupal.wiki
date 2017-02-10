@@ -2,7 +2,7 @@ Fuente:http://valuebound.com/resources/blog/how-to-build-your-drupal-8-theme-usi
 
 Pasos a seguir:
 
-  1. descargar [bootstrap](https://www.drupal.org/project/bootstrap) a `themes` en el root de drupal 8
+  1. descargar [bootstrap](https://www.drupal.org/project/bootstrap) a `themes` en el root de drupal 8  
    ```
    [themes] ls -la
    total 16K
