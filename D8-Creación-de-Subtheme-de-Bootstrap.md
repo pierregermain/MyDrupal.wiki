@@ -4,12 +4,12 @@ Pasos a seguir:
 
   1. descargar [bootstrap](https://www.drupal.org/project/bootstrap) a `themes` en el root de drupal 8
    ```
-[themes] ls -la
-total 16K
-drwxr-xr-x  3 pierre pierre 4.0K Feb 10 12:12 .
-drwxr-xr-x 10 pierre pierre 4.0K Feb 10 12:08 ..
-drwxr-xr-x 10 pierre pierre 4.0K Nov 29 08:44 bootstrap
--rw-r--r--  1 pierre pierre 1.2K Feb 10 12:05 README.txt
+   [themes] ls -la
+   total 16K
+   drwxr-xr-x  3 pierre pierre 4.0K Feb 10 12:12 .
+   drwxr-xr-x 10 pierre pierre 4.0K Feb 10 12:08 ..
+   drwxr-xr-x 10 pierre pierre 4.0K Nov 29 08:44 bootstrap
+   -rw-r--r--  1 pierre pierre 1.2K Feb 10 12:05 README.txt
    ```
   2. `cd $drupal/themes; mkdir unesco` (donde unesco es el nombre de nuestro subtheme)
   1. `cd $drupal/themes; cp -r bootstrap/starterkits/less/* unesco/` (ojo con el asterisco)
