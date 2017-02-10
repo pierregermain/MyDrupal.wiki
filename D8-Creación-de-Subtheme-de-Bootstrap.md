@@ -28,6 +28,8 @@ Pasos a seguir:
   5. Renombrar `$drupal/themes/unesco/unesco.starterkit.yml` a `unesco.info.yml`
   6. Modificar `$drupal/themes/unesco/unesco.info.yml` con la info pertinente (decidir que regiones vamos a tener)
 
+  7 Obtener los compilados usando CDN: desde la UI ir a `/admin/appearance/settings/unesco`
+
 # Habilitar Less (TODO)
 
 
