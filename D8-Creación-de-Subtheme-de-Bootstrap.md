@@ -14,18 +14,18 @@ drwxr-xr-x 10 pierre pierre 4.0K Nov 29 08:44 bootstrap
 ```
 
 
-  1. `cd themes; mkdir unesco` (donde unesco es el nombre de nuestro subtheme)
-  1. `cd themes; cp -r bootstrap/starterkits/less/* unesco/` (ojo con el asterisco)
+  1. `cd $drupal/themes; mkdir unesco` (donde unesco es el nombre de nuestro subtheme)
+  1. `cd $drupal/themes; cp -r bootstrap/starterkits/less/* unesco/` (ojo con el asterisco)
   1. cambiar el nombre de ciertos ficheros: 
    ```
-cd themes/unesco; rename 's/^THEMENAME/unesco/' THEMENAME.*
+cd $drupal/themes/unesco; rename 's/^THEMENAME/unesco/' THEMENAME.*
 
-cd themes/unesco/config/install;rename 's/^THEMENAME/unesco/' THEMENAME.*
+cd $drupal/themes/unesco/config/install;rename 's/^THEMENAME/unesco/' THEMENAME.*
 
-cd themes/unesco/config/schema;rename 's/^THEMENAME/unesco/' THEMENAME.*
+cd $drupal/themes/unesco/config/schema;rename 's/^THEMENAME/unesco/' THEMENAME.*
    ```
-  5. Renombrar `unesco.starterkit.yml` a `unesco.info.yml`
-  6. Modificar unesco.info.yml con la info pertinente (decidir que regiones vamos a tener)
+  5. Renombrar `$drupal/themes/unesco/unesco.starterkit.yml` a `unesco.info.yml`
+  6. Modificar `$drupal/themes/unesco/unesco.info.yml` con la info pertinente (decidir que regiones vamos a tener)
 
 # Habilitar Less (TODO)
 
