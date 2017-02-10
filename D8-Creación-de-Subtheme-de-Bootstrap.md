@@ -27,6 +27,8 @@ cd themes/unesco/config/schema;rename 's/^THEMENAME/unesco/' THEMENAME.*
   5. Renombrar `unesco.starterkit.yml` a `unesco.info.yml`
   6. Modificar unesco.info.yml con la info pertinente (decidir que regiones vamos a tener)
 
+# Habilitar Less (TODO)
+
 
 
 6. Download Bootstrap Source and upload it to “bling” folder. The source directory is named as bootstrap, which  contains the Source Less, JavaScript, and font files.
