@@ -17,11 +17,13 @@ Pasos a seguir:
   1. `cd $drupal/themes; cp -r bootstrap/starterkits/less/* unesco/` (ojo con el asterisco)
   1. cambiar el nombre de ciertos ficheros: 
 
-Ejecutar `rename 's/^THEMENAME/unesco/' THEMENAME.*` desde
-   ```
+  Ejecutar `rename 's/^THEMENAME/unesco/' THEMENAME.*` desde
+   ``` 
+
 /themes/unesco 
 /themes/unesco/config/install
 /themes/unesco/config/schema
+
    ```
   5. Renombrar `$drupal/themes/unesco/unesco.starterkit.yml` a `unesco.info.yml`
   6. Modificar `$drupal/themes/unesco/unesco.info.yml` con la info pertinente (decidir que regiones vamos a tener)
