@@ -1,4 +1,4 @@
-Fuente:http://valuebound.com/resources/blog/how-to-build-your-drupal-8-theme-using-bootstrap-less
+Para mas info ver este [link](http://valuebound.com/resources/blog/how-to-build-your-drupal-8-theme-using-bootstrap-less)
 
 Pasos a seguir:
 
