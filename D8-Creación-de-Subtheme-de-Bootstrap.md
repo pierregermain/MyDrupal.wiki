@@ -87,6 +87,11 @@ gem install compass
 
 ```
 
+```
+[redopenergy] compass compile
+    write css/style.css
+```
+
 ---
 
 # Less Subtheme
