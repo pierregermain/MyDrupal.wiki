@@ -5,8 +5,10 @@ En Pantheon
 
 En Local
 
-
+Oldshool:
 https://pantheon.io/docs/settings-php/
 
+Con Kalabox basado en docker
+https://pantheon.io/docs/kalabox/
 
  
