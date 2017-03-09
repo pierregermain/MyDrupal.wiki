@@ -1,4 +1,4 @@
-## Sass Subtheme
+# Sass Subtheme
 
  - https://sevaa.com/blog/build-drupal-8-bootstrap-subtheme-sass/  
  - https://drupal-bootstrap.org/api/bootstrap/starterkits%21sass%21README.md/group/sub_theming_sass/8  
@@ -64,19 +64,28 @@ Modificar en el fichero style.scss las instancias siguientes
 
 ```
 
-themes/mitema/sass
+themes/mitema/sass 
 
 
 _default-variables.scss
 _overrides.scss
-_overrides.scss
+
+ó
+
+themes/mitema/assets/sass
+
+dependiendo de cómo lo tengas configurado
+
+
 ```
 
 ### Compilar
 
-(...)
+```
+gem update --system
+gem install compass
 
-
+```
 
 ## Less Subtheme
 
