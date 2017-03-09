@@ -87,7 +87,9 @@ gem install compass
 
 ```
 
-## Less Subtheme
+---
+
+# Less Subtheme
 
 Para mas info ver este [link](http://valuebound.com/resources/blog/how-to-build-your-drupal-8-theme-using-bootstrap-less)
 
@@ -122,12 +124,12 @@ Pasos a seguir:
   7. Obtener los compilados usando CDN: desde la UI ir a `/admin/appearance/settings/unesco`
 
 
-# CDN Subtheme
+### CDN Subtheme
 
 https://drupal-bootstrap.org/api/bootstrap/starterkits%21cdn%21README.md/group/sub_theming_cdn/8
 
 
-# Habilitar Less (TODO)
+### Habilitar Less (TODO)
 
 
 
