@@ -40,6 +40,15 @@ cp -r ~/bootstap-sass/assets .
 mv assets bootstrap
 ```
 
+### Compilar
+
+(...)
+
+### Modificar apariencia :)
+
+`themes/mitema/sass`
+
+
 
 
 ## Less Subtheme
