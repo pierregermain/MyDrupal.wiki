@@ -57,7 +57,7 @@ Renombrar _bootstrap.scss a style.scss
 Modificar en el fichero style.scss las instancias siguientes
 
  - `bootstrap/` a `../../bootstrap/stylesheets/bootstrap/` 
- - `@import "../../bootstrap/stylesheets/bootstrap/variables";` a @import variables
+ - `@import "../../bootstrap/stylesheets/bootstrap/variables";` a `@import "variables"`
 
 
 ### Customizar apariencia :)
