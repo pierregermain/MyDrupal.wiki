@@ -3,29 +3,22 @@
  - https://sevaa.com/blog/build-drupal-8-bootstrap-subtheme-sass/  
  - https://drupal-bootstrap.org/api/bootstrap/starterkits%21sass%21README.md/group/sub_theming_sass/8  
 
-
 ### Creación Subtheme
 
-
  - Tener ya instalado bootstrap para drupal. Copiar carpeta starterkit/sass a /themes/mitema
-
  - Renombrar ficheros:
 
 ```
-
 rename 's/^THEMENAME/mitema/' THEMENAME.*
 
-desde
-
+desde:
 
 mitema/ 
 mitema/config/install
 mitema/config/schema
-
 ```
 
 Además:
-
 ```
 mv mitema.starterkit.yml mitema.info.yml
 vi mitema.info.yml 
@@ -56,6 +49,16 @@ _overrides.scss
 _overrides.scss
 ```
 
+### Más subcarpetas
+
+```
+assets  - Will hold all your new editables
+assets/images   - Will hold the files to be turned into sprites using Compass
+assets/sass   - Will hold all of your custom SCSS files
+bootstrap   - Will carry all of the Bootstrap SASS source
+img   - Will hold your compiled images/sprites
+js   - Carries your compiled JavaScript
+```
 
 ## Less Subtheme
 
