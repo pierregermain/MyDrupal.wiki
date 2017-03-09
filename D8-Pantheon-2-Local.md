@@ -1,14 +1,14 @@
-En Pantheon
+#En Pantheon
 
 1. Modo Mantenimiento
 2. Backup
 
-En Local
+#En Local
 
-Oldshool:
+## Vieja Escuala:
 https://pantheon.io/docs/settings-php/
 
-Con Kalabox basado en docker
+## Con Kalabox basado en docker
 https://pantheon.io/docs/kalabox/
 
  
