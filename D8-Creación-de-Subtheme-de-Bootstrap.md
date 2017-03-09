@@ -1,3 +1,33 @@
+## Sass Subtheme
+
+https://sevaa.com/blog/build-drupal-8-bootstrap-subtheme-sass/
+
+ - Tener ya instalado bootstrap para drupal. Copiar carpeta starterkit/sass a /themes/mitema
+
+ - Renombrar ficheros:
+
+```
+
+rename 's/^THEMENAME/mitema/' THEMENAME.*
+
+desde
+
+
+mitema/ 
+mitema/config/install
+mitema/config/schema
+
+```
+
+Además:
+
+```
+mv mitema.starterkit.yml mitema.info.yml
+vi redopenergy.info.yml 
+```
+
+## Less Subtheme
+
 Para mas info ver este [link](http://valuebound.com/resources/blog/how-to-build-your-drupal-8-theme-using-bootstrap-less)
 
 Pasos a seguir:
@@ -30,11 +60,22 @@ Pasos a seguir:
 
   7. Obtener los compilados usando CDN: desde la UI ir a `/admin/appearance/settings/unesco`
 
+
+# CDN Subtheme
+
+https://drupal-bootstrap.org/api/bootstrap/starterkits%21cdn%21README.md/group/sub_theming_cdn/8
+
+
 # Habilitar Less (TODO)
 
 
 
 6. Download Bootstrap Source and upload it to “bling” folder. The source directory is named as bootstrap, which  contains the Source Less, JavaScript, and font files.
+
+Desde el Template
+```
+composer require twbs/bootstrap
+```
 
 7. Next compile the less file which will create the style.css file. On compilation the style.css will be filled up all the Drupal specific overrides, Bootstrap CSS and also your custom css.
 lessc less/style.less > css/style.css
