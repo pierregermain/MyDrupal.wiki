@@ -1,7 +1,11 @@
 ## Sass Subtheme
 
-https://sevaa.com/blog/build-drupal-8-bootstrap-subtheme-sass/  
-https://drupal-bootstrap.org/api/bootstrap/starterkits%21sass%21README.md/group/sub_theming_sass/8  
+ - https://sevaa.com/blog/build-drupal-8-bootstrap-subtheme-sass/  
+ - https://drupal-bootstrap.org/api/bootstrap/starterkits%21sass%21README.md/group/sub_theming_sass/8  
+
+
+### Creación Subtheme
+
 
  - Tener ya instalado bootstrap para drupal. Copiar carpeta starterkit/sass a /themes/mitema
 
@@ -27,6 +31,16 @@ mv mitema.starterkit.yml mitema.info.yml
 vi redopenergy.info.yml 
 ```
 
+### Meterle el Bootstrap
+
+```
+[~] git clone https://github.com/twbs/bootstrap-sass
+cd webapps/miproyecto/themes/mitema
+cp -r ~/bootstap-sass/assets .
+```
+
+
+```
 ## Less Subtheme
 
 Para mas info ver este [link](http://valuebound.com/resources/blog/how-to-build-your-drupal-8-theme-using-bootstrap-less)
