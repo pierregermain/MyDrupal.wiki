@@ -33,7 +33,7 @@ cp -r ~/bootstap-sass/assets .
 mv assets bootstrap
 ```
 
-### Más subcarpetas
+### Crear carpeta assets
 
 ```
 assets  - Will hold all your new editables
@@ -51,6 +51,13 @@ cd themes/mitema/boostrap/stylesheets
 [stylesheets] mv _bootstrap.scss ../../../../themes/redopenergy/assets/sass/
 [stylesheets] mv bootstrap/_variables.scss ../../../../themes/redopenergy/assets/sass/
 ```
+
+Renombrar _bootstrap.scss a style.scss
+
+Modificar en el fichero style.scss las instancias siguientes
+
+ - “bootstrap/” a “../../bootstrap/stylesheets/bootstrap/” 
+
 
 ### Customizar apariencia :)
 
