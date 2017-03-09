@@ -16,8 +16,8 @@ https://pantheon.io/docs/settings-php/
 
 Más info en:
 
-[pantheon](https://pantheon.io/docs/kalabox/)
-[kalabox](http://pantheon.kalabox.io/en/stable/users/cli/)
-[kalabox - docs](http://docs.kalabox.io/en/stable/users/cli/)
+ - [pantheon](https://pantheon.io/docs/kalabox/)
+ - [kalabox](http://pantheon.kalabox.io/en/stable/users/cli/)
+ - [kalabox - docs](http://docs.kalabox.io/en/stable/users/cli/)
 
  
