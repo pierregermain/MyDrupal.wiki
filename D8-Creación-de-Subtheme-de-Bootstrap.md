@@ -33,8 +33,6 @@ cp -r ~/bootstap-sass/assets .
 mv assets bootstrap
 ```
 
-
-
 ### Más subcarpetas
 
 ```
@@ -46,6 +44,13 @@ img   - Will hold your compiled images/sprites
 js   - Carries your compiled JavaScript
 ```
 
+mover estos ficheros
+
+```
+cd themes/mitema/boostrap/stylesheets
+[stylesheets] mv _bootstrap.scss ../../../../themes/redopenergy/assets/sass/
+[stylesheets] mv bootstrap/_variables.scss ../../../../themes/redopenergy/assets/sass/
+```
 
 ### Customizar apariencia :)
 
