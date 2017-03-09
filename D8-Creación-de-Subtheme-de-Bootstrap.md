@@ -40,7 +40,7 @@ cp -r ~/bootstap-sass/assets .
 ```
 
 
-```
+
 ## Less Subtheme
 
 Para mas info ver este [link](http://valuebound.com/resources/blog/how-to-build-your-drupal-8-theme-using-bootstrap-less)
