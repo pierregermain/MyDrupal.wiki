@@ -46,9 +46,15 @@ mv assets bootstrap
 
 ### Modificar apariencia :)
 
-`themes/mitema/sass`
+```
+
+themes/mitema/sass
 
 
+_default-variables.scss
+_overrides.scss
+_overrides.scss
+```
 
 
 ## Less Subtheme
