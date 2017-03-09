@@ -92,6 +92,11 @@ gem install compass
     write css/style.css
 ```
 
+### Activar CDN
+
+### Limpiar cachés
+
+
 ---
 
 # Less Subtheme
