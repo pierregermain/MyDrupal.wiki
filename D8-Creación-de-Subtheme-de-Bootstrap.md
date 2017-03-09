@@ -28,7 +28,7 @@ Además:
 
 ```
 mv mitema.starterkit.yml mitema.info.yml
-vi redopenergy.info.yml 
+vi mitema.info.yml 
 ```
 
 ### Meterle el Bootstrap
@@ -37,6 +37,7 @@ vi redopenergy.info.yml
 [~] git clone https://github.com/twbs/bootstrap-sass
 cd webapps/miproyecto/themes/mitema
 cp -r ~/bootstap-sass/assets .
+mv assets bootstrap
 ```
 
 
