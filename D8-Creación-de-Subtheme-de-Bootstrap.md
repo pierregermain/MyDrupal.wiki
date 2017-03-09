@@ -33,21 +33,7 @@ cp -r ~/bootstap-sass/assets .
 mv assets bootstrap
 ```
 
-### Compilar
 
-(...)
-
-### Modificar apariencia :)
-
-```
-
-themes/mitema/sass
-
-
-_default-variables.scss
-_overrides.scss
-_overrides.scss
-```
 
 ### Más subcarpetas
 
@@ -59,6 +45,25 @@ bootstrap   - Will carry all of the Bootstrap SASS source
 img   - Will hold your compiled images/sprites
 js   - Carries your compiled JavaScript
 ```
+
+
+### Customizar apariencia :)
+
+```
+
+themes/mitema/sass
+
+
+_default-variables.scss
+_overrides.scss
+_overrides.scss
+```
+
+### Compilar
+
+(...)
+
+
 
 ## Less Subtheme
 
