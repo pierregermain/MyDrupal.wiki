@@ -1,6 +1,7 @@
 ## Sass Subtheme
 
-https://sevaa.com/blog/build-drupal-8-bootstrap-subtheme-sass/
+https://sevaa.com/blog/build-drupal-8-bootstrap-subtheme-sass/  
+https://drupal-bootstrap.org/api/bootstrap/starterkits%21sass%21README.md/group/sub_theming_sass/8  
 
  - Tener ya instalado bootstrap para drupal. Copiar carpeta starterkit/sass a /themes/mitema
 
