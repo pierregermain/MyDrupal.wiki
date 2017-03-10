@@ -3,13 +3,7 @@
 1. Modo Mantenimiento
 2. Backup
 
-#En Local
-
-## Vieja Escuala:
-https://pantheon.io/docs/settings-php/  
-https://pantheon.io/docs/local-development/
-
-## Con [Kalabox](https://github.com/kalabox/kalabox) basado en docker
+#En Local: Con [Kalabox](https://github.com/kalabox/kalabox) basado en docker
 
 1. Kalabox desde el [GUI](http://pantheon.kalabox.io/en/stable/users/gui/)
 2. Si no jala: usa el CLI para ver los errores
@@ -30,5 +24,10 @@ Más info en:
  - [pantheon - kalabox](https://pantheon.io/docs/kalabox/)
  - [kalabox - pantheon](http://pantheon.kalabox.io/en/stable/users/cli/)
  - [kalabox - docs - cli](http://docs.kalabox.io/en/stable/users/cli/)
+
+#En Local: Vieja Escuala
+https://pantheon.io/docs/settings-php/  
+https://pantheon.io/docs/local-development/
+
 
  
