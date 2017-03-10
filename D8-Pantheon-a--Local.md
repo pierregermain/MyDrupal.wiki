@@ -15,6 +15,16 @@ https://pantheon.io/docs/local-development/
 2. Si no jala: usa el CLI para ver los errores
 3. Acuerdate de tener los puertos 80, 443 libres
 
+### Día a Día
+
+```
+cd Kalabox/miproyecto
+kbox list
+kbox restart
+kbox services
+kbox rebuild
+```
+
 Más info en:
 
  - [pantheon - kalabox](https://pantheon.io/docs/kalabox/)
