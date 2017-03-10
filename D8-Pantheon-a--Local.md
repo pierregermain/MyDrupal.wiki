@@ -17,6 +17,9 @@ kbox list
 kbox restart
 kbox services
 kbox rebuild
+kbox drush
+kbox bower
+kbox
 ```
 
 Más info en:
