@@ -2,7 +2,7 @@
 
 1. Instalar composer
 
-Ir a https://getcomposer.org/download/
+  Ir a https://getcomposer.org/download/
 
 2. Instalar drupal-composer
 
