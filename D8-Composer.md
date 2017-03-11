@@ -6,7 +6,7 @@
 
 2. Instalar drupal-composer
 
-Para instalar en `~/webapps/some-dir` hacemos
+  Para instalar en `~/webapps/some-dir` hacemos
 
 ```
 cd webapps;
