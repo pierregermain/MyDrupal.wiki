@@ -19,5 +19,13 @@ composer create-project drupal-composer/drupal-project:8.x-dev some-dir --stabil
 
 Ver https://github.com/hechoendrupal/drupal-console#download-using-drupalcomposer
 
+4. Instalar drupal
+
+```
+cd webapps;
+cd drupal8dev
+drupal site:install
+```
+
 
 
