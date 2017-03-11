@@ -10,6 +10,8 @@ Fecha: 10 de Marzo de 2016
 
 Mañana Curso de D8 en Piso 3 de la Torre 2
 
+---
+
 ## Improving your D8 development workflow
 
 @omers nos recomienda
@@ -21,6 +23,8 @@ Ver:
 
   - http://weknowinc.com/talks/2016/drupal8day/improving-your-drupal-8-development-workflow/#/4
   - https://events.drupal.org/baltimore2017/sessions/improving-your-drupal-8-development-workflow
+
+---
 
 ## Why Drupal
 
@@ -94,6 +98,8 @@ debug: true
 
  - Devel
  - Kint
+
+---
 
 ## Integrar Drupal con una App móvil usando [iconicframework](https://ionicframework.com/)
 
