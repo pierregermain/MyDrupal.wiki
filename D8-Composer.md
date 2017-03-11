@@ -4,6 +4,8 @@
 
   Ver https://getcomposer.org/download/
 
+  Es importante meterlo en `bin`
+
 2. Instalar drupal-composer
 
   Para instalar en `~/webapps/some-dir` hacemos
