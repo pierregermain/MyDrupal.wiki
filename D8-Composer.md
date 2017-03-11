@@ -2,7 +2,7 @@
 
 1. Instalar composer
 
-  Ir a https://getcomposer.org/download/
+  Ver https://getcomposer.org/download/
 
 2. Instalar drupal-composer
 
@@ -14,8 +14,6 @@ composer create-project drupal-composer/drupal-project:8.x-dev some-dir --stabil
 ```
 3. Instalar drupal console con drupal-composer
 
-```
-codigo
-```
+Ver https://github.com/hechoendrupal/drupal-console#download-using-drupalcomposer
 
 
