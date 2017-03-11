@@ -2,6 +2,9 @@
 
 ##Instalación Express de D8 para pruebas con Kalabox
 
+### Primero tener Kalabox instalado
+
+
 ```
 cd ~/Kalabox;
 kbox create drupal8;
