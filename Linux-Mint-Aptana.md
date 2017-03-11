@@ -1,1 +1,0 @@
-https://askubuntu.com/questions/554464/how-do-i-install-aptana-studio-3-in-ubuntu-14-04-lts
