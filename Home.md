@@ -3,14 +3,21 @@
 ##Instalación Express de D8 para pruebas con Kalabox
 
 ```
-cd Kalabox;
+cd ~/Kalabox;
 kbox create drupal8;
-### Le damos nombre al proyecto: myd8
-cd myd8;
-kbox services;
-kbox drush site-install --db-url=mysql://drupal:drupal@myd8.kbox.host:32774/drupal
-
-Installation complete.  User name: admin  User password: YaoEtpmmsW  [ok]
-Congratulations, you installed Drupal! 
 ```
+
+Le damos nombre al proyecto: `d8`
+
+```
+cd d8;
+kbox services;
+```
+
+Mirar bien los parámetros de conexión interna de la db
+
+```
+kbox drush site-install --db-url=mysql://drupal:drupal@d8.kbox.host:32774/database
+```
+
 
