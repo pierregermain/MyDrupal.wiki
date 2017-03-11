@@ -29,7 +29,7 @@ Y ahora a instalar con la siguiente sintaxis:
 
 ```
 kbox drush --help site-install
-kbox drush site-install --db-url=mysql://root:pass@host:port/dbname
+kbox drush site-install --db-url=mysql://user:password@host:port/dbname
 ```
 
 Es decir:
