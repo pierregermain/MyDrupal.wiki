@@ -30,8 +30,8 @@ kbox
 Más info en:
 
  - [Pantheon > Kalabox](https://pantheon.io/docs/kalabox/)
- - [Kalabox - Pantheon](http://pantheon.kalabox.io/en/stable/users/cli/)
- - [Kalabox - Docs - cli](http://docs.kalabox.io/en/stable/users/cli/)
+ - [Kalabox > Pantheon](http://pantheon.kalabox.io/en/stable/users/cli/)
+ - [Kalabox > Docs > cli](http://docs.kalabox.io/en/stable/users/cli/)
 
 # Links Vieja Escuela para hacer deploy de pantheon en local
 
