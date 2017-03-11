@@ -12,7 +12,7 @@ Mañana Curso de D8 en Piso 3 de la Torre 2
 
 ---
 
-## Improving your D8 development workflow
+## Improving your D8 development workflow (Omers)
 
 @omers nos recomienda
 
@@ -26,7 +26,7 @@ Ver:
 
 ---
 
-## Why Drupal
+## Why Drupal (Eduardo)
 
  - [Gartner's Magic Quadrant for WCM](https://www.gartner.com/doc/reprints?id=1-3IR89EH&ct=160929&st=sb)
    - Drupal vs Wordpress
@@ -60,7 +60,7 @@ Ver:
 
 ---
 
-## Theming by Ramiro
+## Theming (Ramiro)
 
  - Desde la UI puedes crear todo el sitio web
 
@@ -101,7 +101,7 @@ debug: true
 
 ---
 
-## Integrar Drupal con una App móvil usando [iconicframework](https://ionicframework.com/)
+## Integrar Drupal con una App móvil usando [iconicframework](https://ionicframework.com/) (Miriam)
 
 ### ionicframework
 
