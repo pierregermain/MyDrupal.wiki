@@ -8,6 +8,7 @@ http://docs.kalabox.io/en/stable/users/install/#installation
 
 ### Y ahora a instalar Drupal 8 con Kalabox
 
+Si no quieres usar la GUI haz esto:
 
 ```
 cd ~/Kalabox;
