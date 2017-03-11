@@ -17,7 +17,7 @@ composer create-project drupal-composer/drupal-project:8.x-dev some-dir --stabil
 ```
 3. Instalar drupal console con drupal-composer
 
-Ver https://github.com/hechoendrupal/drupal-console#download-using-drupalcomposer
+  Ver https://github.com/hechoendrupal/drupal-console#download-using-drupalcomposer
 
 4. Instalar drupal
 
