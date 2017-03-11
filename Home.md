@@ -12,7 +12,6 @@ Le damos nombre al proyecto: `d8`
 ```
 cd d8;
 kbox services;
-
 ```
 Mirar bien los parámetros de conexión de `internal_connection_info`
 
