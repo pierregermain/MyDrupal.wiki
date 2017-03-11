@@ -4,8 +4,8 @@
 
   Ver https://getcomposer.org/download/
 
-  Es importante meterlo en `bin`
-  Es importante poder ejecutar composer haciendo `composer` en vez de composer.phar
+  - Es importante meterlo en `bin`
+  - Es importante poder ejecutar composer haciendo `composer` en vez de composer.phar
 
 2. Instalar drupal-composer
 
