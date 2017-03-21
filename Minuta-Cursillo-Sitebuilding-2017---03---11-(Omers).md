@@ -2,8 +2,6 @@
 
 # Porque Drupal
 
-bla bla bla
-
 # Instalacion de Drupal
 
   - Con la GUI
