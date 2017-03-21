@@ -156,7 +156,7 @@ Podemos filtrar desde la propia URL. Podemos meterle exposed filters, abajo en l
 
 ---
 
-# Taller Drupal Sitebuilding
+# Taller Drupal Sitebuilding by Omers
 
 ## Que es Drupal
 
