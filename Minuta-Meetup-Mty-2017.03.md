@@ -154,4 +154,107 @@ Una vez que le meta *cordoba* ya me la convierte a app de celular.
 
 Podemos filtrar desde la propia URL. Podemos meterle exposed filters, abajo en la vista de la misma hay una opción para ponerle en la url variables.
 
+---
+
+# Taller Drupal Sitebuilding
+
+## Que es Drupal
+
+## Porque Drupal
+
+## Instalacion de Drupal
+
+  - Con la GUI
+  - Con el CLI
+
+## Contribuir a la Consola
+
+  - Me gustaría contribuir con documetnación. Si esta  bien porque sólo somos 4 personas.
+
+## Drupal Console
+
+```
+ drupal site:new
+ drupal site:install
+
+```
+
+## Composer. Pasos:
+
+ - 1 Instalar composer
+ - 2 Instalar drupal console con composer
+ - 3 Instalar Drupal con drupal console
+
+---
+
+## Nos loggeamos a la UI
+
+## Vista de la Interfaz
+
+Vemos las opciones una a una Desde Content hasta Reports
+
+Creamos Contenido prueba
+
+Ahora tenemos edición avanzada de contenido
+ - revisiones
+ - menu link
+ - comentarios
+ - sticky y promoted
+
+Podemos hacer preview, con los view modes. WOW!!!
+
+## Uso de Google Maps con sitebuilding
+
+
+ - Vamos a hacerlo con Menu Link
+
+## Entidades
+
+ - Ahora todo son Entidades.
+ - Es cómo la estructura de la estructura.
+
+## Creación de CT
+
+ - Vemos cada opción
+
+ - Creamos campo
+   - hablamos sobre los yml de configuraciones de drupal
+
+ - Referencia a Vocabulario desde CT
+
+ - Avanzado: Vista de Taxonomias para formulario tipo referencia
+
+```
+Choose the view and display that select the entities that can be referenced.
+Only views with a display of type "Entity Reference" are eligible.
+```
+
+## Display
+
+Display Modes. Dos por defecto
+
+## Estilos de Imágen
+
+Configuracion / Media / Image Style
+
+## Breakpoints
+
+(...)
+
+## Regiones y Bloques
+
+Añadimos un bloque de "who's online" en el sidebar.
+
+ - hacemos un timeline de user de twitter con codigo emebido
+
+https://publish.twitter.com/#
+
+
+ - Creamos un bloque de menus de social media
+
+## Vistas
+
+## Roles
+
+
 
