@@ -4,6 +4,8 @@
 Fecha: 10 de Marzo de 2016
 ```
 
+[Link taller drupal sitebuilding](https://github.com/pierregermain/MyDrupal/wiki/Minuta-Meetup-Mty-2017.03#taller-drupal-sitebuilding-by-omers)
+
  - Los Jueves es mejor hacer los meetups, No hacerlo el mismo día que UX Nights
 
  - Oswaldo responsable de los Meetups, una vez al més en Accenture.
