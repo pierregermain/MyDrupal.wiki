@@ -158,6 +158,10 @@ Podemos filtrar desde la propia URL. Podemos meterle exposed filters, abajo en l
 
 # Taller Drupal Sitebuilding by Omers
 
+```
+Fecha: 11 de Marzo de 2016
+```
+
 ## Que es Drupal
 
 ## Porque Drupal
