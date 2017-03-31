@@ -98,6 +98,8 @@ http_generated_images_path = http_images_path
 output_style = (environment == :production) ? :compressed : :expanded
 
 ```
+
+```
 gem update --system
 gem install compass
 
