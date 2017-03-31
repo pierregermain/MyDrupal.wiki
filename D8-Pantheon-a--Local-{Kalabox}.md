@@ -1,11 +1,11 @@
-#En Pantheon
+# En Pantheon
 
 Hacer lo siguiente desde UI
 
 1. Modo Mantenimiento
 2. Backup
 
-#En Local: Usando [Kalabox](https://github.com/kalabox/kalabox) basado en docker
+# En Local: Usando [Kalabox](https://github.com/kalabox/kalabox) basado en docker
 
 1. Hacer deploy en local con Kalabox desde el [GUI](http://pantheon.kalabox.io/en/stable/users/gui/)
 2. Si no jala el GUI: usa el CLI de Kalabox para ver los errores
