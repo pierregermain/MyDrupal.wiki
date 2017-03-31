@@ -50,8 +50,8 @@ mover estos ficheros
 
 ```
 cd themes/mitema/boostrap/stylesheets
-[stylesheets] mv _bootstrap.scss ../../../../themes/redopenergy/assets/sass/
-[stylesheets] mv bootstrap/_variables.scss ../../../../themes/redopenergy/assets/sass/
+[stylesheets] mv _bootstrap.scss ../../../../themes/mitema/assets/sass/
+[stylesheets] mv bootstrap/_variables.scss ../../../../themes/mitema/assets/sass/
 ```
 
 Renombrar _bootstrap.scss a style.scss
@@ -86,7 +86,7 @@ dependiendo de cómo lo tengas configurado
 Crear fichero `config.rb` en el root del subtheme
 
 ```
-http_path = "/themes/redopenergy"
+http_path = "/themes/mitema"
 css_dir = "css"
 sass_dir = "assets/sass"
 images_dir = "assets/images"
@@ -104,7 +104,7 @@ gem install compass
 ```
 
 ```
-[redopenergy] compass compile
+[mitema] compass compile
     write css/style.css
 ```
 
