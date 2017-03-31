@@ -112,8 +112,17 @@ gem install compass
 
 ### Activar CDN
 
+Desde la UI
+
 ### Limpiar cachés
 
+Desde la UI
+
+### Activar Theme
+
+Desde la UI
+
+Ya deberías tener tu theme activado
 
 ---
 
