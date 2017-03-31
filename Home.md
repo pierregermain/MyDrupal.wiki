@@ -1,6 +1,6 @@
-#MyDrupal Wiki
+# MyDrupal Wiki
 
-##Instalación Express de D8 para pruebas con Kalabox
+## Instalación Express de D8 para pruebas con Kalabox
 
 ### Primero tener Kalabox instalado
 
