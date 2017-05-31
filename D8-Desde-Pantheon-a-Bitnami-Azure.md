@@ -95,7 +95,7 @@ Primero descomprimimos lo que tenemos:
    56  sudo ls -la $HTDOCS/themes
 ```
 
-b3) Dar permisos a las carpetas a las que hemos subido cosas
+#### b3) Dar permisos a las carpetas a las que hemos subido cosas
  
 ``` 
    65  sudo chown -R bitnami:daemon $HTDOCS/modules
