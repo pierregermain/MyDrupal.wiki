@@ -20,16 +20,16 @@ Hacerlo desde la UI. Poner drupal en mantenimiento. Exportar code/files/db
 #### Backup de Bitnami Files
 
 ```
-   68  cd /opt/bitnami/apps/drupal/
-   74  sudo cp -rf htdocs/ ~/Bitnami-Files-Old/
+     cd /opt/bitnami/apps/drupal/
+     sudo cp -rf htdocs/ ~/Bitnami-Files-Old/
 ```
 
 #### Backup de la DB de Bitnami usando el alias de drush
 
 ``` 
-   45  cd Bitnami-Files-Old/
-   52  drush sql-connect
-   48  drush sql-dump > backup_drupal.sql
+     cd Bitnami-Files-Old/
+     drush sql-connect
+     drush sql-dump > backup_drupal.sql
 ```
 
 ## PARTE 2: Upgrade Bitnami
@@ -82,28 +82,28 @@ Primero descomprimimos lo que tenemos:
 #### b1) Importación de Módulos
  
 ```
-   46  cd Pantheon-Files/
-   48  cd code/
-   50  sudo ls -la $HTDOCS/modules
-   52  sudo cp -r modules/* $HTDOCS/modules/
-   53  sudo ls -la $HTDOCS/modules
+     cd Pantheon-Files/
+     cd code/
+     sudo ls -la $HTDOCS/modules
+     sudo cp -r modules/* $HTDOCS/modules/
+     sudo ls -la $HTDOCS/modules
 ```
 
 #### b2) Importación de Themes
  
 ```
-   55  cd Pantheon-Files/code/
-   56  sudo ls -la $HTDOCS/themes
-   57  sudo cp -r themes/* $HTDOCS/themes/
-   56  sudo ls -la $HTDOCS/themes
+     cd Pantheon-Files/code/
+     sudo ls -la $HTDOCS/themes
+     sudo cp -r themes/* $HTDOCS/themes/
+     sudo ls -la $HTDOCS/themes
 ```
 
 #### b3) Dar permisos a las carpetas a las que hemos subido cosas
  
 ``` 
-   65  sudo chown -R bitnami:daemon $HTDOCS/modules
-   66  sudo chown -R bitnami:daemon $HTDOCS/themes
-   67  sudo chown -R bitnami:daemon $HTDOCS/sites/default/files 
+     sudo chown -R bitnami:daemon $HTDOCS/modules
+     sudo chown -R bitnami:daemon $HTDOCS/themes
+     sudo chown -R bitnami:daemon $HTDOCS/sites/default/files 
 ```
 
 #### c) Importación de DB
@@ -111,8 +111,8 @@ Primero descomprimimos lo que tenemos:
 Descomprimimos e Importamos con drush
  
 ```
-   73  gunzip database.sql.gz 
-   83  drush sql-cli < database.sql 
+     gunzip database.sql.gz 
+     drush sql-cli < database.sql 
 ```
 
 No desesperarse, la importación tarda tiempo.
