@@ -11,6 +11,9 @@
 alias drush='sudo drush -r /opt/bitnami/apps/drupal/htdocs' 
 export HTDOCS='/opt/bitnami/apps/drupal/htdocs'
 ```
+### PARTE 0: Export Pantheon
+
+Hacerlo desde la UI. Poner drupal en mantenimiento. Exportar code/files/db
  
 ## PARTE 1: BACKUP BITNAMI
 
