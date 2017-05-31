@@ -119,7 +119,13 @@ No desesperarse, la importación tarda tiempo.
  
  
  
- 
+ ## PARTE 4: Configuración de Drupal/Bitnami
+
+Para quitar el banner de bienvenida
+
+```
+ sudo /opt/bitnami/apps/drupal/bnconfig --disable_banner 1
+```
  
  
 
