@@ -1,0 +1,123 @@
+## Notas Sobre Bitnami:
+
+ - hay git en el servidor de bitnami pero usando sudo.
+ - hay mysql-cli en el servidor de bitnami pero usando sudo.
+ - hay drush pero usando sudo.
+ - No se puede contectar a la db desde local. Parece que son políticas de Azure.
+
+## Aliases/Variables interesantes a crear en `.bashrc`
+
+```
+alias drush='sudo drush -r /opt/bitnami/apps/drupal/htdocs' 
+export HTDOCS='/opt/bitnami/apps/drupal/htdocs'
+```
+ 
+## PARTE 1: BACKUP BITNAMI
+
+#### Backup de Bitnami Files
+
+```
+   68  cd /opt/bitnami/apps/drupal/
+   74  sudo cp -rf htdocs/ ~/Bitnami-Files-Old/
+```
+
+#### Backup de la DB de Bitnami usando el alias de drush
+
+``` 
+   45  cd Bitnami-Files-Old/
+   52  drush sql-connect
+   48  drush sql-dump > backup_drupal.sql
+```
+
+## PARTE 2: Upgrade Bitnami
+
+Al importar tener la misma versión en ambos sistemas. Por ejemplo si necesitamos subir a la versión 8.2.7 haríamos:
+
+```
+drush pm-update drupal-8.2.7
+
+```
+
+## PARTE 3: IMPORTACIÓN A BITNAMI
+
+Debemos tener estos ficheros exportados desde Pantheon a ser importados en Bitnami:
+
+```
+$ pwd
+/home/wwwadm/Pantheon-Files
+$ ls -1
+code.tar
+database.sql.gz
+files.tar.gz
+
+```
+
+## a) Importación de Files
+
+Averiguamos desde `/admin/config/media/file-system` donde están los ficheros. Vemos que el folder es el siguiente `/sites/default/files`
+
+Es decir que tenemos que hacer lo siguiente:
+
+```
+cd ~/Pantheon-Files
+tar -xzvf files.tar.gz 
+sudo ls -la /opt/bitnami/apps/drupal/htdocs/sites/default/files
+sudo cp -r ~/Pantheon-Files/files_dev/* \
+   /opt/bitnami/apps/drupal/htdocs/sites/default/files/  
+sudo ls -la /opt/bitnami/apps/drupal/htdocs/sites/default/files
+```
+   
+## b) Importación de Código
+ 
+Primero descomprimimos lo que tenemos:
+ 
+```
+ tar -xvf code.tar 
+
+```
+
+#### b1) Importación de Módulos
+ 
+```
+   46  cd Pantheon-Files/
+   48  cd code/
+   50  sudo ls -la $HTDOCS/modules
+   52  sudo cp -r modules/* $HTDOCS/modules/
+   53  sudo ls -la $HTDOCS/modules
+```
+
+#### b2) Importación de Themes
+ 
+```
+   55  cd Pantheon-Files/code/
+   56  sudo ls -la $HTDOCS/themes
+   57  sudo cp -r themes/* $HTDOCS/themes/
+   56  sudo ls -la $HTDOCS/themes
+```
+
+b3) Dar permisos a las carpetas a las que hemos subido cosas
+ 
+``` 
+   65  sudo chown -R bitnami:daemon $HTDOCS/modules
+   66  sudo chown -R bitnami:daemon $HTDOCS/themes
+   67  sudo chown -R bitnami:daemon $HTDOCS/sites/default/files 
+```
+
+#### c) Importación de DB
+ 
+Descomprimimos e Importamos con drush
+ 
+```
+   73  gunzip database.sql.gz 
+   83  drush sql-cli < database.sql 
+```
+
+No desesperarse, la importación tarda tiempo.
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
