@@ -54,3 +54,14 @@ kbox push && \
 kbox drush sset system.maintenance_mode 0 && \
 echo "fin proceso"
 ```
+
+### Subida manual a Pantheon
+
+Sólo necesitamos files y db
+
+```
+kbox drush sql-dump > backup.sql
+compress files
+mv backup.sql backup/
+mv archive.tar.gz backup.files.tar.gz
+```
