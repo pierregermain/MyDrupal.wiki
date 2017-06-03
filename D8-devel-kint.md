@@ -1,4 +1,4 @@
 ```
-drush dl devel,libraries
+drush dl devel, libraries
 drush en devel, libraries, kint
 ```
