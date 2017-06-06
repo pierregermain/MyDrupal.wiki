@@ -66,11 +66,11 @@ kbox drush cr all && \
 kbox drush sql-dump > backup.sql && \
 kbox drush sset system.maintenance_mode 2
 ```
-files
+files:
 ```
 compress files
 ```
-mover ficheros
+mover ficheros:
 ```
 mv backup.sql backup/
 mv archive.tar.gz backup.files.tar.gz
