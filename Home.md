@@ -64,7 +64,7 @@ db:
 kbox drush sset system.maintenance_mode 1 && \
 kbox drush cr all && \
 kbox drush sql-dump > backup.sql && \
-kbox drush sset system.maintenance_mode 2
+kbox drush sset system.maintenance_mode 0
 ```
 files:
 ```
