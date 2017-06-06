@@ -59,9 +59,19 @@ echo "fin proceso"
 
 Sólo necesitamos files y db
 
+db:
 ```
-kbox drush sql-dump > backup.sql
+kbox drush sset system.maintenance_mode 1 && \
+kbox drush cr all && \
+kbox drush sql-dump > backup.sql && \
+kbox drush sset system.maintenance_mode 2
+```
+files
+```
 compress files
+```
+mover ficheros
+```
 mv backup.sql backup/
 mv archive.tar.gz backup.files.tar.gz
 ```
