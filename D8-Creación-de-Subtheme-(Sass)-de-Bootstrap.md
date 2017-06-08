@@ -161,17 +161,37 @@ fonts:
 
 ### JS
 
-https://www.youtube.com/watch?v=OvNYg5fOvdA
+Tutorial: https://www.youtube.com/watch?v=OvNYg5fOvdA
 
-Meter en el info:
-
-```
+Meter/añadir en el info:
 
 ```
-
-Meter en el js/custom.js
+libraries:
+  - 'redopenergy/custom-js'
 ```
 
+Meter en el libraries:
+
+```
+custom-js:
+  js:
+    js/custom.js: {}
+  dependencies:
+    - core/jquery
+```
+
+
+Crear js/custom.js
+```
+(function ($) {
+  Drupal.behaviors.redopenergy = {
+    attach: function (context, settings) {
+
+      $("body").html("This is Hello World by JQuery");
+
+    }
+  };
+})(jQuery);
 ```
 
 ---
