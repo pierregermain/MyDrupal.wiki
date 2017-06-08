@@ -166,6 +166,48 @@ Pasos a seguir:
 https://drupal-bootstrap.org/api/bootstrap/starterkits%21cdn%21README.md/group/sub_theming_cdn/8
 
 
+### JS
+
+https://www.youtube.com/watch?v=OvNYg5fOvdA
+
+### Fonts
+
+Para añadir fonts meter lo siguiente en el fichero info del theme
+
+```
+libraries:
+  - 'redopenergy/fonts'
+```
+
+A continuación podemos definir fonts (ejemplo de fonts de google), lo hacemos desde el fichero libraries del theme
+
+```
+  # Roboto Condensed
+  remote: https://github.com/google/roboto
+  version: 2.136
+  license:
+    name: Apache License, Version 2.0
+    url: http://www.apache.org/licenses/LICENSE-2.0
+    gpl-compatible: true
+  # Raleway
+  remote: https://github.com/impallari/Raleway
+  version: 3.001
+  license:
+    name: SIL Open Font License, Version 1.1
+    url: http://scripts.sil.org/OFL
+    gpl-compatible: false
+  css:
+    theme:
+      //fonts.googleapis.com/css?family=Roboto+Condensed: { type: external, minified: false }
+      //fonts.googleapis.com/css?family=Raleway: { type: external, minified: false }
+      css/style.css: {}
+```
+
+
+
+
+---
+
 ### Habilitar Less (TODO)
 
 
