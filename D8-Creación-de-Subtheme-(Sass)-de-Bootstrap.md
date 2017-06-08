@@ -163,70 +163,11 @@ A continuación podemos definir fonts (ejemplo de fonts de google), lo hacemos d
 ```
 
 
-
-
-
 ---
-~~
-# Less Subtheme
-
-Para mas info ver este [link](http://valuebound.com/resources/blog/how-to-build-your-drupal-8-theme-using-bootstrap-less)
-
-Pasos a seguir:
-
-  1. descargar [bootstrap](https://www.drupal.org/project/bootstrap) a `themes` en el root de drupal 8  
-   ```
-
-[themes] ls -la
-   total 16K
-   drwxr-xr-x  3 pierre pierre 4.0K Feb 10 12:12 .
-   drwxr-xr-x 10 pierre pierre 4.0K Feb 10 12:08 ..
-   drwxr-xr-x 10 pierre pierre 4.0K Nov 29 08:44 bootstrap
-   -rw-r--r--  1 pierre pierre 1.2K Feb 10 12:05 README.txt
-
-   ```
-  2. `cd $drupal/themes; mkdir unesco` (donde unesco es el nombre de nuestro subtheme)
-  1. `cd $drupal/themes; cp -r bootstrap/starterkits/less/* unesco/` (ojo con el asterisco)
-  1. cambiar el nombre de ciertos ficheros: 
-
-  Ejecutar `rename 's/^THEMENAME/unesco/' THEMENAME.*` desde
-   ``` 
-
-/themes/unesco 
-/themes/unesco/config/install
-/themes/unesco/config/schema
-
-   ```
-  5. Renombrar `$drupal/themes/unesco/unesco.starterkit.yml` a `unesco.info.yml`
-  6. Modificar `$drupal/themes/unesco/unesco.info.yml` con la info pertinente (decidir que regiones vamos a tener)
-
-  7. Obtener los compilados usando CDN: desde la UI ir a `/admin/appearance/settings/unesco`
-
 
 ### CDN Subtheme
 
 https://drupal-bootstrap.org/api/bootstrap/starterkits%21cdn%21README.md/group/sub_theming_cdn/8
-
-
----
-
-### Habilitar Less (TODO)
-
-
-
-6. Download Bootstrap Source and upload it to “bling” folder. The source directory is named as bootstrap, which  contains the Source Less, JavaScript, and font files.
-
-Desde el Template
-```
-composer require twbs/bootstrap
-```
-
-7. Next compile the less file which will create the style.css file. On compilation the style.css will be filled up all the Drupal specific overrides, Bootstrap CSS and also your custom css.
-lessc less/style.less > css/style.css
-
-8. Enable your theme from Drupal UI and you should see the base Bootstrap theme in action.
-
-
 
 
 
