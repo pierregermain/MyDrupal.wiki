@@ -124,11 +124,6 @@ Desde la UI
 
 Ya deberías tener tu theme activado
 
-
-### JS
-
-https://www.youtube.com/watch?v=OvNYg5fOvdA
-
 ### Fonts
 
 Para añadir fonts meter lo siguiente en el fichero info del theme
@@ -162,6 +157,21 @@ A continuación podemos definir fonts (ejemplo de fonts de google), lo hacemos d
       css/style.css: {}
 ```
 
+
+### JS
+
+https://www.youtube.com/watch?v=OvNYg5fOvdA
+
+Meter en el info:
+
+```
+
+```
+
+Meter en el js/custom.js
+```
+
+```
 
 ---
 
