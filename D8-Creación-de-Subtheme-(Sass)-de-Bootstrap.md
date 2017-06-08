@@ -136,6 +136,7 @@ libraries:
 A continuación podemos definir fonts (ejemplo de fonts de google), lo hacemos desde el fichero libraries del theme
 
 ```
+fonts:
   # Roboto Condensed
   remote: https://github.com/google/roboto
   version: 2.136
