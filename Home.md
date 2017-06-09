@@ -76,7 +76,7 @@ mv backup.sql backup/
 mv archive.tar.gz backup.files.tar.gz
 ```
 
-# Importación Manual
+### Importación Manual db
 
 ```
 kbox drush sql-drop
