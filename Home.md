@@ -79,6 +79,10 @@ mv archive.tar.gz backup.files.tar.gz
 ### Importación Manual db
 
 ```
-kbox drush sql-drop
-kbox drush sql-cli < backup.sql
+kbox drush sset system.maintenance_mode 1 && \
+kbox drush cr all && \
+kbox drush sql-drop && \
+kbox drush sql-cli < backup.sql && \
+kbox drush sset system.maintenance_mode 0 && \
+kbox drush cr all
 ```
