@@ -75,3 +75,10 @@ mover ficheros:
 mv backup.sql backup/
 mv archive.tar.gz backup.files.tar.gz
 ```
+
+# Importación Manual
+
+```
+kbox drush sql-drop
+kbox drush sql-cli < backup.sql
+```
