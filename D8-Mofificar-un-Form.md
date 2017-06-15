@@ -34,6 +34,7 @@ function mymodule_form_alter(&$form, FormStateInterface $form_state, $form_id) {
 
 }
 
+// Submit Form
 function mymodule_node_submit_form($form, FormStateInterface &$form_state) {
 
   if ($form['#attributes']['class'][0] == 'node-nombre-del-ct-edit-form' ||
@@ -45,7 +46,7 @@ function mymodule_node_submit_form($form, FormStateInterface &$form_state) {
 
 }
 
-# Crear un Validate Form
+// Validate Form
 function mymodule_validate_form(&$form, FormStateInterface &$form_state) {
 
   if ($form['#attributes']['class'][0] == 'node-nombre-ct-edit-form' ||
