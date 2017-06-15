@@ -8,4 +8,63 @@ Links:
 
 # Añadir JS a un Form:
 
+Imaginémos que nuestro módulo se llama publication_order
+## Definimos el libraries
 
+```
+publicationjs:
+  version: 1.x
+  js:
+    js/publication.js: {}
+  dependencies:
+    - core/jquery
+    - core/drupalSettings
+```
+
+## Creamos nuestro js/publicationjs
+
+```
+(function ($) {
+  Drupal.behaviors.publication_order = {
+    attach: function (context, settings) {
+
+      console.log( "Hola Mundo" );
+
+    }
+  };
+})(jQuery, Drupal, drupalSettings);
+```
+
+## Modificamos nuestro Form con hook_form_alter
+
+```
+
+<?php
+
+/*
+ * Implements hook_form_alter
+ */
+
+use Drupal\Core\Form\FormStateInterface;
+use Symfony\Components\HttpFoundation\Request;
+
+// TODO usar ENTITY_form_alter
+function publication_order_form_alter(&$form, FormStateInterface $form_state, $form_id) {
+
+  if ($form_id == 'node_publication_form' || 
+      $form_id == 'node_publication_edit_form') {
+    
+    kint('<> publication order > form_alter');
+
+    $form['#attached']['library'][] = 'publication_order/publicationjs';
+    $form['#attached']['drupalSettings']['publication_order']['publicationjs'] ['variable'] = 'value';
+
+    kint($form);
+
+    return $form;
+
+  }
+
+}
+
+```
