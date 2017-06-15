@@ -30,6 +30,10 @@ publicationjs:
 
       console.log( "Hola Mundo" );
 
+      // Valor mandado por el form
+      console.log(drupalSettings.publication_order.publicationjs.variable); // value
+
+
     }
   };
 })(jQuery, Drupal, drupalSettings);
@@ -57,7 +61,9 @@ function publication_order_form_alter(&$form, FormStateInterface $form_state, $f
     kint('<> publication order > form_alter');
 
     $form['#attached']['library'][] = 'publication_order/publicationjs';
-    $form['#attached']['drupalSettings']['publication_order']['publicationjs'] ['variable'] = 'value';
+
+    // Si queremos mandar un valor al JS (Ver en behaviours de drupal cómo recogerlo)
+    // $form['#attached']['drupalSettings']['publication_order']['publicationjs'] ['variable'] = 'value';
 
     kint($form);
 
