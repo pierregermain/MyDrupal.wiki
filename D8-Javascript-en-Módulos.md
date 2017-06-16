@@ -58,6 +58,7 @@ function publication_order_form_alter(&$form, FormStateInterface $form_state, $f
   if ($form_id == 'node_publication_form' || 
       $form_id == 'node_publication_edit_form') {
     
+    // NOTA: Si usas Kint no funcionarán los Ajax Calls
     kint('<> publication order > form_alter');
 
     $form['#attached']['library'][] = 'publication_order/publicationjs';
@@ -66,8 +67,6 @@ function publication_order_form_alter(&$form, FormStateInterface $form_state, $f
     // $form['#attached']['drupalSettings']['publication_order']['publicationjs'] ['variable'] = 'value';
 
     kint($form);
-
-    return $form;
 
   }
 
