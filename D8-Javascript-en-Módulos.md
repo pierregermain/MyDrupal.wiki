@@ -21,24 +21,6 @@ publicationjs:
     - core/drupalSettings
 ```
 
-## Creamos nuestro js/publicationjs
-
-```
-(function ($) {
-  Drupal.behaviors.publication_order = {
-    attach: function (context, settings) {
-
-      console.log( "Hola Mundo" );
-
-      // Valor mandado por el form
-      console.log(drupalSettings.publication_order.publicationjs.variable); // value
-
-
-    }
-  };
-})(jQuery, Drupal, drupalSettings);
-```
-
 ## Modificamos nuestro Form con hook_form_alter
 
 ```
@@ -72,4 +54,22 @@ function publication_order_form_alter(&$form, FormStateInterface $form_state, $f
 
 }
 
+```
+
+## Creamos nuestro js/publicationjs
+
+```
+(function ($) {
+  Drupal.behaviors.publication_order = {
+    attach: function (context, settings) {
+
+      console.log( "Hola Mundo" );
+
+      // Valor mandado por el form
+      console.log(drupalSettings.publication_order.publicationjs.variable); // value
+
+
+    }
+  };
+})(jQuery, Drupal, drupalSettings);
 ```
