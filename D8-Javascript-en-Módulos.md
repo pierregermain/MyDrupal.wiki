@@ -56,7 +56,7 @@ function publication_order_form_alter(&$form, FormStateInterface $form_state, $f
 
 ```
 
-## Creamos nuestro js/publicationjs
+## Creamos nuestro js/publication.js
 
 ```
 (function ($) {
