@@ -55,6 +55,11 @@ Horario: 8 a 10 am
  - Views: Mostrar las que hay. Modificar la principal
    - Image Styles en Views. Mostrar ejemplo con un artículo que tenga una foto grande. 
 
-### APARIENCIA
+# PAUSA
+10 a 10:15
+
+# APARIENCIA
+Horario
+10:15 a 11:30
 
 
