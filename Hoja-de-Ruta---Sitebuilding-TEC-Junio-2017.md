@@ -6,5 +6,5 @@ Horario: 8 a 10 am
  - Deploy D8.
  - Instalación en Inglés (Visit Dev Site)
    - Standard
- - 
+ - Instalar Update Manager
 
