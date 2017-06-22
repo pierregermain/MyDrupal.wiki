@@ -34,6 +34,13 @@ Horario: 8 a 10 am
       - otro con mapa iframe
    - página básica con menú
 
+ - Ver config avanzada de contenido:
+
+   - revisiones
+   - menu link
+   - comentarios
+   - sticky y promoted
+
 #### ESTRUCTURA
  - Block Layout : Ejemplo de Mover el login
    - Custom Blocks
