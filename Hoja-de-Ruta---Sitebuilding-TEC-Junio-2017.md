@@ -27,5 +27,7 @@ Horario: 8 a 10 am
 ### Vista rápida de la interfaz
  - Subimos un contenido rápidamente
    - dos artículos
+      - uno con foto
+      - otro con mapa iframe
    - página básica con menú
 
