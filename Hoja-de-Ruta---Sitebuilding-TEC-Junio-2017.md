@@ -80,10 +80,11 @@ Pausa hasta las 13 AM
 
 # APARIENCIA (13 AM)
 
-Instalar bootstrap.  
-Mostrar cómo se deconfiguraron las regiones. 
-Mostar templates de red openergy. 
-Más info en https://github.com/pierregermain/MyDrupal/wiki/D8-Creaci%C3%B3n-de-Subtheme-(Sass)-de-Bootstrap
+ - Instalar bootstrap.  https://ftp.drupal.org/files/projects/bootstrap-8.x-3.5.tar.gz
+
+ - Mostrar cómo se deconfiguraron las regiones. 
+ - Mostar templates de red openergy. 
+ - Más info en https://github.com/pierregermain/MyDrupal/wiki/D8-Creaci%C3%B3n-de-Subtheme-(Sass)-de-Bootstrap
 
 # ROLES (13:30 AM)
 
