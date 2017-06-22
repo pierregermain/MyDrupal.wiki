@@ -21,3 +21,6 @@ Desde la UI
      https://ftp.drupal.org/files/projects/ctools-8.x-3.0.tar.gz
      https://ftp.drupal.org/files/projects/token-8.x-1.0.tar.gz
 
+Desde Kalabox (drush)
+Desde Drupal Console
+
