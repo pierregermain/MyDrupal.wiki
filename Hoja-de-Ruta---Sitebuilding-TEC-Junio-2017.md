@@ -51,3 +51,4 @@ Horario: 8 a 10 am
  - CT. Mostrar los que ya hay
    - Mostrar Formulario / Display's
  - Menu. Ordenarlo
+ - Tax's: Mostar la lista. VID vs TID
