@@ -2,18 +2,14 @@
 
 Horario: 8 a 10 am
 
-8:00
-
  - Crear cuenta.
  - Deploy D8.
 
-### Instalación Drupal
+### Instalación Drupal (8:30)
  - Instalación en Inglés (Visit Dev Site)
    - Standard
 
-8:30
-
-### Probar instalar Módulos
+### Probar instalar Módulos (9 AM)
 
 1) Desde la UI
 
@@ -24,14 +20,12 @@ Horario: 8 a 10 am
      Dependencias:
      https://ftp.drupal.org/files/projects/ctools-8.x-3.0.tar.gz
      https://ftp.drupal.org/files/projects/token-8.x-1.0.tar.gz
-9:00
 
 2) Desde Kalabox (drush)  : Ejemplo
 3) Desde Drupal Console  : Ejemplo
 
-9:15
 
-### Vista de Opciones de la UI
+### Vista de Opciones de la UI (9:30 AM)
 
 #### CONTENIDO
 
@@ -41,9 +35,7 @@ Horario: 8 a 10 am
       - otro con mapa iframe
    - página básica con menú
 
-9:30
-
- - Ver config avanzada de contenido:
+ - Ver config avanzada de contenido (9:45 AM)
 
    - revisiones
    - menu link
@@ -52,36 +44,47 @@ Horario: 8 a 10 am
 
  - Ver Preview con View Modes
 
-9:40
-
-#### ESTRUCTURA
+#### ESTRUCTURA Primera Parte (10 AM)
  - Block Layout : Ejemplo de Mover el login
    - Custom Blocks
 
-9:50
+ - Comentarios: Mostrar cómo modificar la estructura. (10:15 AM)
 
- - Comentarios: Mostrar cómo modificar la estructura.
+ - Contacto. Meter en Menu (10:20 AM)
 
-9:55
+--- 
+Pausa hasta las 11 AM
+---
 
- - Contacto. Meter en Menu
-
-10
+#### ESTRUCUTA Segunda Parte (11 AM)
 
  - CT. Mostrar los que ya hay
    - Mostrar Formulario / Display's
- - Menu. Ordenarlo
- - Tax's: Mostar la lista. VID vs TID
- - Views: Mostrar las que hay. Modificar la principal
+
+ - Menu. Ordenarlo (11:20 AM)
+
+ - Tax's: Mostar la lista. VID vs TID (11:35 AM)
+   - Crear una nueva vid
+   - Meter la vid en articulo o pagina basica con referencias.
+
+ - Views: Mostrar las que hay. Modificar la principal (12 AM)
+   - Mostrar modos de mostrar los datos: Fields vs View Modes
    - Image Styles en Views. Mostrar ejemplo con un artículo que tenga una foto grande. 
+   - Custom Markups
 
-# PAUSA
-10 a 10:15
+- Views por NID (12:30 AM)
 
-# APARIENCIA
-Horario
-10:15 a 11:30
+--- 
+Pausa hasta las 13 AM
+---
 
-Instalar bootstrap. Mostrar cómo se deconfiguraron las regiones. Mostar templates de red openergy. Más info en https://github.com/pierregermain/MyDrupal/wiki/D8-Creaci%C3%B3n-de-Subtheme-(Sass)-de-Bootstrap
+# APARIENCIA (13 AM)
+
+Instalar bootstrap.  
+Mostrar cómo se deconfiguraron las regiones. 
+Mostar templates de red openergy. 
+Más info en https://github.com/pierregermain/MyDrupal/wiki/D8-Creaci%C3%B3n-de-Subtheme-(Sass)-de-Bootstrap
+
+# REPORTES Y OTROS ASPECTOS
 
 
