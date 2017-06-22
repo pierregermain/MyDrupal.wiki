@@ -2,12 +2,16 @@
 
 Horario: 8 a 10 am
 
+8:00
+
  - Crear cuenta.
  - Deploy D8.
 
 ### Instalación Drupal
  - Instalación en Inglés (Visit Dev Site)
    - Standard
+
+8:30
 
 ### Probar instalar Módulos
 
@@ -20,9 +24,12 @@ Horario: 8 a 10 am
      Dependencias:
      https://ftp.drupal.org/files/projects/ctools-8.x-3.0.tar.gz
      https://ftp.drupal.org/files/projects/token-8.x-1.0.tar.gz
+9:00
 
 2) Desde Kalabox (drush)  : Ejemplo
 3) Desde Drupal Console  : Ejemplo
+
+9:15
 
 ### Vista de Opciones de la UI
 
@@ -34,6 +41,8 @@ Horario: 8 a 10 am
       - otro con mapa iframe
    - página básica con menú
 
+9:30
+
  - Ver config avanzada de contenido:
 
    - revisiones
@@ -43,11 +52,22 @@ Horario: 8 a 10 am
 
  - Ver Preview con View Modes
 
+9:40
+
 #### ESTRUCTURA
  - Block Layout : Ejemplo de Mover el login
    - Custom Blocks
+
+9:50
+
  - Comentarios: Mostrar cómo modificar la estructura.
+
+9:55
+
  - Contacto. Meter en Menu
+
+10
+
  - CT. Mostrar los que ya hay
    - Mostrar Formulario / Display's
  - Menu. Ordenarlo
