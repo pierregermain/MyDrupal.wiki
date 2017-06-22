@@ -95,6 +95,7 @@ Pausa hasta las 13 AM
 # REPORTES Y OTROS (14 AM a 14:15 AM)
 
  - Modulo devel
+ - Habilitar git en pantheon y hacer backup. Instalación de módulos ahora desde local!!!
 
 
 
