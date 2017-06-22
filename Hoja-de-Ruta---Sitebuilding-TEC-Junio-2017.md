@@ -7,5 +7,5 @@ Horario: 8 a 10 am
  - Instalación en Inglés (Visit Dev Site)
    - Standard
  - Instalar Update Manager ... eso habilita instalar módulos
- - Poner Performance en Favoritos
+ - Poner Performance en Favoritos ... borrar cachés!
 
