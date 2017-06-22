@@ -62,6 +62,6 @@ Horario: 8 a 10 am
 Horario
 10:15 a 11:30
 
-Instalar bootstrap. Mostrar cómo se deconfiguraron las regiones. Mostar templates de red openergy.
+Instalar bootstrap. Mostrar cómo se deconfiguraron las regiones. Mostar templates de red openergy. Más info en https://github.com/pierregermain/MyDrupal/wiki/D8-Creaci%C3%B3n-de-Subtheme-(Sass)-de-Bootstrap
 
 
