@@ -11,7 +11,7 @@ Horario: 8 a 10 am
 
 ### Probar instalar Módulos
 
-Desde la UI
+1) Desde la UI
 
  - Instalar Update Manager ... eso habilita instalar módulos
  - Poner Performance en Favoritos ... borrar cachés!
@@ -21,6 +21,6 @@ Desde la UI
      https://ftp.drupal.org/files/projects/ctools-8.x-3.0.tar.gz
      https://ftp.drupal.org/files/projects/token-8.x-1.0.tar.gz
 
-Desde Kalabox (drush)  : Ejemplo
-Desde Drupal Console  : Ejemplo
+2) Desde Kalabox (drush)  : Ejemplo
+3) Desde Drupal Console  : Ejemplo
 
