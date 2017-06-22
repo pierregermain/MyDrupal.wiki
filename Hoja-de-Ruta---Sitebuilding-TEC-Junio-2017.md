@@ -24,7 +24,10 @@ Horario: 8 a 10 am
 2) Desde Kalabox (drush)  : Ejemplo
 3) Desde Drupal Console  : Ejemplo
 
-### Vista rápida de la interfaz
+### Vista de Opciones de la UI
+
+#### CONTENIDO
+
  - Subimos un contenido rápidamente
    - dos artículos
       - uno con foto
