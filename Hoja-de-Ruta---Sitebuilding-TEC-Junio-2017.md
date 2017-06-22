@@ -24,3 +24,5 @@ Horario: 8 a 10 am
 2) Desde Kalabox (drush)  : Ejemplo
 3) Desde Drupal Console  : Ejemplo
 
+### Vista rápida de la interfaz
+
