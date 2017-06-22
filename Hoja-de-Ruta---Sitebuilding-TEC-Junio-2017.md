@@ -92,6 +92,9 @@ Pausa hasta las 13 AM
    NO olvidar *Use the administration toolbar*
    
 
-# REPORTES Y OTROS ASPECTOS (14 AM a 14:15 AM)
+# REPORTES Y OTROS (14 AM a 14:15 AM)
+
+ - Modulo devel
+
 
 
