@@ -62,4 +62,6 @@ Horario: 8 a 10 am
 Horario
 10:15 a 11:30
 
+Instalar bootstrap. Mostrar cómo se deconfiguraron las regiones. Mostar templates de red openergy.
+
 
