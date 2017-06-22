@@ -52,3 +52,5 @@ Horario: 8 a 10 am
    - Mostrar Formulario / Display's
  - Menu. Ordenarlo
  - Tax's: Mostar la lista. VID vs TID
+ - Views: Mostrar las que hay. Modificar la principal
+ - Image Styles en Views. Mostrar ejemplo con un artículo que tenga una foto grande. 
