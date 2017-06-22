@@ -88,7 +88,7 @@ Más info en https://github.com/pierregermain/MyDrupal/wiki/D8-Creaci%C3%B3n-de-
 # ROLES (13:30 AM)
 
  - Crear Asistente que puede subir contenido y modificar el suyo:
-   Use the administration toolbar
+   NO olvidar *Use the administration toolbar*
    
 
 # REPORTES Y OTROS ASPECTOS (14 AM a 14:15 AM)
