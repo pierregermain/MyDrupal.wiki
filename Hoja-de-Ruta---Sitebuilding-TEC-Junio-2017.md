@@ -56,7 +56,7 @@ Horario: 8 a 10 am
 Pausa hasta las 11 AM
 ---
 
-#### ESTRUCUTA Segunda Parte (11 AM)
+#### ESTRUCTURA Segunda Parte (11 AM)
 
  - CT. Mostrar los que ya hay
    - Mostrar Formulario / Display's
