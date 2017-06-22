@@ -9,7 +9,7 @@ Horario: 8 a 10 am
  - Instalación en Inglés (Visit Dev Site)
    - Standard
 
-### Probar instalar Módulos (9 AM)
+### Probar instalar Módulos (EXTEND) (9 AM)
 
 1) Desde la UI
 
