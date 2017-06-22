@@ -25,4 +25,5 @@ Horario: 8 a 10 am
 3) Desde Drupal Console  : Ejemplo
 
 ### Vista rápida de la interfaz
+ - Subimos un contenido rápidamente
 
