@@ -41,6 +41,8 @@ Horario: 8 a 10 am
    - comentarios
    - sticky y promoted
 
+ - Ver Preview con View Modes
+
 #### ESTRUCTURA
  - Block Layout : Ejemplo de Mover el login
    - Custom Blocks
