@@ -26,4 +26,5 @@ Horario: 8 a 10 am
 
 ### Vista rápida de la interfaz
  - Subimos un contenido rápidamente
+   - artículo
 
