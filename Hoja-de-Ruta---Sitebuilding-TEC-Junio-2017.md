@@ -1,4 +1,4 @@
-# Parte 1 - Uso de Pantheon
+# Uso de Pantheon
 
 Horario: 8 a 10 am
 
