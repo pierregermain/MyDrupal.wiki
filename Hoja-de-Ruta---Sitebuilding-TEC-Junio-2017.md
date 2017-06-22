@@ -47,3 +47,4 @@ Horario: 8 a 10 am
  - Block Layout : Ejemplo de Mover el login
    - Custom Blocks
  - Comentarios: Mostrar cómo modificar la estructura.
+ - Contacto. Meter en Menu
