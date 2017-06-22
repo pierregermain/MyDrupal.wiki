@@ -7,4 +7,5 @@ Horario: 8 a 10 am
  - Instalación en Inglés (Visit Dev Site)
    - Standard
  - Instalar Update Manager
+ - Poner Performance en Favoritos
 
