@@ -196,6 +196,12 @@ Crear js/custom.js
 
 ---
 
+# Carousel
+
+http://jimbir.ch/blog/making-bootstrap-carousel-drupal-paragraphs-single-twig-template
+
+---
+
 ### CDN Subtheme
 
 https://drupal-bootstrap.org/api/bootstrap/starterkits%21cdn%21README.md/group/sub_theming_cdn/8
