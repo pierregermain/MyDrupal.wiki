@@ -2,4 +2,7 @@
 
 [popups in d8](https://internetdevels.com/blog/creating-popups-in-Drupal-8)
 
+[bootstrap modals](https://v4-alpha.getbootstrap.com/components/modal/)
+
 https://github.com/pierregermain/MyDrupal/tree/master/ajax_demo
+
