@@ -1,10 +1,10 @@
 Links:
 
-[rendering ajax view in d8](https://www.thirdandgrove.com/rendering-view-ajax-drupal-8?utm_source=The+Weekly+Drop&utm_medium=email&utm_campaign=The_Weekly_Drop_Issue_295_06_22_2017)
+  [rendering ajax view in d8](https://www.thirdandgrove.com/rendering-view-ajax-drupal-8?utm_source=The+Weekly+Drop&utm_medium=email&utm_campaign=The_Weekly_Drop_Issue_295_06_22_2017)
 
-[popups in d8](https://internetdevels.com/blog/creating-popups-in-Drupal-8)
+  [popups in d8](https://internetdevels.com/blog/creating-popups-in-Drupal-8)
 
-[bootstrap modals](https://v4-alpha.getbootstrap.com/components/modal/)
+  [bootstrap modals](https://v4-alpha.getbootstrap.com/components/modal/)
 
 Demo:
 
