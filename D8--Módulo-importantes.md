@@ -1,4 +1,4 @@
-# Módulos usados en la Red:
+# Módulos usados en la Red Openergy:
 
  - Para efectos de Imágenes:
 
