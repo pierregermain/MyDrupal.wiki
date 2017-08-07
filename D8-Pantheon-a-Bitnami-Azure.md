@@ -3,7 +3,7 @@
  - hay git en el servidor de bitnami pero usando sudo.
  - hay mysql-cli en el servidor de bitnami pero usando sudo.
  - hay drush pero usando sudo.
- - No se puede contectar a la db desde local. Parece que son políticas de Azure.
+ - No se puede conectar a la db desde local. Parece que son políticas de Azure.
 
 ## Aliases/Variables interesantes a crear en `.bashrc`
 
