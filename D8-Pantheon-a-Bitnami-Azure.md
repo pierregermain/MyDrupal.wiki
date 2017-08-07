@@ -97,8 +97,16 @@ Primero descomprimimos lo que tenemos:
      sudo cp -r themes/* $HTDOCS/themes/
      sudo ls -la $HTDOCS/themes
 ```
+#### b3) Importación de Libraries
+ 
+```
+     cd Pantheon-Files/code/
+     sudo ls -la $HTDOCS/libraries
+     sudo cp -r libraries/* $HTDOCS/libraries/
+     sudo ls -la $HTDOCS/libraries
+```
 
-#### b3) Dar permisos a las carpetas a las que hemos subido cosas
+#### b4) Dar permisos a las carpetas a las que hemos subido cosas
  
 ``` 
      sudo chown -R bitnami:daemon $HTDOCS/modules
@@ -112,13 +120,12 @@ Descomprimimos e Importamos con drush
  
 ```
      gunzip database.sql.gz 
-     drush sql-cli < database.sql 
+     date;drush sql-cli < database.sql ; date
 ```
 
 No desesperarse, la importación tarda tiempo.
  
- 
- 
+
  ## PARTE 4: Configuración de Drupal/Bitnami
 
 Para quitar el banner de bienvenida
