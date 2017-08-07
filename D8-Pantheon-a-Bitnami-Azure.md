@@ -111,6 +111,7 @@ Primero descomprimimos lo que tenemos:
 ``` 
      sudo chown -R bitnami:daemon $HTDOCS/modules
      sudo chown -R bitnami:daemon $HTDOCS/themes
+     sudo chown -R bitnami:daemon $HTDOCS/libraries
      sudo chown -R bitnami:daemon $HTDOCS/sites/default/files 
 ```
 
