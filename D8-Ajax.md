@@ -10,3 +10,9 @@ Demo:
 
   - https://github.com/pierregermain/MyDrupal/tree/master/ajax_demo
 
+Pasos:
+
+ - Crear vista embed_1
+ - Agregar bloque que se ha creado con el módulo
+ - Adaptar los Js/Css
+
