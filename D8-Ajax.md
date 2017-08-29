@@ -13,6 +13,6 @@ Demo:
 Pasos:
 
  - Crear vista embed_1
- - Agregar bloque que se ha creado con el módulo
- - Adaptar los Js/Css
+ - Agregar bloque que se ha creado con el módulo mediante estructura de bloques
+ - Adaptar los Js/Css y display suite / clases css
 
