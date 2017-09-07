@@ -45,7 +45,7 @@ Es decir:
 kbox drush site-install --db-url=mysql://drupal:drupal@database:3306/drupal
 ```
 
-### Subida a Pantheon
+### Subida automática a Pantheon
 
 ```
 kbox drush sset system.maintenance_mode 1 && \
