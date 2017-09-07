@@ -72,8 +72,8 @@ compress files
 ```
 mover ficheros:
 ```
-mv backup.sql backup/
-mv archive.tar.gz backup.files.tar.gz
+mv backup.sql backup/db-`date +%F-%H`h.sql
+mv archive.tar.gz backup/files-`date +%F-%H`h.tar.gz
 ```
 
 ### Importación Manual db
