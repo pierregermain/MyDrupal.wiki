@@ -97,3 +97,14 @@ kbox mysql
  > 
  >
 ```
+
+#Trabajar Offline con Kalabox
+
+[info oficial](http://docs.kalabox.io/en/v2.1/troubleshooting/#working-offline)
+
+Añadir al `/etc/hosts`
+
+```
+10.13.37.100 mysite.kbox.host edge.mysite.kbox.host
+10.13.37.100 thing.kbox.com
+```
