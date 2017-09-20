@@ -115,6 +115,33 @@ Primero descomprimimos lo que tenemos:
      sudo chown -R bitnami:daemon $HTDOCS/sites/default/files 
 ```
 
+Nueva Versión
+
+```
+drupal_user=bitnami
+httpd_group=www-data
+```
+
+```
+# Ficheros en instancia drupal
+cd $HTDOCS
+chown -R $drupal_user:$httpd_group .
+find . -type d -exec chmod u=rwx,g=rx,o=rx '{}' 
+find . -type f -exec chmod u=rw,g=r,o=rx '{}'
+
+#Ficheros en sites
+cd sites
+find . -type d -name files -exec chmod ug=rwx,o=rx '{}' \;
+for x in ./*/files; do
+  find ${x} -type d -exec chmod ug=rwx,o=rwx '{}' \;
+  find ${x} -type f -exec chmod ug=rw,o=rwx '{}' \;
+done
+
+# Fichero temporal
+chmod -R 777 tmp 
+
+```
+
 #### c) Importación de DB
  
 Descomprimimos e Importamos con drush
