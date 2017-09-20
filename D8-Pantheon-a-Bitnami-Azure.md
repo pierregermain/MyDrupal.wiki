@@ -163,5 +163,8 @@ Para quitar el banner de bienvenida
 ```
  
  
-
+# Restart Apache
+```
+sudo /opt/bitnami/ctlscript.sh
+```
  
