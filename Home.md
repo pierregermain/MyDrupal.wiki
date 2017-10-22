@@ -37,12 +37,12 @@ Y ahora a instalar con la siguiente sintaxis:
 
 ```
 kbox drush --help site-install
-kbox drush site-install --db-url=mysql://user:password@host:port/dbname
+kbox drush site-install --db-url=mysql://user:password@host:port/dbname --account-name=root --account-pass=root-pass
 ```
 
 Es decir:
 ```
-kbox drush site-install --db-url=mysql://drupal:drupal@database:3306/drupal
+kbox drush site-install --db-url=mysql://drupal:drupal@database:3306/drupal --account-name=admin --account-pass=admin
 ```
 
 ### Subida automática a Pantheon
