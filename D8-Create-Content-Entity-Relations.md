@@ -23,7 +23,6 @@ First Steps:
 Now do some changes
 
 1. Change the Annotation for label in the EntityName class
-2. Improve the public function buildRow(EntityInterface $entity) in the ListBuilder
 
 # Creating the 2nd Content Entity using a relation to the 1st one
 
