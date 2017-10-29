@@ -23,4 +23,4 @@ Now do some changes
 
 First Steps:
 
-1. Duplicate the Color* files
+1. Duplicate the EntityName* files
