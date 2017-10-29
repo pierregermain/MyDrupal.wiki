@@ -49,7 +49,7 @@ function friend_uninstall() {
 ```
   No olvides crear *.info con las dependencias
 
-2. Usamos Features para crear la estructura de los fields. No olvides borrar el body si no lo necesitas.
+## 2. Usamos Features para crear la estructura de los fields. No olvides borrar el body si no lo necesitas.
 
   Para el caso de los fields tendrás dos ficheros:
 
