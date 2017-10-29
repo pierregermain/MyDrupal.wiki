@@ -1,7 +1,6 @@
 # D7 Creación de Content Types llamado Friend desde un módulo
 
 1. Creamos la estructura del módulo
-
 ```
 //*.module
 
@@ -48,7 +47,6 @@ function friend_uninstall() {
     node_type_delete($ournewtype);
 }
 ```
-
   No olvides crear *.info con las dependencias
 
 2. Usamos Features para crear la estructura de los fields. No olvides borrar el body si no lo necesitas.
