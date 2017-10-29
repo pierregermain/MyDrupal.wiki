@@ -70,224 +70,28 @@ $ drupal generate:entity:content  \
 
 ### Create the Entity Relations and Fields
 
- - Create the Fields with the UI.
- - Create the Entity Relations with the UI.
- - Export Fields and Fields Storage with yml files.
- - Import the yml files with
+1. Create the Fields with the UI.
+2. Create the Entity Relations with the UI.
+3. Export the configuration files that you created with the UI.
 
-##### Color Structure Fields
-
-```
-uuid: 135ddff5-ad43-45ae-958d-346632ffa737
-langcode: en
-status: true
-dependencies:
-  config:
-    - field.storage.colorstructure.field_value
-  module:
-    - customentity
-id: colorstructure.colorstructure.field_value
-field_name: field_value
-entity_type: colorstructure
-bundle: colorstructure
-label: Value
-description: ''
-required: false
-translatable: false
-default_value:
-  -
-    value: '000000'
-default_value_callback: ''
-settings: {  }
-field_type: string
-```
+Let them in the following path:
 
 ```
-uuid: 548a16e8-0ec3-442b-8f3f-1daa3ab4b161
-langcode: en
-status: true
-dependencies:
-  module:
-    - customentity
-id: colorstructure.field_value
-field_name: field_value
-entity_type: colorstructure
-type: string
-settings:
-  max_length: 6
-  is_ascii: false
-  case_sensitive: false
-module: core
-locked: false
-cardinality: 1
-translatable: true
-indexes: {  }
-persist_with_no_fields: false
-custom_storage: false
+$ pwd
+/modules/custom/customentity/config 
+$ ls -1
+field.field.color.color.field_color_structure.yml
+field.field.color.color.field_value.yml
+field.field.colorstructure.colorstructure.field_value.yml
+field.field.product.product.field_color.yml
+field.storage.color.field_color_structure.yml
+field.storage.color.field_value.yml
+field.storage.colorstructure.field_value.yml
+field.storage.product.field_color.yml
 ```
 
-##### Color Fields
+4. Import the yml files with drupal console
 
-1. Value Field
-
-```
-uuid: d86256af-f315-4bb0-b780-73360f82bedd
-langcode: en
-status: true
-dependencies:
-  config:
-    - field.storage.color.field_value
-  module:
-    - customentity
-id: color.color.field_value
-field_name: field_value
-entity_type: color
-bundle: color
-label: Value
-description: ''
-required: true
-translatable: false
-default_value:
-  -
-    value: '000000'
-default_value_callback: ''
-settings: {  }
-field_type: string
-```
-
-```
-uuid: 91d86479-560b-4fdf-8da4-f7e539c0f946
-langcode: en
-status: true
-dependencies:
-  module:
-    - customentity
-id: color.field_value
-field_name: field_value
-entity_type: color
-type: string
-settings:
-  max_length: 6
-  is_ascii: false
-  case_sensitive: false
-module: core
-locked: false
-cardinality: 1
-translatable: true
-indexes: {  }
-persist_with_no_fields: false
-custom_storage: false
-
-```
-2. Entity Relation Field
-
-```
-uuid: 259170f0-8319-4d95-87e7-2abf193eae1f
-langcode: en
-status: true
-dependencies:
-  config:
-    - field.storage.color.field_color_structure
-  module:
-    - customentity
-id: color.color.field_color_structure
-field_name: field_color_structure
-entity_type: color
-bundle: color
-label: 'Color Structure'
-description: ''
-required: true
-translatable: false
-default_value: {  }
-default_value_callback: ''
-settings:
-  handler: 'default:colorstructure'
-  handler_settings:
-    target_bundles: null
-    sort:
-      field: _none
-    auto_create: false
-field_type: entity_reference
-
-```
-
-```
-uuid: 6ccb0f51-4442-498b-ab65-9fe89d57df51
-langcode: en
-status: true
-dependencies:
-  module:
-    - customentity
-id: color.field_color_structure
-field_name: field_color_structure
-entity_type: color
-type: entity_reference
-settings:
-  target_type: colorstructure
-module: core
-locked: false
-cardinality: -1
-translatable: true
-indexes: {  }
-persist_with_no_fields: false
-custom_storage: false
-
-```
-
-##### Product Field
-
-```
-uuid: 845f9dca-8086-4ada-b90b-cd51bdfed054
-langcode: en
-status: true
-dependencies:
-  config:
-    - field.storage.product.field_color
-  module:
-    - customentity
-id: product.product.field_color
-field_name: field_color
-entity_type: product
-bundle: product
-label: Color
-description: ''
-required: true
-translatable: false
-default_value: {  }
-default_value_callback: ''
-settings:
-  handler: 'default:color'
-  handler_settings:
-    target_bundles: null
-    sort:
-      field: _none
-    auto_create: false
-field_type: entity_reference
-
-```
-
-```
-uuid: c98aeb14-71a9-4f29-8676-ca3f8ec86082
-langcode: en
-status: true
-dependencies:
-  module:
-    - customentity
-id: product.field_color
-field_name: field_color
-entity_type: product
-type: entity_reference
-settings:
-  target_type: color
-module: core
-locked: false
-cardinality: -1
-translatable: true
-indexes: {  }
-persist_with_no_fields: false
-custom_storage: false
-
-```
 
 
 ### Enabling The Fields and the relations
