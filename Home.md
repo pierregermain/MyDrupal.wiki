@@ -29,7 +29,12 @@ proxyHttpsFallbacks:
   - 4444
   - 4443
 ```
-
+```
+lando poweroff
+lando start
+lando drupal init
+lando drupal site-install
+```
 ## Instalación Express de D8 para pruebas con Kalabox
 
 ### Primero tener Kalabox instalado
