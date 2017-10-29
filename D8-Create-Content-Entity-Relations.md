@@ -127,13 +127,15 @@ drupal config:import:single  \
 
 ### Entity Relation from Color to Color Structure
 
+Note that the order is important
+
 ```
 drupal config:import:single  \
---file="field.field.color.color.field_color_structure.yml" \
+--file="field.storage.color.field_color_structure.yml" \
 --directory="/app/web/modules/custom/customentity/config"
 
 drupal config:import:single  \
---file="field.storage.colorstructure.field_value.yml" \
+--file="field.field.color.color.field_color_structure.yml" \
 --directory="/app/web/modules/custom/customentity/config"
 ```
 
