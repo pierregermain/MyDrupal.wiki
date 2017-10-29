@@ -30,7 +30,7 @@ proxyHttpsFallbacks:
   - 4443
 ```
 
-## Useful commands
+## Installation of D8 & useful commands
 
 ```
 lando poweroff
