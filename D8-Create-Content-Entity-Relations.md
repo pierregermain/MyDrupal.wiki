@@ -145,7 +145,9 @@ label: Value
 description: ''
 required: true
 translatable: false
-default_value: {  }
+default_value:
+  -
+    value: '000000'
 default_value_callback: ''
 settings: {  }
 field_type: string
@@ -163,7 +165,7 @@ field_name: field_value
 entity_type: color
 type: string
 settings:
-  max_length: 8
+  max_length: 6
   is_ascii: false
   case_sensitive: false
 module: core
