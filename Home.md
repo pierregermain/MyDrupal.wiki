@@ -40,6 +40,9 @@ lando drupal site:install
 ```
 drupal site:install  standard --langcode="en" --db-type="mysql" --db-host="database" --db-name="drupal8" --db-user="drupal8" --db-pass="drupal8" --db-port="3306" --site-name="d8" --site-mail="admin@example.com" --account-name="admin" --account-mail="admin@example.com" --account-pass="admin" --learning --uri="http://default" --no-interaction
 ```
+Now visit
+
+http://d8.lndo.site:88
 
 ## Instalación Express de D8 para pruebas con Kalabox
 
