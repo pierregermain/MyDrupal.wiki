@@ -127,7 +127,7 @@ drupal config:import:single  \
 
 ### Entity Relation from Color to Color Structure
 
-Note that the order is important
+Note that the order of these commands is important.
 
 ```
 drupal config:import:single  \
@@ -143,11 +143,11 @@ drupal config:import:single  \
 
 ```
 drupal config:import:single  \
---file="field.field.product.product.field_color.yml" \
+--file="field.storage.product.field_color.yml" \
 --directory="/app/web/modules/custom/customentity/config"
 
 drupal config:import:single  \
---file="field.storage.product.field_color.yml" \
+--file="field.field.product.product.field_color.yml" \
 --directory="/app/web/modules/custom/customentity/config"
 ```
 
