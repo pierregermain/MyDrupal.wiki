@@ -49,11 +49,11 @@ function friend_uninstall() {
 }
 ```
 
-No olvides crear *.info con las dependencias
+  No olvides crear *.info con las dependencias
 
 2. Usamos Features para crear la estructura de los fields. No olvides borrar el body si no lo necesitas.
 
-Para el caso de los fields tendrás dos ficheros:
+  Para el caso de los fields tendrás dos ficheros:
 
 ```
 *.features.field_instance.inc
@@ -91,4 +91,10 @@ function friend_install() {
 kbox drush site-install -y --db-url=mysql://drupal:drupal@database:3306/drupal --account-name=admin --account-pass=admin
 
 kbox drush -y en friend
+
+// Hacer Pruebas
+
+drush delete-all friend
+drush dis friend
+
 ```
