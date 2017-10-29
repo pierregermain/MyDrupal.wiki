@@ -4,8 +4,8 @@
 
 Steps:
 
+1. Get Composer. Make it global.
 1. [Install Lando](https://docs.devwithlando.io/tutorials/drupal8.html#)
-
 2. [Edit Proxy](https://docs.devwithlando.io/config/proxy.html)
 
 Create in *~/.lando* the file *config.yml*
