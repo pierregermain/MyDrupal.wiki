@@ -18,10 +18,25 @@ Steps:
 1. Create the Module
 
 ```
-drupal generate:module  --module="customentity" --machine-name="customentity" --module-path="/modules/custom" --description="Custom Entity" --core="8.x" --package="Custom" --module-file --composer --test --twigtemplate --learning --uri="http://default" --no-interaction
+drupal generate:module  \
+--module="customentity" \
+--machine-name="customentity" \
+--module-path="/modules/custom" \
+--description="Custom Entity" \
+--core="8.x" \
+--package="Custom" \
+--module-file \
+--composer \
+--test \
+--twigtemplate \
+--learning \
+--uri="http://default" \
+--no-interaction
 
-yml representation
+```
 
+yml representation:
+```
 commands:
   - command: 'generate:module'       
     options:                         
@@ -40,7 +55,39 @@ commands:
 
 ```
 
+2. Create the Product Class
 
+```
+$ drupal generate:entity:content  \
+--module="customentity" \
+--entity-class="Product" \
+--entity-name="product" \
+--base-path="/admin/structure" \
+--label="Product" \
+--is-translatable \
+--revisionable \
+--learning \
+--uri="http://default" \
+--no-interaction
+
+```
+
+Yml Representation
+
+```
+commands:
+  - command: 'generate:entity:content' 
+    options:                           
+        module: customentity           
+        entity-class: Product          
+        entity-name: product           
+        base-path: /admin/structure    
+        label: Product                 
+        is-translatable: true          
+        revisionable: true             
+        learning: true                 
+        uri: 'http://default'
+```
 
 
 
