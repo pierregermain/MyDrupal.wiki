@@ -1,7 +1,3 @@
-# D8 Creating Content Entity Relations
-
-
-
 # Example 0: Using Drupal Console (under lando)
 
 Steps:
