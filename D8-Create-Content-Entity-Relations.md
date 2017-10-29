@@ -70,8 +70,89 @@ $ drupal generate:entity:content  \
 
  - Create the Fields with the UI.
  - Create the Entity Relations with the UI.
- - Export them to yml files.
+ - Export Fields and Fields Storage with yml files.
  - Import the yml files with
+
+```
+
+##### Color Structure Fields
+
+```
+uuid: 135ddff5-ad43-45ae-958d-346632ffa737
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.colorstructure.field_value
+  module:
+    - customentity
+id: colorstructure.colorstructure.field_value
+field_name: field_value
+entity_type: colorstructure
+bundle: colorstructure
+label: Value
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: '000000'
+default_value_callback: ''
+settings: {  }
+field_type: string
+```
+
+```
+uuid: 548a16e8-0ec3-442b-8f3f-1daa3ab4b161
+langcode: en
+status: true
+dependencies:
+  module:
+    - customentity
+id: colorstructure.field_value
+field_name: field_value
+entity_type: colorstructure
+type: string
+settings:
+  max_length: 6
+  is_ascii: false
+  case_sensitive: false
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false
+```
+
+##### Color Fields
+
+1. Value Field
+
+```
+```
+
+```
+```
+2. Entity Relation Field
+
+```
+```
+
+```
+```
+
+##### Product Field
+
+```
+```
+
+```
+```
+
+
+### Enabling The Fields and the relations
 
 ```
 $ drupal config:import:single
