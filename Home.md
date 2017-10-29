@@ -112,3 +112,9 @@ Añadir al `/etc/hosts`
 10.13.37.100 mysite.kbox.host edge.mysite.kbox.host
 10.13.37.100 thing.kbox.com
 ```
+
+# Kalabox con phpstorm y xdebug
+
+https://github.com/kalabox/kalabox/issues/1507
+
+
