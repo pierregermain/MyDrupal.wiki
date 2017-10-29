@@ -142,7 +142,7 @@ kbox mysql
  >
 ```
 
-#Trabajar Offline con Kalabox
+# Trabajar Offline con Kalabox
 
 [info oficial](http://docs.kalabox.io/en/v2.1/troubleshooting/#working-offline)
 
