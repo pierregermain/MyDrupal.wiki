@@ -4,7 +4,7 @@ With the following module we can see our Content Entity Relations
 
 https://www.drupal.org/project/erd
 
-# Creating Content Entity using the examples module
+# Creating one Content Entity using the examples module
 
 
 
@@ -15,3 +15,8 @@ Steps:
 2. Rename 'Contact' and 'contact' to your Entity Type name
 3. Rename 'Contact' on the *examples.module*
 1. Install & Uninstall content_entity_example
+
+Now do some changes
+
+1. Improve the public function getQuestion() in the Form
+2. Improve the public function buildRow(EntityInterface $entity) in the ListBuilder
