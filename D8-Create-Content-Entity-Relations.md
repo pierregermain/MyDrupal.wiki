@@ -17,7 +17,8 @@ https://www.drupal.org/node/2143499
 # Example 0: Using Drupal Console (under lando)
 
 Steps:
-1. Create the Module
+
+### Create the Module
 
 ```
 drupal generate:module  \
@@ -34,30 +35,9 @@ drupal generate:module  \
 --learning \
 --uri="http://default" \
 --no-interaction
-
 ```
 
-Yml representation:
-```
-commands:
-  - command: 'generate:module'       
-    options:                         
-        module: customentity         
-        machine-name: customentity   
-        module-path: /modules/custom 
-        description: 'Custom Entity' 
-        core: 8.x                    
-        package: Custom              
-        module-file: true            
-        composer: true               
-        test: true                   
-        twigtemplate: true           
-        learning: true               
-        uri: 'http://default'
-
-```
-
-2. Create the Product Class
+### Create the Product Class
 
 ```
 $ drupal generate:entity:content  \
@@ -70,28 +50,37 @@ $ drupal generate:entity:content  \
 --learning \
 --uri="http://default" \
 --no-interaction
-
 ```
 
-Yml Representation
+### Create the Color Class
 
 ```
-commands:
-  - command: 'generate:entity:content' 
-    options:                           
-        module: customentity           
-        entity-class: Product          
-        entity-name: product           
-        base-path: /admin/structure    
-        label: Product                 
-        is-translatable: true          
-        learning: true                 
-        uri: 'http://default'
+$ drupal generate:entity:content  \
+--module="customentity" \
+--entity-class="Color" \
+--entity-name="color" \
+--base-path="/admin/structure" \
+--label="Color" \
+--is-translatable \
+--learning \
+--uri="http://default" \
+--no-interaction
 ```
 
+### Create the Color Structure Class
 
-
-
+```
+$ drupal generate:entity:content  \
+--module="customentity" \
+--entity-class="Color" \
+--entity-name="color" \
+--base-path="/admin/structure" \
+--label="Color" \
+--is-translatable \
+--learning \
+--uri="http://default" \
+--no-interaction
+```
 
 
 
