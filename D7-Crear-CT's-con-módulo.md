@@ -1,6 +1,6 @@
 # D7 Creación de Content Types llamado Friend desde un módulo
 
-1. Creamos la estructura del módulo
+## 1. Creamos la estructura del módulo
 ```
 //*.module
 
