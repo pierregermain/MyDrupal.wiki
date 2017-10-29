@@ -1,4 +1,6 @@
-# Example 0: Using Drupal Console (under lando)
+# Example 0: Using Drupal Console 
+
+I did this example using the lando environment with Drupal 8.4
 
 Steps:
 
