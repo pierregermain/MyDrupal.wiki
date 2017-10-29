@@ -4,9 +4,9 @@ I did this example using the lando environment with Drupal 8.4
 
 We want to create 3 Entities. The relationship between them is like this:
 
--------------------------------------------------------------------
-PRODUCT -----> 1:n ------> COLOR ------> 1:n -----> COLOR STRUCTURE
--------------------------------------------------------------------
+```
+PRODUCT -----(1:n)------> COLOR ------(1:n)-----> COLOR STRUCTURE
+```
 
 Steps:
 
