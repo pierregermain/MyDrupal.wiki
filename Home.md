@@ -15,8 +15,8 @@ proxy: ON
 proxyDomain: lndo.site
 #proxyHttpPort: 80
 proxyHttpPort: 88
-proxyHttpsPort: 443
-#proxyHttpsPort: 444
+#proxyHttpsPort: 443
+proxyHttpsPort: 444
 proxyDash: 58086
 proxyHttpFallbacks:
   - 8000
