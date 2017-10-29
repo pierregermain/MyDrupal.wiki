@@ -73,8 +73,6 @@ $ drupal generate:entity:content  \
  - Export Fields and Fields Storage with yml files.
  - Import the yml files with
 
-```
-
 ##### Color Structure Fields
 
 ```
