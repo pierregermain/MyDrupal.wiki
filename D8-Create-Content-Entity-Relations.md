@@ -8,6 +8,7 @@ Maybe nice tutorials
 
 https://www.agoradesign.at/blog/how-create-custom-entities-bundle-support-drupal-8
 https://wunder.io/blog/configuration-entities-in-drupal-8/2014-07-14
+https://www.drupal.org/node/1809494
 
 About bundles
 
