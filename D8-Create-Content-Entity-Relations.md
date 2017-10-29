@@ -17,6 +17,40 @@ https://www.drupal.org/node/2143499
 Steps:
 1. Create the Module
 
+```
+drupal generate:module  --module="customentity" --machine-name="customentity" --module-path="/modules/custom" --description="Custom Entity" --core="8.x" --package="Custom" --module-file --composer --test --twigtemplate --learning --uri="http://default" --no-interaction
+
+yml representation
+
+commands:
+  - command: 'generate:module'       
+    options:                         
+        module: customentity         
+        machine-name: customentity   
+        module-path: /modules/custom 
+        description: 'Custom Entity' 
+        core: 8.x                    
+        package: Custom              
+        module-file: true            
+        composer: true               
+        test: true                   
+        twigtemplate: true           
+        learning: true               
+        uri: 'http://default'
+
+```
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
