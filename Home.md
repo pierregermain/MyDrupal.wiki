@@ -4,9 +4,31 @@
 
 https://docs.devwithlando.io/tutorials/drupal8.html#
 
-#### proxy
+#### Editar Proxy
 
 https://docs.devwithlando.io/config/proxy.html
+
+Crear en ~/.lando el fichero *config.yml*
+
+```
+proxy: ON
+proxyDomain: lndo.site
+#proxyHttpPort: 80
+proxyHttpPort: 88
+#proxyHttpsPort: 443
+#proxyHttpsPort: 444
+proxyDash: 58086
+proxyHttpFallbacks:
+  - 8000
+  - 8080
+  - 8888
+  - 8008
+proxyHttpsFallbacks:
+  - 444
+  - 4433
+  - 4444
+  - 4443
+```
 
 ## Instalación Express de D8 para pruebas con Kalabox
 
