@@ -25,3 +25,8 @@ First Steps:
 
 1. Duplicate the EntityName* files
 2. Define new configurations for your Entity in the *yml files
+3. Remove / Add Fields needed
+
+Define the Entity Relation
+
+(...)
