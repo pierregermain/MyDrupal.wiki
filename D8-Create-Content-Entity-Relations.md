@@ -76,8 +76,6 @@ First enable the module. After that:
 2. Create the Entity Relations with the UI.
 3. Export the configuration files that you created with the UI.
 
-Let them in the following path:
-
 ```
 $ pwd
 /app/web/modules/custom/customentity/config
@@ -92,15 +90,15 @@ field.storage.colorstructure.field_value.yml
 field.storage.product.field_color.yml
 ```
 
-4. Import the yml files with drupal console
+### How to Install this module
+
+1. Enable the module like you always would
+2. Import the yml files with drupal console or the UI
 
 ```
-drupal config:import  \
---file=/app/web/modules/custom/customentity/config/field.field.colorstructure.colorstructure.field_value.yml
+$ drupal config:import:single  --file='/app/web/modules/custom/customentity/config/field.field.colorstructure.colorstructure.field_value.yml' --learning --uri="http://default" --no-interaction
 
-drupal config:import  \
---file=/app/web/modules/custom/customentity/config/field.storage.colorstructure.field_value.yml
-
+$ drupal config:import:single  --file='/app/web/modules/custom/customentity/config/field.field.colorstructure.colorstructure.field_value.yml' --learning --uri="http://default" --no-interaction
 ```
 
 # More Info
