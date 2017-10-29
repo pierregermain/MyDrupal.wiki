@@ -4,6 +4,10 @@ With the following module we can see our Content Entity Relations
 
 https://www.drupal.org/project/erd
 
+Maybe nice tuto
+
+https://www.agoradesign.at/blog/how-create-custom-entities-bundle-support-drupal-8
+
 # Creating one Content Entity using the examples module
 
 First Steps:
