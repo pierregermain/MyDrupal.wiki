@@ -93,12 +93,54 @@ field.storage.product.field_color.yml
 ### How to Install this module
 
 1. Enable the module like you always would
-2. Import the yml files with drupal console or the UI
+2. Once enabled import the yml files with drupal console or the UI
+
+##### Extra Field of Color Structure
 
 ```
-$ drupal config:import:single  --file='/app/web/modules/custom/customentity/config/field.field.colorstructure.colorstructure.field_value.yml' --learning --uri="http://default" --no-interaction
+drupal config:import:single  \
+--file="field.field.colorstructure.colorstructure.field_value.yml" \
+--directory="/app/web/modules/custom/customentity/config"
 
-$ drupal config:import:single  --file='/app/web/modules/custom/customentity/config/field.field.colorstructure.colorstructure.field_value.yml' --learning --uri="http://default" --no-interaction
+drupal config:import:single  \
+--file="field.storage.colorstructure.field_value.yml" \
+--directory="/app/web/modules/custom/customentity/config"
+```
+
+##### Extra Field of Color Entity
+
+```
+drupal config:import:single  \
+--file="field.field.color.color.field_value.yml" \
+--directory="/app/web/modules/custom/customentity/config"
+
+drupal config:import:single  \
+--file="field.storage.color.field_value.yml" \
+--directory="/app/web/modules/custom/customentity/config"
+```
+
+### Entity Relation from Color to Color Structure
+
+```
+drupal config:import:single  \
+--file="field.field.color.color.field_color_structure.yml" \
+--directory="/app/web/modules/custom/customentity/config"
+
+drupal config:import:single  \
+--file="field.storage.colorstructure.field_value.yml" \
+--directory="/app/web/modules/custom/customentity/config"
+```
+
+### Entity Relation from Product to Color
+
+```
+drupal config:import:single  \
+--file="field.field.product.product.field_color.yml" \
+--directory="/app/web/modules/custom/customentity/config"
+
+drupal config:import:single  \
+--file="field.storage.product.field_color.yml" \
+--directory="/app/web/modules/custom/customentity/config"
 ```
 
 # More Info
