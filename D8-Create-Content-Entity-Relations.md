@@ -92,12 +92,11 @@ field.storage.product.field_color.yml
 
 4. Import the yml files with drupal console
 
-
-
-### Enabling The Fields and the relations
+We pass to the command the directory where we left the yml files.
 
 ```
-$ drupal config:import:single
+drupal config:import  \
+--directory=/modules/custom/customentity/config
 ```
 
 # More Info
