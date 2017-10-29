@@ -2,13 +2,13 @@
 
 ## Lando
 
-https://docs.devwithlando.io/tutorials/drupal8.html#
+Steps:
 
-#### Editar Proxy
+1. [Install Lando](https://docs.devwithlando.io/tutorials/drupal8.html#)
 
-https://docs.devwithlando.io/config/proxy.html
+2. [Edit Proxy](https://docs.devwithlando.io/config/proxy.html)
 
-Crear en ~/.lando el fichero *config.yml*
+Create in *~/.lando* the file *config.yml*
 
 ```
 proxy: ON
