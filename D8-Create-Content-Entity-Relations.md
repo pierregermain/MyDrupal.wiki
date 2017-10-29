@@ -6,9 +6,7 @@ https://www.drupal.org/project/erd
 
 # Creating one Content Entity using the examples module
 
-
-
-Steps:
+First Steps:
 
 1. Open the content_entity_example from the examples module
 1. Install & Uninstall content_entity_example
