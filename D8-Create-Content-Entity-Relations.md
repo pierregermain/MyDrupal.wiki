@@ -68,10 +68,10 @@ $ drupal generate:entity:content  \
 
 ### Create the Entity Relations and Fields
 
-Create the Fields with the UI.
-Create the Entity Relations with the UI.
-Export them to yml files.
-Import the yml files with
+ - Create the Fields with the UI.
+ - Create the Entity Relations with the UI.
+ - Export them to yml files.
+ - Import the yml files with
 
 ```
 $ drupal config:import:single
