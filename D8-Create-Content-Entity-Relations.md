@@ -8,7 +8,9 @@ Maybe nice tuto
 
 https://www.agoradesign.at/blog/how-create-custom-entities-bundle-support-drupal-8
 
-# Creating the 1st Content Entity using the examples module
+# Example 1: Using the content_entity_example
+
+## Creating the 1st Content Entity using the examples module
 
 First Steps:
 
@@ -34,3 +36,7 @@ First Steps:
 Define the Entity Relation
 
 (...)
+
+# Example 2: Using the config_entity_example
+
+
