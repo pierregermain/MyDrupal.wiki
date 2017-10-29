@@ -92,11 +92,13 @@ field.storage.product.field_color.yml
 
 4. Import the yml files with drupal console
 
-We pass to the command the directory where we left the yml files.
-
 ```
 drupal config:import  \
---directory=/app/web/modules/custom/customentity/config
+--file=/app/web/modules/custom/customentity/config/field.field.colorstructure.colorstructure.field_value.yml
+
+drupal config:import  \
+--file=/app/web/modules/custom/customentity/config/field.storage.colorstructure.field_value.yml
+
 ```
 
 # More Info
