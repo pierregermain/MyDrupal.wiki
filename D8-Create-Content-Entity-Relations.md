@@ -8,6 +8,10 @@ Maybe nice tuto
 
 https://www.agoradesign.at/blog/how-create-custom-entities-bundle-support-drupal-8
 
+About bundles
+
+https://www.drupal.org/node/2143499
+
 # Example 1: Using the content_entity_example
 
 ## Creating the 1st Content Entity using the examples module
