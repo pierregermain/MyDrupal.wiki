@@ -34,7 +34,7 @@ lando poweroff
 lando start
 lando drupal init
 lando info
-lando drupal site-install
+lando drupal site:install
 ```
 ## Instalación Express de D8 para pruebas con Kalabox
 
