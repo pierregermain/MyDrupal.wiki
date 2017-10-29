@@ -51,15 +51,15 @@ $ drupal generate:entity:content  \
 --no-interaction
 ```
 
-### Create the Color Structure Class
+### Create the Colorstructure Class
 
 ```
 $ drupal generate:entity:content  \
 --module="customentity" \
---entity-class="Color" \
---entity-name="color" \
+--entity-class="Colorstructure" \
+--entity-name="colorstructure" \
 --base-path="/admin/structure" \
---label="Color" \
+--label="Colorstructure" \
 --is-translatable \
 --learning \
 --uri="http://default" \
