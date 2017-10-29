@@ -18,3 +18,9 @@ Now do some changes
 
 1. Improve the public function getQuestion() in the Form
 2. Improve the public function buildRow(EntityInterface $entity) in the ListBuilder
+
+# Creating the 2nd Content Entity using a relation to the 1st one
+
+First Steps:
+
+1. Duplicate the Color* files
