@@ -70,6 +70,8 @@ $ drupal generate:entity:content  \
 
 ### Create the Entity Relations and Fields
 
+First enable the module. After that:
+
 1. Create the Fields with the UI.
 2. Create the Entity Relations with the UI.
 3. Export the configuration files that you created with the UI.
