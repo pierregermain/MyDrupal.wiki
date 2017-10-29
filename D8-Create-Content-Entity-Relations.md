@@ -78,7 +78,7 @@ Let them in the following path:
 
 ```
 $ pwd
-/modules/custom/customentity/config 
+/app/web/modules/custom/customentity/config
 $ ls -1
 field.field.color.color.field_color_structure.yml
 field.field.color.color.field_value.yml
@@ -96,7 +96,7 @@ We pass to the command the directory where we left the yml files.
 
 ```
 drupal config:import  \
---directory=/modules/custom/customentity/config
+--directory=/app/web/modules/custom/customentity/config
 ```
 
 # More Info
