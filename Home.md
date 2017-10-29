@@ -29,6 +29,9 @@ proxyHttpsFallbacks:
   - 4444
   - 4443
 ```
+
+## Useful commands
+
 ```
 lando poweroff
 lando start
