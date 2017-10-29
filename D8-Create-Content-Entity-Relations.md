@@ -15,6 +15,8 @@ About bundles
 
 https://www.drupal.org/node/2143499
 
+# Example 0: Using Drupal Console (under lando)
+
 # Example 1: Using the content_entity_example
 
 ## Creating the 1st Content Entity using the examples module
