@@ -98,3 +98,11 @@ drush delete-all friend
 drush dis friend
 
 ```
+
+# Crear Contenido
+
+```
+drush en devel
+drush en devel_generate
+drush genc 50 --types=friend
+```
