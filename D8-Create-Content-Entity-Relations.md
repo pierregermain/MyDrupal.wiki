@@ -67,7 +67,6 @@ $ drupal generate:entity:content  \
 --base-path="/admin/structure" \
 --label="Product" \
 --is-translatable \
---revisionable \
 --learning \
 --uri="http://default" \
 --no-interaction
@@ -86,7 +85,6 @@ commands:
         base-path: /admin/structure    
         label: Product                 
         is-translatable: true          
-        revisionable: true             
         learning: true                 
         uri: 'http://default'
 ```
