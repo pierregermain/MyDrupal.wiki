@@ -104,7 +104,7 @@ Have a deep look on how it is done with the *user_id* and then you will be able 
 
 Just as for the Color Entity, but this time you will modify the Product Entity.
 
-### Fixing the Delete Functions
+### Unit Testing
 
 TODO
 
