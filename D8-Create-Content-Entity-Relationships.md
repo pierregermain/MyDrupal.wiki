@@ -106,7 +106,7 @@ Just as for the Color Entity, but this time you will modify the Product Entity.
 
 ### Unit Testing
 
-TODO
+https://docs.drupalconsole.com/en/commands/test-run.html
 
 # Example 2: Using the content_entity_example
 
