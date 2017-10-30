@@ -4,7 +4,7 @@ I did this example using the lando environment with Drupal 8.4
 
 We want to create 3 Entities. The relationship between them is like this:
 
-
+![custom entities](https://github.com/pierregermain/MyDrupal/raw/master/d8/customentity/Entity-Relation-Diagram.png)
 
 You can make this kind of graphics with [erd](https://www.drupal.org/project/erd)
 
