@@ -2,7 +2,7 @@
 
 I did this example using the [lando](https://github.com/lando/lando) environment with Drupal 8.4
 
-We want to create 3 Entities. The relationship between them is like this:
+When finished we will have 3 Entities. The relationship between them will be like this:
 
 ![custom entities](https://github.com/pierregermain/MyDrupal/raw/master/d8/customentity/Entity-Relation-Diagram.png)
 
