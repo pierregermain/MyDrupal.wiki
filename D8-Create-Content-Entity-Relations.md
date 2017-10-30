@@ -1,12 +1,12 @@
-# Example 0: Using Drupal Console 
+# Example 1: Using Drupal Console 
 
 I did this example using the lando environment with Drupal 8.4
 
 We want to create 3 Entities. The relationship between them is like this:
 
-```
-PRODUCT -----(1:n)------> COLOR ------(1:n)-----> COLOR STRUCTURE
-```
+
+
+You can make this kind of graphics with [erd](https://www.drupal.org/project/erd)
 
 Steps:
 
@@ -151,10 +151,9 @@ drupal config:import:single  \
 --directory="/app/web/modules/custom/customentity/config"
 ```
 
-# More Info
+## More Info about Relations and Entities in Drupal 8
 
-With the following module we can see our Content Entity Relations  
-https://www.drupal.org/project/erd
+
 
 Maybe nice tutorials  
 https://www.agoradesign.at/blog/how-create-custom-entities-bundle-support-drupal-8  
