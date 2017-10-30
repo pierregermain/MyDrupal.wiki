@@ -81,7 +81,7 @@ We add 2 new fields called Value to the following entities:
 
 To make that happen you will need to add these fields to the following files:
  - Color.php
- - Product.php
+ - Colorstructure.php
 
 On both files you will need to add:
  - the field to the annotations
