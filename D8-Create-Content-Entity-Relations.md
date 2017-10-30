@@ -86,7 +86,7 @@ To make that happen you will need to add these fields to the following files:
 Just have a good understanding on how the *name* field is created because you will use the same principle. So on both files you will need to add:
  - the field to the annotations
  - create getters and setters for that field
- - create the *$field['value'] field instance
+ - create the `$field['value']` field instance
 
 ### Creating the Entity Relations
 
@@ -96,7 +96,7 @@ We will first add a relation form the *Color* entity to the *Colorstructure* ent
 Have a deep look on how it is done with the *user_id* and then you will be able to create your relationship. So you will do the following:
  - add the field to the annotations
  - create the getters and setters for that field
- - create the *$field['colorstructure'] field instance 
+ - create the `*$field['colorstructure']` field instance 
 
 ###### Adding the relation to the Product Entity:
 
