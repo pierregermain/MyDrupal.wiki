@@ -130,11 +130,11 @@ lando drupal module:install customentity
 ##### Extra Field of Color Structure
 
 ```
-drupal config:import:single  \
+lando drupal config:import:single  \
 --file="field.field.colorstructure.colorstructure.field_value.yml" \
 --directory="/app/web/modules/custom/customentity/config"
 
-drupal config:import:single  \
+lando drupal config:import:single  \
 --file="field.storage.colorstructure.field_value.yml" \
 --directory="/app/web/modules/custom/customentity/config"
 ```
@@ -142,11 +142,11 @@ drupal config:import:single  \
 ##### Extra Field of Color Entity
 
 ```
-drupal config:import:single  \
+lando drupal config:import:single  \
 --file="field.field.color.color.field_value.yml" \
 --directory="/app/web/modules/custom/customentity/config"
 
-drupal config:import:single  \
+lando drupal config:import:single  \
 --file="field.storage.color.field_value.yml" \
 --directory="/app/web/modules/custom/customentity/config"
 ```
@@ -154,11 +154,11 @@ drupal config:import:single  \
 ### Entity Relation from Color to Color Structure
 
 ```
-drupal config:import:single  \
+lando drupal config:import:single  \
 --file="field.storage.color.field_color_structure.yml" \
 --directory="/app/web/modules/custom/customentity/config"
 
-drupal config:import:single  \
+lando drupal config:import:single  \
 --file="field.field.color.color.field_color_structure.yml" \
 --directory="/app/web/modules/custom/customentity/config"
 ```
@@ -166,11 +166,11 @@ drupal config:import:single  \
 ### Entity Relation from Product to Color
 
 ```
-drupal config:import:single  \
+lando drupal config:import:single  \
 --file="field.storage.product.field_color.yml" \
 --directory="/app/web/modules/custom/customentity/config"
 
-drupal config:import:single  \
+lando drupal config:import:single  \
 --file="field.field.product.product.field_color.yml" \
 --directory="/app/web/modules/custom/customentity/config"
 ```
@@ -178,30 +178,30 @@ drupal config:import:single  \
 ### Form Displays
 
 ```
-drupal config:import:single  \
+lando drupal config:import:single  \
 --file="core.entity_form_display.color.color.default.yml" \
 --directory="/app/web/modules/custom/customentity/config"
 
-drupal config:import:single  \
+lando drupal config:import:single  \
 --file="core.entity_form_display.colorstructure.colorstructure.default.yml" \
 --directory="/app/web/modules/custom/customentity/config"
 
-drupal config:import:single  \
+lando drupal config:import:single  \
 --file="core.entity_form_display.product.product.default.yml" \
 --directory="/app/web/modules/custom/customentity/config"
 ```
 
 ### View Displays
 ```
-drupal config:import:single  \
+lando drupal config:import:single  \
 --file="core.entity_view_display.product.product.default.yml" \
 --directory="/app/web/modules/custom/customentity/config"
 
-drupal config:import:single  \
+lando drupal config:import:single  \
 --file="core.entity_view_display.colorstructure.colorstructure.default.yml" \
 --directory="/app/web/modules/custom/customentity/config"
 
-drupal config:import:single  \
+lando drupal config:import:single  \
 --file="core.entity_view_display.color.color.default.yml" \
 --directory="/app/web/modules/custom/customentity/config"
 ```
@@ -209,7 +209,7 @@ drupal config:import:single  \
 Once enabled do not forget to clear the caches
 
 ```
-drupal cr all
+lando drupal cr all
 ```
 
 
