@@ -86,17 +86,21 @@ First enable the module. After that:
 
 1. Create the Fields with the UI.
 2. Create the Entity Relations with the UI.
-3. Create a directory inside your custom module.
+3. Create a directory inside your custom module: */modules/custom/customentity/config*
 3. Export the configuration files that you created with the UI from */admin/config/development/configuration/full/export* to your directory created in the last step.
 
+You should have the following files in your */modules/custom/customentity/config* directory:
 ```
-$ pwd
-/app/web/modules/custom/customentity/config
-$ ls -1
+# Form Displays
+core.entity_form_display.color.color.default.yml
+core.entity_form_display.colorstructure.colorstructure.default.yml
+core.entity_form_display.product.product.default.yml
+# Fields
 field.field.color.color.field_color_structure.yml
 field.field.color.color.field_value.yml
 field.field.colorstructure.colorstructure.field_value.yml
 field.field.product.product.field_color.yml
+# Field Storage
 field.storage.color.field_color_structure.yml
 field.storage.color.field_value.yml
 field.storage.colorstructure.field_value.yml
@@ -106,17 +110,17 @@ field.storage.product.field_color.yml
 ### How to Install this module
 
 1. Enable the module like you always would.
-2. Once enabled import the yml files with drupal console or the UI:
+2. Once enabled import the yml files with drupal console or the UI (the order matters)
 
 ##### Extra Field of Color Structure
 
 ```
 drupal config:import:single  \
---file="field.field.colorstructure.colorstructure.field_value.yml" \
+--file="field.storage.colorstructure.field_value.yml" \
 --directory="/app/web/modules/custom/customentity/config"
 
 drupal config:import:single  \
---file="field.storage.colorstructure.field_value.yml" \
+--file="field.field.colorstructure.colorstructure.field_value.yml" \
 --directory="/app/web/modules/custom/customentity/config"
 ```
 
@@ -124,17 +128,15 @@ drupal config:import:single  \
 
 ```
 drupal config:import:single  \
---file="field.field.color.color.field_value.yml" \
+--file="field.storage.color.field_value.yml" \
 --directory="/app/web/modules/custom/customentity/config"
 
 drupal config:import:single  \
---file="field.storage.color.field_value.yml" \
+--file="field.field.color.color.field_value.yml" \
 --directory="/app/web/modules/custom/customentity/config"
 ```
 
 ### Entity Relation from Color to Color Structure
-
-Note that the order of these commands is important.
 
 ```
 drupal config:import:single  \
@@ -155,6 +157,22 @@ drupal config:import:single  \
 
 drupal config:import:single  \
 --file="field.field.product.product.field_color.yml" \
+--directory="/app/web/modules/custom/customentity/config"
+```
+
+### Form Displays
+
+```
+drupal config:import:single  \
+--file="core.entity_form_display.color.color.default.yml" \
+--directory="/app/web/modules/custom/customentity/config"
+
+drupal config:import:single  \
+--file="core.entity_form_display.colorstructure.colorstructure.default.yml" \
+--directory="/app/web/modules/custom/customentity/config"
+
+drupal config:import:single  \
+--file="core.entity_form_display.product.product.default.yml" \
 --directory="/app/web/modules/custom/customentity/config"
 ```
 
