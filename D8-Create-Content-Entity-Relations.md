@@ -73,14 +73,25 @@ $ drupal generate:entity:content  \
 --uri="http://default" \
 --no-interaction
 ```
+### Creating Extra Fields
+
+We add 2 new fields called Value to the following entities:
+ - Color Structure
+ - Color
+
+To make that happen you will need to add these fields to the following files:
+ - Color.php
+ - Product.php
+
+
+
+
 
 ### Create the delete function
 
 TODO
 
-### Creating Extra Fields
 
-TOOD
 
 ### Creating the Relations
 
@@ -279,11 +290,12 @@ Define the Entity Relations to the 1st Content Entity as a field
 # Useful Links
 
 Nice tutorials:
-https://www.agoradesign.at/blog/how-create-custom-entities-bundle-support-drupal-8
-https://docs.acquia.com/article/lesson-41-entities-content-entities-and-configuration-entities https://docs.acquia.com/articles/drupal-8-fields-entities
-https://wunder.io/blog/configuration-entities-in-drupal-8/2014-07-14
-https://www.drupal.org/node/1809494
-https://www.drupal.org/docs/8/api/entity-api/creating-a-content-entity-type-in-drupal-8
+https://www.agoradesign.at/blog/how-create-custom-entities-bundle-support-drupal-8  
+https://docs.acquia.com/article/lesson-41-entities-content-entities-and-configuration-entities 
+https://docs.acquia.com/articles/drupal-8-fields-entities  
+https://wunder.io/blog/configuration-entities-in-drupal-8/2014-07-14  
+https://www.drupal.org/node/1809494  
+https://www.drupal.org/docs/8/api/entity-api/creating-a-content-entity-type-in-drupal-8  
 
 About bundles
-https://www.drupal.org/node/2143499
+https://www.drupal.org/node/2143499  
