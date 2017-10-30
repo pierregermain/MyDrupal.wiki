@@ -83,7 +83,7 @@ To make that happen you will need to add these fields to the following files:
  - Color.php
  - Colorstructure.php
 
-Just have a good understanding how the *name* field is created because you will use the same principle. So on both files you will need to add:
+Just have a good understanding on how the *name* field is created because you will use the same principle. So on both files you will need to add:
  - the field to the annotations
  - create getters and setters for that field
  - create the *$field['value'] field instance
@@ -100,7 +100,7 @@ Have a deep look on how it is done with the *user_id* and then you will be able 
 
 ###### Adding the relation to the Product Entity:
 
-Just as for the Color Entity, but this time you will modify the Product Entity adding this field.
+Just as for the Color Entity, but this time you will modify the Product Entity.
 
 ### Fixing the Delete Functions
 
@@ -131,15 +131,8 @@ First Steps:
 
 ### Useful Links
 
-Nice tutorials:
 https://www.agoradesign.at/blog/how-create-custom-entities-bundle-support-drupal-8  
 https://docs.acquia.com/article/lesson-41-entities-content-entities-and-configuration-entities 
-https://docs.acquia.com/articles/drupal-8-fields-entities  
-https://wunder.io/blog/configuration-entities-in-drupal-8/2014-07-14  
-https://www.drupal.org/node/1809494  
 https://www.drupal.org/docs/8/api/entity-api/creating-a-content-entity-type-in-drupal-8 
 https://www.drupal.org/docs/8/api/entity-api/introduction-to-entity-api-in-drupal-8 
 https://drupal.stackexchange.com/questions/95200/how-to-create-custom-entity-in-drupal-8  
-
-About bundles:  
-https://www.drupal.org/node/2143499  
