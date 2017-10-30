@@ -15,7 +15,7 @@ Steps:
 ### Create the Module
 
 ```
-drupal generate:module  \
+$ drupal generate:module  \
 --module="customentity" \
 --machine-name="customentity" \
 --module-path="/modules/custom" \
