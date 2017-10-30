@@ -78,6 +78,26 @@ $ drupal generate:entity:content  \
 
 TODO
 
+### Creating Extra Fields
+
+TOOD
+
+### Creating the Relations
+
+TODO
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 ### Create the Entity Relations and Fields
@@ -110,6 +130,15 @@ field.storage.color.field_value.yml
 field.storage.colorstructure.field_value.yml
 field.storage.product.field_color.yml
 ```
+
+
+
+
+
+
+
+
+
 
 ### How to Install this module
 
