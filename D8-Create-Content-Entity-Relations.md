@@ -74,6 +74,12 @@ $ drupal generate:entity:content  \
 --no-interaction
 ```
 
+### Create the delete function
+
+TODO
+
+
+
 ### Create the Entity Relations and Fields
 
 First enable the module. After that:
