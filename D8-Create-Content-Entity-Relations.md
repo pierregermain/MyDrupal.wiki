@@ -95,6 +95,10 @@ You should have the following files in your */modules/custom/customentity/config
 core.entity_form_display.color.color.default.yml
 core.entity_form_display.colorstructure.colorstructure.default.yml
 core.entity_form_display.product.product.default.yml
+# Manage Displays
+core.entity_view_display.color.color.default.yml
+core.entity_view_display.colorstructure.colorstructure.default.yml
+core.entity_view_display.product.product.default.yml
 # Fields
 field.field.color.color.field_color_structure.yml
 field.field.color.color.field_value.yml
@@ -173,6 +177,21 @@ drupal config:import:single  \
 
 drupal config:import:single  \
 --file="core.entity_form_display.product.product.default.yml" \
+--directory="/app/web/modules/custom/customentity/config"
+```
+
+### View Displays
+
+drupal config:import:single  \
+--file="core.entity_view_display.product.product.default.yml" \
+--directory="/app/web/modules/custom/customentity/config"
+
+drupal config:import:single  \
+--file="core.entity_view_display.colorstructure.colorstructure.default.yml" \
+--directory="/app/web/modules/custom/customentity/config"
+
+drupal config:import:single  \
+--file="core.entity_view_display.color.color.default.yml" \
 --directory="/app/web/modules/custom/customentity/config"
 ```
 
