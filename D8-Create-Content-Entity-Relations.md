@@ -99,7 +99,7 @@ TODO
 ### Creating the Relations
 
 We will first add a relation form the *Color* entity to the *Colorstructure* entity.
-
+Have a look how it is done with the *user_id* and then you will be able to create your relationship.
 
 ```
     $fields['Colorstructure'] = BaseFieldDefinition::create('entity_reference')
