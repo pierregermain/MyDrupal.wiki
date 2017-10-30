@@ -304,7 +304,8 @@ https://docs.acquia.com/article/lesson-41-entities-content-entities-and-configur
 https://docs.acquia.com/articles/drupal-8-fields-entities  
 https://wunder.io/blog/configuration-entities-in-drupal-8/2014-07-14  
 https://www.drupal.org/node/1809494  
-https://www.drupal.org/docs/8/api/entity-api/creating-a-content-entity-type-in-drupal-8  
+https://www.drupal.org/docs/8/api/entity-api/creating-a-content-entity-type-in-drupal-8 
+https://www.drupal.org/docs/8/api/entity-api/introduction-to-entity-api-in-drupal-8   
 
 About bundles:  
 https://www.drupal.org/node/2143499  
