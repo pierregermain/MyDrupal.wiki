@@ -1,5 +1,7 @@
 # Example 1: Using Drupal Console 
 
+Code: https://github.com/pierregermain/MyDrupal/tree/master/d8/customentity
+
 I did this example using the [lando](https://github.com/lando/lando) environment with Drupal 8.4
 
 When finished we will have 3 Entities. The relationship between them will be like this:
@@ -107,6 +109,8 @@ Just as for the Color Entity, but this time you will modify the Product Entity.
 TODO
 
 # Example 2: Using the content_entity_example
+
+Code: https://github.com/pierregermain/MyDrupal/tree/master/d8/content_entity_example
 
 If you are not willing to use the Drupal Console you can do this exercise using the content_entity_example from drupal.og
 
