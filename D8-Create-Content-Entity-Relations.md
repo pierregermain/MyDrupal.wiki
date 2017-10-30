@@ -83,6 +83,11 @@ To make that happen you will need to add these fields to the following files:
  - Color.php
  - Product.php
 
+On both files you will need to add:
+ - the field to the annotations
+ - create getters and setters
+ - create the field instance
+
 
 
 
