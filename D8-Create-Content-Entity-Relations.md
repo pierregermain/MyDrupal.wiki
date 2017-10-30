@@ -131,24 +131,28 @@ lando drupal module:install customentity
 
 ```
 lando drupal config:import:single  \
---file="field.field.colorstructure.colorstructure.field_value.yml" \
+--file="field.storage.colorstructure.field_value.yml" \
 --directory="/app/web/modules/custom/customentity/config"
 
 lando drupal config:import:single  \
---file="field.storage.colorstructure.field_value.yml" \
+--file="field.field.colorstructure.colorstructure.field_value.yml" \
 --directory="/app/web/modules/custom/customentity/config"
+
+
 ```
 
 ##### Extra Field of Color Entity
 
 ```
-lando drupal config:import:single  \
---file="field.field.color.color.field_value.yml" \
---directory="/app/web/modules/custom/customentity/config"
 
 lando drupal config:import:single  \
 --file="field.storage.color.field_value.yml" \
 --directory="/app/web/modules/custom/customentity/config"
+
+lando drupal config:import:single  \
+--file="field.field.color.color.field_value.yml" \
+--directory="/app/web/modules/custom/customentity/config"
+
 ```
 
 ### Entity Relation from Color to Color Structure
