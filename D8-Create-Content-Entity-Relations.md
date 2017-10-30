@@ -75,7 +75,7 @@ $ drupal generate:entity:content  \
 ```
 ### Creating Extra Fields
 
-We add 2 new fields called Value to the following entities:
+We need 2 new fields called *Value* in the following entities:
  - Color Structure
  - Color
 
@@ -83,32 +83,24 @@ To make that happen you will need to add these fields to the following files:
  - Color.php
  - Colorstructure.php
 
-Just look how the *name* field is created. On both files you will need to add:
+Just have a good understanding how the *name* field is created because you will use the same principle. So on both files you will need to add:
  - the field to the annotations
  - create getters and setters for that field
  - create the *$field['value'] field instance
 
+### Creating the Entity Relations
 
-
-### Create the delete function
-
-TODO
-
-
-
-### Creating the Relations
+###### Adding the relation to the Color Entity:
 
 We will first add a relation form the *Color* entity to the *Colorstructure* entity.
-Have a look how it is done with the *user_id* and then you will be able to create your relationship.
+Have a deep look on how it is done with the *user_id* and then you will be able to create your relationship. So you will do the following:
+ - add the field to the annotations
+ - create the getters and setters for that field
+ - create the *$field['colorstructure'] field instance 
 
-```
-    $fields['Colorstructure'] = BaseFieldDefinition::create('entity_reference')
-      ->setLabel(t('Colorstructure'))
-      ->setDescription(t('Color Structure.'))
-      ->setSetting('target_type', 'colorstructure')
-      ->setReadOnly(TRUE);
-```
+###### Adding the relation to the Product Entity:
 
+Just as for the Color Entity, but this time you will modify the Product Entity adding this field.
 
 
 
