@@ -206,6 +206,13 @@ drupal config:import:single  \
 --directory="/app/web/modules/custom/customentity/config"
 ```
 
+Once enabled do not forget to clear the caches
+
+```
+drupal cr all
+```
+
+
 # Example 2: Using the content_entity_example
 
 If you are not willing to use the Drupal Console you can do this exercise using the content_entity_example from drupal.og
