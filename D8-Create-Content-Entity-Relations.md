@@ -1,6 +1,6 @@
 # Example 1: Using Drupal Console 
 
-I did this example using the lando environment with Drupal 8.4
+I did this example using the [lando](https://github.com/lando/lando) environment with Drupal 8.4
 
 We want to create 3 Entities. The relationship between them is like this:
 
@@ -80,7 +80,8 @@ First enable the module. After that:
 
 1. Create the Fields with the UI.
 2. Create the Entity Relations with the UI.
-3. Export the configuration files that you created with the UI.
+3. Create a directory inside your custom module.
+3. Export the configuration files that you created with the UI from */admin/config/development/configuration/full/export* to your directory created in the last step.
 
 ```
 $ pwd
@@ -98,8 +99,8 @@ field.storage.product.field_color.yml
 
 ### How to Install this module
 
-1. Enable the module like you always would
-2. Once enabled import the yml files with drupal console or the UI
+1. Enable the module like you always would.
+2. Once enabled import the yml files with drupal console or the UI:
 
 ##### Extra Field of Color Structure
 
@@ -151,32 +152,11 @@ drupal config:import:single  \
 --directory="/app/web/modules/custom/customentity/config"
 ```
 
-## More Info about Relations and Entities in Drupal 8
+# Example 2: Using the content_entity_example
 
+If you are not willing to use the Drupal Console you can do this exercise using the content_entity_example from drupal.og
 
-
-Maybe nice tutorials  
-https://www.agoradesign.at/blog/how-create-custom-entities-bundle-support-drupal-8  
-https://docs.acquia.com/article/lesson-41-entities-content-entities-and-configuration-entities 
-https://docs.acquia.com/articles/drupal-8-fields-entities   
-https://wunder.io/blog/configuration-entities-in-drupal-8/2014-07-14  
-https://www.drupal.org/node/1809494  
-https://www.drupal.org/docs/8/api/entity-api/creating-a-content-entity-type-in-drupal-8  
-
-About bundles  
-https://www.drupal.org/node/2143499
-
-
-
-
-
-
-
-
-
-# Example 1: Using the content_entity_example
-
-## Creating the 1st Content Entity using the examples module
+### Creating the 1st Content Entity using the examples module
 
 First Steps:
 
@@ -190,7 +170,7 @@ Now do some changes
 
 1. Change the Annotation for label in the EntityName class
 
-# Creating the 2nd Content Entity using a relation to the 1st one
+### Creating the 2nd Content Entity using a relation to the 1st one
 
 First Steps:
 
@@ -198,10 +178,4 @@ First Steps:
 2. Define new configurations for your Entity in the *yml files
 3. Remove / Add Fields needed
 
-Define the Entity Relation
-
-(...)
-
-# Example 2: Using the config_entity_example
-
-
+Define the Entity Relations to the 1st Content Entity as a field
