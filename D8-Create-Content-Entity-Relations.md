@@ -113,6 +113,12 @@ field.storage.product.field_color.yml
 
 ### How to Install this module
 
+1. Install a new Drupal Instance
+
+```
+lando drupal site:install standard --langcode="en" --db-type="mysql" --db-host="database" --db-name="drupal8" --db-user="drupal8" --db-pass="drupal8" --db-port="3306" --site-name="d8" --site-mail="admin@example.com" --account-name="admin" --account-mail="admin@example.com" --account-pass="admin" --learning --uri="http://default" --no-interaction --force
+```
+
 1. Enable the module like you always would.
 2. Once enabled import the yml files with drupal console or the UI (the order matters)
 
