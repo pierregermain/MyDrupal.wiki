@@ -108,9 +108,11 @@ Just as for the Color Entity, but this time you will modify the Product Entity.
 
 ### Unit Testing
 
-### Unit Testing
-
 https://www.drupal.org/docs/8/phpunit/phpunit-browser-test-tutorial
+
+and 
+
+examples module content_entity_example
 
 # Example 2: Using the content_entity_example
 
