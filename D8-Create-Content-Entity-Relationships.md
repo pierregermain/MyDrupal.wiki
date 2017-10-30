@@ -1,3 +1,5 @@
+(Delete this file)
+
 # Example 1: Using Drupal Console 
 
 Code: https://github.com/pierregermain/MyDrupal/tree/master/d8/customentity
