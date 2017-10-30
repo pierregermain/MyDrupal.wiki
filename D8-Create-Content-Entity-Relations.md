@@ -192,7 +192,7 @@ drupal config:import:single  \
 ```
 
 ### View Displays
-
+```
 drupal config:import:single  \
 --file="core.entity_view_display.product.product.default.yml" \
 --directory="/app/web/modules/custom/customentity/config"
