@@ -7,7 +7,7 @@
   - Es importante meterlo en `bin`
   - Es importante poder ejecutar composer haciendo `composer` en vez de composer.phar
 
-2. Instalar drupal-composer
+2. Instalar drupal
 
   Para instalar en `~/webapps/some-dir` hacemos
 
@@ -19,7 +19,7 @@ composer create-project drupal-composer/drupal-project:8.x-dev some-dir --stabil
 
   Ver https://github.com/hechoendrupal/drupal-console#download-using-drupalcomposer
 
-4. Instalar drupal
+4. Instalar instancia de drupal
 
 ```
 cd webapps;
