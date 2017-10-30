@@ -83,12 +83,10 @@ To make that happen you will need to add these fields to the following files:
  - Color.php
  - Colorstructure.php
 
-On both files you will need to add:
+Just look how the *name* field is created. On both files you will need to add:
  - the field to the annotations
- - create getters and setters
- - create the field instance
-
-
+ - create getters and setters for that field
+ - create the *$field['value'] field instance
 
 
 
@@ -100,10 +98,16 @@ TODO
 
 ### Creating the Relations
 
-TODO
+We will first add a relation form the *Color* entity to the *Colorstructure* entity.
 
 
-
+```
+    $fields['Colorstructure'] = BaseFieldDefinition::create('entity_reference')
+      ->setLabel(t('Colorstructure'))
+      ->setDescription(t('Color Structure.'))
+      ->setSetting('target_type', 'colorstructure')
+      ->setReadOnly(TRUE);
+```
 
 
 
