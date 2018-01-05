@@ -1,5 +1,5 @@
 ```
-drush dl devel, libraries
+drush dl devel, libraries, kint, search_kint
 drush en devel, libraries, kint
 ```
 Ir a `/admin/config/development/` y activar Kint (en dos sitios)
