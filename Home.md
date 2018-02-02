@@ -33,10 +33,27 @@ proxyHttpsFallbacks:
 ## Installation of D8
 
 ```
-lando init
-lando drupal init
-lando ...
+cd ~
+mkdir lando
+cd lando
+git clone https://github.com/lando/lando/examples
+cp -r lando/examples/drupal8 ./drupal8
+cd drupal8
+vim .lando.yml
+lando composer install
+lando start
+lando
 
+# Get DB connection info
+lando info
+
+# Run drush commands
+cd web
+lando drush status
+
+# Run console commands
+cd web
+lando drupal
 ```
 
 
