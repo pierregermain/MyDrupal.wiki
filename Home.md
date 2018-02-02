@@ -30,7 +30,17 @@ proxyHttpsFallbacks:
   - 4443
 ```
 
-## Installation of D8 & useful commands
+## Installation of D8
+
+```
+lando init
+lando drupal init
+lando ...
+
+```
+
+
+## & useful commands
 
 ```
 lando poweroff
