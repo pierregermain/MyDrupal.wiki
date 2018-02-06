@@ -43,6 +43,7 @@ cd drupal8
 vim .lando.yml
 lando composer install
 lando composer update
+lando composer drupal-scaffold
 lando start
 lando
 
