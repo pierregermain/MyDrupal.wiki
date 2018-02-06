@@ -1,7 +1,20 @@
+# Install
+
+A) With Drupal Console
+
+```
+drupal module:install devel libraries kint search_kint
+```
+
+B) With drush
+
 ```
 drush dl devel, libraries, kint, search_kint
 drush en devel, libraries, kint
 ```
+
+# Activate
+
 Ir a `/admin/config/development/` y activar Kint (en dos sitios)
 
 Desde código hacer:
@@ -9,5 +22,7 @@ Desde código hacer:
 ```
 kint('hola');
 ```
+
+# Twig's
 
 Para habilitar twig debug hacerlo desde el fichero `default.services.yml` (renombrado a `services.yml`) en `/sites/default/`
