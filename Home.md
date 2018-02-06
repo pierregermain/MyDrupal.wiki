@@ -37,7 +37,7 @@ proxyHttpsFallbacks:
 cd ~
 mkdir lando
 cd lando
-git clone https://github.com/lando/lando/examples
+git clone https://github.com/lando/lando
 cp -r lando/examples/drupal8 ./drupal8
 cd drupal8
 vim .lando.yml
