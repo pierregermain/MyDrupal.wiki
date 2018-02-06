@@ -42,6 +42,7 @@ cp -r lando/examples/drupal8 ./drupal8
 cd drupal8
 vim .lando.yml
 lando composer install
+lando composer update
 lando start
 lando
 
