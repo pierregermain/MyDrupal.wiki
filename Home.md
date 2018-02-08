@@ -36,20 +36,32 @@ proxyHttpsFallbacks:
 
 ## Installation of D8
 
+Create lando folder
 ```
 cd ~
 mkdir lando
 cd lando
+```
+
+Get drupal folder from lando examples
+```
 git clone https://github.com/lando/lando
 cp -r lando/examples/drupal8 ./drupal8
 cd drupal8
+```
+
+Edit and start lando
+``` 
 vim .lando.yml
 lando composer install
 lando composer update
 lando composer drupal-scaffold
 lando start
 lando
+```
 
+Nice commands
+```
 # Get DB connection info
 lando info
 
