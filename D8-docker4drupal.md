@@ -8,3 +8,4 @@ Steps:
 3) get the docker `docker-compose.yml` file
 4) run `docker-compose.yml`
 5) Configure : https://wodby.com/stacks/drupal/docs/local/quick-start/
+  https://wodby.com/stacks/drupal/docs/local/permissions/
