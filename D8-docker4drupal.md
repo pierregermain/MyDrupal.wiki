@@ -5,6 +5,14 @@ https://es.slideshare.net/WEBSOLUTIONSHR/docker4drupal-21-for-development
 
 Steps:
 
+1) Edit /etc/hosts
+
+```
+# docker4drupal
+127.0.0.1 drupal.docker.localhost
+127.0.0.1 portainer.drupal.docker.localhost
+```
+
 1) Install Docker https://get.docker.com/
 2) Install Docker compose https://docs.docker.com/compose/install/
 3) get the docker `docker-compose.yml` file and edit it
@@ -20,3 +28,11 @@ Permissions
 sudo groupadd -r -g 82 alpine-www-data
 sudo usermod -a -G alpine-www-data $(id -un)
 ```
+
+6) Configure my project
+
+```
+ sudo chmod 0775 .
+ mkdir web
+```
+
