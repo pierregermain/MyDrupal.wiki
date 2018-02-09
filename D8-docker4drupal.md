@@ -7,8 +7,8 @@ Steps:
 
 1) Install Docker https://get.docker.com/
 2) Install Docker compose https://docs.docker.com/compose/install/
-3) get the docker `docker-compose.yml` file
-4) run `docker-compose.yml`
+3) get the docker `docker-compose.yml` file and edit it
+4) run `docker-compose up -d`
 5) Configure : 
   - https://wodby.com/stacks/drupal/docs/local/quick-start/  
 
