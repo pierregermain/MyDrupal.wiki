@@ -1,0 +1,8 @@
+https://github.com/wodby/docker4drupal
+
+Steps:
+
+1) Install Docker https://get.docker.com/
+2) Install Docker compose https://docs.docker.com/compose/install/
+3) get the docker `docker-compose.yml` file
+4) run `docker-compose.yml`
