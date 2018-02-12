@@ -36,3 +36,12 @@ sudo usermod -a -G alpine-www-data $(id -un)
  mkdir web
 ```
 
+7) If you get problems with file not found have a look at:
+
+```
+docker-compose config
+docker-compose exec nginx ls -lah /var/www/html/
+docker-compose exec nginx ls -lah /var/www/html/web
+docker-compose exec php ls -lah /var/www/html/
+docker-compose exec php ls -lah /var/www/html/web
+```
