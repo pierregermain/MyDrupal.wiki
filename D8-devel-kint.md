@@ -29,8 +29,17 @@ kint('hola');
 Para habilitar twig debug hacerlo desde el fichero `default.services.yml` (renombrado a `services.yml`) en `/sites/default/`
 
 # Debug 
+
+From Twig:
+
 ```
 {{ dump(_context|keys) }}
 {{ kint(_context|keys) }}
 
+```
+
+From Php:
+
+```
+    kint(array_keys($variables));
 ```
