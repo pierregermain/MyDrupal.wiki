@@ -31,4 +31,6 @@ Para habilitar twig debug hacerlo desde el fichero `default.services.yml` (renom
 # Debug 
 ```
 {{ dump(_context|keys) }}
+{{ kint(_context|keys) }}
+
 ```
