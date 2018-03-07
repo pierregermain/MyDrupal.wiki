@@ -42,4 +42,5 @@ From Php:
 
 ```
     kint(array_keys($variables));
+    dump($variables);
 ```
