@@ -16,16 +16,7 @@ drush en devel, libraries, kint
 
 # Activate
 
-## Automatically
-
-```
-drupal site:mode dev
-drupal site:mode prod
-```
-
-## Manually
-
-Ir a `/admin/config/development/` y activar Kint (en dos sitios)
+Go to `/admin/config/development/` y activar Kint (en dos sitios)
 
 Desde código hacer:
 
