@@ -16,9 +16,10 @@ drush en devel, libraries, kint
 
 # Activate
 
-Go to `/admin/config/development/` y activar Kint (en dos sitios)
+Go to `/admin/config/development/` 
+and activate Kint (in 2 places)
 
-Desde código hacer:
+From code test this:
 
 ```
 kint('hola');
