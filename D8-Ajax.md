@@ -8,7 +8,7 @@ Links:
 
 Demo:
 
-  - https://github.com/pierregermain/MyDrupal/tree/master/ajax_demo
+  - https://github.com/pierregermain/MyDrupal/tree/master/d8/ajax_demo
 
 Pasos:
 
