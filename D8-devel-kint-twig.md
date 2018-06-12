@@ -45,3 +45,7 @@ From Php:
     kint(array_keys($variables));
     dump($variables);
 ```
+
+# Twig Reference
+
+https://github.com/vito/chyrp/wiki/Twig-Reference
