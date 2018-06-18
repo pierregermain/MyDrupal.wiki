@@ -21,3 +21,5 @@ function mymodule_update_7102() {
   features_revert(array('myfeature' => $components));
 }
 ```
+
+Apply it using localhost/update.php
