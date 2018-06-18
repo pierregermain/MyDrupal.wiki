@@ -1,7 +1,10 @@
-
-LINK:
+# Info
 
 https://www.deliciouscreative.com/blog/run-drupal-updates-directly-after-enabling-deployment-module
+
+http://befused.com/drupal/site-deployment-module
+
+# Example
 
 ```
 /**
@@ -22,4 +25,4 @@ function mymodule_update_7102() {
 }
 ```
 
-Apply it using localhost/update.php
+Apply going to update.php
