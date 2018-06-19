@@ -1,3 +1,7 @@
+# Debug themes
+
+https://www.drupal.org/docs/7/theming/overriding-themable-output/working-with-template-suggestions
+
 # Debuggear el instalador de un módulo.
 
 Es práctico usar mensajes del tipo:
