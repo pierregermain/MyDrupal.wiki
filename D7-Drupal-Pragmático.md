@@ -1,3 +1,7 @@
+# Updating
+
+https://www.drupal.org/docs/7/creating-custom-modules/howtos/examples-for-database-update-scripts-using-hook_update_n-how
+
 # Pasar Variables a JS desde Drupal en plan global
 
 ### Desde tu php
