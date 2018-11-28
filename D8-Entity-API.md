@@ -20,12 +20,23 @@ where `node` is the entity type
 ## Build Queries
 
 ```
+// Example 1
 $query
  ->condition('type', 'article')
  ->range(0,10)
  ->sort('created', 'DESC');
 $ids = $query->execute();
+
+// Example 2
+$query
+ ->condition('type', ['article', 'page'], 'IN');
+$or = $query->orConditionGroup()
+ ->condition('title', 'Drupal', 'CONTAINS')
+$query->condition($or);
+$ids = $query->execute();
+
 ```
 More info at the `QueryInterface` class (especially the `condition()` method.
+Important: Queries for the Node entity take access restrictions into account using the context.
 
 
