@@ -1,14 +1,64 @@
 # Drupal 8 Entity API
 
+(this is a stub)
+
 # Info from Drupal.org
 
 [Original Link](https://www.drupal.org/docs/8/api/entity-api/introduction-to-entity-api-in-drupal-8)
+
+2 types of methods (available extending Interfaces):
+ - Generic: `$entity->id()`
+ - Entity `type`: `$node->getTitle()`
+
+2 types of Entity Types:
+ - Configuration Entity
+ - Content Entity:
+
+About Bundles:
+ - They are Configuration Entities to enhance a Content Entity.
+
+About Annotations:
+ - Your will need to use them when creating a Entity Type.
+ - At runtime D8 uses the *doctrine annotation parser* to turn the Entity into an PHP Object.
+
+About Handlers:
+ - Defined in the Entity Annotation
+ - Common Handlers:
+   - Storage Handler `"storage" = "Drupal\node\NodeStorage",`
+   - Form Handler
+   ```
+   "form" = {
+   "add" = "Drupal\block\BlockForm",
+   "edit" = "Drupal\block\BlockForm",
+   "delete" = "Drupal\block\Form\BlockDeleteForm",
+   }
+   ```
+   - View builder `"view_builder" = "Drupal\node\NodeViewBuilder",`
+   - List builder
+   - Route provider
+   - Access
+   - Views data
+   - Storage schema
+   - Translation
+
+About Links
+ - Defined in the Entity Annotation (Content and Configuration)
+ - To make these links accessible:
+  - your module will need to implement its own routing.yml file
+  - or use a `route_provider` handler in the entity annotation.
+
+
+
+
+
+
+
 
 ---
 
 # Info from the Book "Drupal 8 Module Development"
 
-## Getting Data
+## Getting Data from Entities
 
 We use the `entity.query` service (`QueryFactory`) to get our data.
 
