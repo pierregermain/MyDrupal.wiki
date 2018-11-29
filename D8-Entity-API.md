@@ -1,5 +1,7 @@
 # Drupal 8 Entity API
 
+[Introduction](https://www.drupal.org/docs/8/api/entity-api/introduction-to-entity-api-in-drupal-8)
+
 ## Getting Data
 
 We use the `entity.query` service (`QueryFactory`) to get our data.
