@@ -58,6 +58,8 @@ About Links
 
 # Info from the Book "Drupal 8 Module Development"
 
+(Have a look at this [readme](https://github.com/pierregermain/MyDrupal/tree/master/d8/hello_world))
+
 ## Getting Data from Entities
 
 We use the `entity.query` service (`QueryFactory`) to get our data.
