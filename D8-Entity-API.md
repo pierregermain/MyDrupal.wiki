@@ -1,6 +1,6 @@
 # Drupal 8 Entity API
 
-## Info from Drupal.org
+# Info from Drupal.org
 
 [Original Link](https://www.drupal.org/docs/8/api/entity-api/introduction-to-entity-api-in-drupal-8)
 
