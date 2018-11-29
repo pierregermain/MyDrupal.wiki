@@ -1,6 +1,12 @@
 # Drupal 8 Entity API
 
-[Introduction](https://www.drupal.org/docs/8/api/entity-api/introduction-to-entity-api-in-drupal-8)
+## Info from Drupal.org
+
+[Original Link](https://www.drupal.org/docs/8/api/entity-api/introduction-to-entity-api-in-drupal-8)
+
+---
+
+# Info from the Book "Drupal 8 Module Development"
 
 ## Getting Data
 
