@@ -8,7 +8,7 @@
 
 2 types of methods (available extending Interfaces):
  - Generic: `$entity->id()`
- - Entity `type`: `$node->getTitle()`
+ - Entity *type*: `$node->getTitle()`
 
 2 types of Entity Types:
  - Configuration Entity
