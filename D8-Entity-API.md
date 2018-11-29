@@ -18,7 +18,7 @@ About Bundles:
  - They are Configuration Entities to enhance a Content Entity.
 
 About Annotations:
- - Your will need to use them when creating a Entity Type.
+ - You will need to use them when creating a Entity Type.
  - At runtime D8 uses the *doctrine annotation parser* to turn the Entity into an PHP Object.
 
 About Handlers:
@@ -44,8 +44,8 @@ About Handlers:
 About Links
  - Defined in the Entity Annotation (Content and Configuration)
  - To make these links accessible:
-  - your module will need to implement its own routing.yml file
-  - or use a `route_provider` handler in the entity annotation.
+    - your module will need to implement its own routing.yml file
+    - or use a `route_provider` handler in the entity annotation.
 
 
 
