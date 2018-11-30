@@ -12,6 +12,8 @@
  - [Configuration Entity](https://www.drupal.org/docs/8/api/entity-api/configuration-entity)
  - [Content Entity](https://www.drupal.org/docs/8/api/entity-api/content-entity)
    - [Building](https://www.drupal.org/docs/8/api/entity-api/create-a-custom-content-entity) a Content Entity without Bundle.
+   - Creating a custom [content type](https://www.drupal.org/docs/8/api/entity-api/creating-a-custom-content-type-in-drupal-8) that has 2 fields.
+     - [Adding a field](https://www.drupal.org/docs/8/api/entity-api/programming-custom-fields-into-your-content-type) to that custom content type: Add them with the UI, [export them](https://www.drupal.org/docs/8/api/entity-api/using-the-ui-to-export-the-code-for-your-custom-fields) and lastly modify the yml files created.
 
 About Bundles:
  - They are Configuration Entities to enhance a Content Entity.
