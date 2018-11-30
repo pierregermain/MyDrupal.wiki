@@ -6,7 +6,7 @@
 
 2 types of methods (available extending Interfaces):
  - Generic: `$entity->id()`
- - Entity `type`: `$node->getTitle()`
+ - Entity *type*: `$node->getTitle()`
 
 2 types of Entity Types:
  - [Configuration Entity](https://www.drupal.org/docs/8/api/entity-api/configuration-entity)
@@ -19,7 +19,7 @@ About Bundles:
  - More (info)[https://www.drupal.org/docs/8/api/entity-api/bundles]
 
 About Annotations:
- - Your will need to use them when creating a Entity Type.
+ - You will need to use them when creating a Entity Type.
  - At runtime D8 uses the *doctrine annotation parser* to turn the Entity into an PHP Object.
 
 About Handlers:
@@ -45,8 +45,8 @@ About Handlers:
 About Links
  - Defined in the Entity Annotation (Content and Configuration)
  - To make these links accessible:
-  - your module will need to implement its own routing.yml file
-  - or use a `route_provider` handler in the entity annotation.
+    - your module will need to implement its own routing.yml file
+    - or use a `route_provider` handler in the entity annotation.
 
 
 # [Entity Types](https://www.drupal.org/docs/8/api/entity-api/entity-types)
@@ -92,6 +92,8 @@ More [info](https://www.drupal.org/docs/8/api/entity-api/working-with-the-entity
 ---
 
 # Info from the Book "Drupal 8 Module Development"
+
+(Have a look at this [readme](https://github.com/pierregermain/MyDrupal/tree/master/d8/hello_world))
 
 ## Getting Data from Entities
 
