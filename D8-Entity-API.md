@@ -2,20 +2,21 @@
 
 (this is a stub)
 
-# Info from Drupal.org
-
-[Original Link](https://www.drupal.org/docs/8/api/entity-api/introduction-to-entity-api-in-drupal-8)
+# [Introduction](https://www.drupal.org/docs/8/api/entity-api/introduction-to-entity-api-in-drupal-8)
 
 2 types of methods (available extending Interfaces):
  - Generic: `$entity->id()`
  - Entity `type`: `$node->getTitle()`
 
 2 types of Entity Types:
- - Configuration Entity
- - Content Entity:
+ - [Configuration Entity](https://www.drupal.org/docs/8/api/entity-api/configuration-entity)
+ - [Content Entity](https://www.drupal.org/docs/8/api/entity-api/content-entity)
+   - [Building](https://www.drupal.org/docs/8/api/entity-api/create-a-custom-content-entity) a Content Entity without Bundle.
 
 About Bundles:
  - They are Configuration Entities to enhance a Content Entity.
+ - Example: `Article` and `Basic Page` are Node Bundles.
+ - More (info)[https://www.drupal.org/docs/8/api/entity-api/bundles]
 
 About Annotations:
  - Your will need to use them when creating a Entity Type.
@@ -48,8 +49,42 @@ About Links
   - or use a `route_provider` handler in the entity annotation.
 
 
+# [Entity Types](https://www.drupal.org/docs/8/api/entity-api/entity-types)
 
+ - They are [typed objects](https://en.wikipedia.org/wiki/Type_class) defining a class that can be instanciated.
 
+ - Namespace: `\Drupal\[module_name]\Entity`
+ - Directory: `src/Entity`
+ - Annotations to be used: (\Drupal\Core\Entity\Annotation\EntityType)[https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Entity%21Annotation%21EntityType.php/class/EntityType/8]
+ - Naming: Entity type names should be prefixed with the module name if the entity type and module name aren't the same.
+ - Interfaces: [type hint]()functions and methods with Interfaces instead of classes.
+     - Use descriptive method names starting with get/set/is only where needed. For example to access `$node->status` you will use `$node->isPublished()`
+ - Discoverability: Don't forget the `id` annotation key. 
+
+Have a look at the[Node Entity](https://api.drupal.org/api/drupal/core%21modules%21node%21src%21Entity%21Node.php/class/Node/8.2.x)
+
+Have a look at [Drupal 8 Entities Diagram](https://www.drupal.org/files/classDrupal_Entities.png)
+
+# Working with the Entity API
+
+ - Generic methods:
+
+    ```
+    Entity::create()
+    Entity::load()
+    Entity::save()
+    Entity::id()
+    Entity::bundle()
+    Entity::isNew()
+    Entity::label()
+    ```
+ - More methods:
+
+    ```
+    $entity->toUrl()->toString();
+    $entity->access();
+    ```
+More [info](https://www.drupal.org/docs/8/api/entity-api/working-with-the-entity-api)
 
 
 
