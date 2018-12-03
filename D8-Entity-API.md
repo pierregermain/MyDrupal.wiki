@@ -20,11 +20,11 @@ About Bundles:
  - Example: `Article` and `Basic Page` are Node Bundles.
  - More (info)[https://www.drupal.org/docs/8/api/entity-api/bundles]
 
-About Annotations:
+About [Annotations](https://www.drupal.org/docs/8/api/entity-api/structure-of-an-entity-annotation):
  - You will need to use them when creating a Entity Type.
  - At runtime D8 uses the *doctrine annotation parser* to turn the Entity into an PHP Object.
 
-About Handlers:
+About [Handlers](https://www.drupal.org/docs/8/api/entity-api/handlers):
  - Defined in the Entity Annotation
  - Common Handlers:
    - Storage Handler `"storage" = "Drupal\node\NodeStorage",`
@@ -53,7 +53,7 @@ About Links
 
 # [Entity Types](https://www.drupal.org/docs/8/api/entity-api/entity-types)
 
- - They are [typed objects](https://en.wikipedia.org/wiki/Type_class) defining a class that can be instanciated.
+ - They are [typed objects](https://en.wikipedia.org/wiki/Type_class) defining a class that can be instanciated. 
 
  - Namespace: `\Drupal\[module_name]\Entity`
  - Directory: `src/Entity`
@@ -88,14 +88,33 @@ Have a look at [Drupal 8 Entities Diagram](https://www.drupal.org/files/classDru
     ```
 More [info](https://www.drupal.org/docs/8/api/entity-api/working-with-the-entity-api)
 
+ - Entity API implements [Typed Data](https://www.drupal.org/node/1794140)
+    - [Examples](https://www.drupal.org/docs/8/api/entity-api/entity-api-implements-typed-data-api)
+ - Example of a [Content Entity](https://www.drupal.org/docs/8/api/entity-api/creating-a-content-entity-type-in-drupal-8)
+ - Example of [Field Definition](https://www.drupal.org/docs/8/api/entity-api/defining-and-using-content-entity-field-definitions)
+    - Type of [Fields, Widgets and Formatters](https://www.drupal.org/docs/8/api/entity-api/fieldtypes-fieldwidgets-and-fieldformatters)
+    - Creating a [custom field](https://www.drupal.org/docs/8/api/entity-api/upgrading-code-snippets-module-to-drupal-8-creating-a-custom-field)
+    - Creating [Computed Fields](https://www.drupal.org/docs/8/api/entity-api/dynamicvirtual-field-values-using-computed-field-property-classes)
+ - Entities and [multilang](https://www.drupal.org/docs/8/api/entity-api/entity-translation-api)
+ - About [Displays](https://www.drupal.org/docs/8/api/entity-api/display-modes-view-modes-and-form-modes)
+ - Make a Entity [searchable](https://www.drupal.org/docs/8/api/entity-api/making-the-content-entity-searchable)
+ - Make a Entity [revisionable](https://www.drupal.org/docs/8/api/entity-api/making-an-entity-revisionable) and [publishable](https://www.drupal.org/docs/8/api/entity-api/converting-a-content-entity-type-to-be-revisionable-and-publishable)
 
 
 
 ---
 
+# Your own custom entity and plugin type
+
+TODO: Insert data from the book
+
+---
+
 # Info from the Book "Drupal 8 Module Development"
 
-(Have a look at this [readme](https://github.com/pierregermain/MyDrupal/tree/master/d8/hello_world))
+ - Have a look at this [readme](https://github.com/pierregermain/MyDrupal/tree/master/d8/hello_world)
+ - original code at [packtpublishing](https://github.com/PacktPublishing/Drupal-8-Module-Development)
+
 
 ## Getting Data from Entities
 
