@@ -16,7 +16,7 @@ cd webapps;
 composer create-project drupal-composer/drupal-project:8.x-dev some-dir --stability dev --no-interaction
 ```
 
-**Have a look if you need to `sudo apt-get install` some dependencies. And do not forget to restart the service apache2**
+**Have a look if you need to `sudo apt-get install` some dependencies. And do not forget to restart the service `apache2`**
 
 ## To install new module
 
