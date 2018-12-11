@@ -4,17 +4,19 @@
 
  https://getcomposer.org/download/
 
-  - Es importante meterlo en `bin`
-  - Es importante poder ejecutar composer haciendo `composer` en vez de composer.phar
+  - It's important to put composer in a `bin` folder
+  - It's important to be able to execute composer using `composer` instead of `composer.phar`
 
-2. Instalar drupal
+2. Install drupal
 
-Para instalar en `~/webapps/some-dir` hacemos
+To install drupal in `~/webapps/some-dir` we do
 
 ```
 cd webapps;
 composer create-project drupal-composer/drupal-project:8.x-dev some-dir --stability dev --no-interaction
 ```
+
+Have a look if you need to `sudo apt-get install` some dependencies
 
 ## To install new module
 
