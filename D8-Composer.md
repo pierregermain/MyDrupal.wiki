@@ -2,7 +2,7 @@
 
 1. Install composer
 
- https://getcomposer.org/download/
+    https://getcomposer.org/download/
 
   - It's important to put composer in a `bin` folder
   - It's important to be able to execute composer using `composer` instead of `composer.phar`
