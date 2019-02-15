@@ -1,4 +1,4 @@
-[Acquia Certified Back End Specialist Exam](
+[Acquia Certified Back End Specialist](
 https://drupalize.me/guide/acquia-certified-back-end-specialist-exam)
 
 What you need to learn:
