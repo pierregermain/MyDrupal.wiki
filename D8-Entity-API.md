@@ -4,7 +4,7 @@
 
 **(this is a stub)**
 
-**[Good cheat sheat](https://www.metaltoad.com/blog/drupal-8-entity-api-cheat-sheet)**
+**[---> Link to cheat sheat <---](https://www.metaltoad.com/blog/drupal-8-entity-api-cheat-sheet)**
 
 ---
 
