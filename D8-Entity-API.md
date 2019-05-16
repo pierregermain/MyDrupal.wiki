@@ -18,7 +18,7 @@
 About Bundles:
  - They are Configuration Entities to enhance a Content Entity.
  - Example: `Article` and `Basic Page` are Node Bundles.
- - More (info)[https://www.drupal.org/docs/8/api/entity-api/bundles]
+ - More [info](https://www.drupal.org/docs/8/api/entity-api/bundles)
 
 About [Annotations](https://www.drupal.org/docs/8/api/entity-api/structure-of-an-entity-annotation):
  - You will need to use them when creating a Entity Type.
