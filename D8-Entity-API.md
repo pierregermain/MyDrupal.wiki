@@ -1,6 +1,10 @@
 # Drupal 8 Entity API
 
-(this is a stub)
+**(this is a stub)**
+
+# Good cheat sheat
+
+https://www.metaltoad.com/blog/drupal-8-entity-api-cheat-sheet
 
 # [Introduction](https://www.drupal.org/docs/8/api/entity-api/introduction-to-entity-api-in-drupal-8)
 
