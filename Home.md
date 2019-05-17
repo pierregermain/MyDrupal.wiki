@@ -14,3 +14,7 @@ docker run -it --rm -v "%cd%":/app -w /app hussainweb/drupal-code-quality:latest
 
 on your directory you want to check
 with code sniffer I have Drupal,DrupalPractice
+
+or
+
+https://glamanate.com/blog/proper-introduction-drupal-check?utm_source=The+Weekly+Drop&utm_medium=email&utm_campaign=The_Weekly_Drop_Issue_388_05_16_2019
