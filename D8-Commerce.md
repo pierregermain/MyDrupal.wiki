@@ -1,56 +1,82 @@
-Understand:
+Understand: 
  - Product Attributes & Variations https://drupalcommerce.org/user-guide/product-attributes-variations
 
 # Get publication entities
 
 ```
-  function getPublicationsEntities() {
+function getPublicationsEntities() {
 
-    // Get the entities ID
-    $bundle = 'publication';
-    $query = \Drupal::entityQuery('commerce_product');
-    $query->condition('type', $bundle);
-    $entity_ids = $query->execute();
-    // Load the entity
-    $entities = \Drupal::entityTypeManager()->getStorage('commerce_product')->loadMultiple($entity_ids);
+  // Get the entities ID
+  $bundle = 'publication';
+  $query = \Drupal::entityQuery('commerce_product');
+  $query->condition('type', $bundle);
+  $entity_ids = $query->execute();
+  // Load the entity
+  $entities = \Drupal::entityTypeManager()->getStorage('commerce_product')->loadMultiple($entity_ids);
 
-    return $entities;
-  }
+  return $entities;
+}
 ```
 
 # Query Orders
 
 ```
-    // Get orders using entityQuery
-    $order_ids = \Drupal::entityQuery('commerce_order')
-      ->condition('order_id', $order_id)
-      ->condition('state', $state)
-      ->execute();
+// Get orders using entityQuery
+$order_ids = \Drupal::entityQuery('commerce_order')
+  ->condition('order_id', $order_id)
+  ->condition('state', $state)
+  ->execute();
 
-    // Now we work with the found order
-    foreach ($order_ids as $order_id) {
+// Now we work with the found order
+foreach ($order_ids as $order_id) {
 
-      // Load entity
-      $order = \Drupal\commerce_order\Entity\Order::load($order_id);
+  // Load entity
+  $order = \Drupal\commerce_order\Entity\Order::load($order_id);
 
-      // Change Timestamp
-      $order->setChangedTime(time());
-      $order->set('state', 'fulfillment')->save();
+  // Change Timestamp
+  $order->setChangedTime(time());
+  $order->set('state', 'fulfillment')->save();
 
 }
 ```
+Understand: 
+ - Product Attributes & Variations https://drupalcommerce.org/user-guide/product-attributes-variations
 
-# Query Product Variations
+# Get publication entities
 
 ```
-    // Get ids using entityQuery.
-    $ids = \Drupal::entityQuery('commerce_product_variation')
-      ->condition('field_newsletter_diffusion_date', $today)
-      ->execute();
+function getPublicationsEntities() {
 
-    // Now we work with the found ids.
-    foreach ($ids as $id) {
-      // Load entity
-      $entity = \Drupal\commerce_product\Entity\ProductVariation::load($id);
+  // Get the entities ID
+  $bundle = 'publication';
+  $query = \Drupal::entityQuery('commerce_product');
+  $query->condition('type', $bundle);
+  $entity_ids = $query->execute();
+  // Load the entity
+  $entities = \Drupal::entityTypeManager()->getStorage('commerce_product')->loadMultiple($entity_ids);
 
-    }
+  return $entities;
+}
+```
+
+# Query Orders
+
+```
+// Get orders using entityQuery
+$order_ids = \Drupal::entityQuery('commerce_order')
+  ->condition('order_id', $order_id)
+  ->condition('state', $state)
+  ->execute();
+
+// Now we work with the found order
+foreach ($order_ids as $order_id) {
+
+  // Load entity
+  $order = \Drupal\commerce_order\Entity\Order::load($order_id);
+
+  // Change Timestamp
+  $order->setChangedTime(time());
+  $order->set('state', 'fulfillment')->save();
+
+}
+```
