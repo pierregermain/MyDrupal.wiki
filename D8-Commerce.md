@@ -45,3 +45,18 @@ Understand:
 
 }
 ```
+
+# Query Product Variations
+
+```
+    // Get ids using entityQuery.
+    $ids = \Drupal::entityQuery('commerce_product_variation')
+      ->condition('field_newsletter_diffusion_date', $today)
+      ->execute();
+
+    // Now we work with the found ids.
+    foreach ($ids as $id) {
+      // Load entity
+      $entity = \Drupal\commerce_product\Entity\ProductVariation::load($id);
+
+    }
