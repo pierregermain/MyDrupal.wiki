@@ -32,12 +32,6 @@ Understand:
 
       // Load entity
       $order = \Drupal\commerce_order\Entity\Order::load($order_id);
-      drupal_set_message('Order Number: ' . $order->getOrderNumber());
-      drupal_set_message('Order State: ' . $order->getState()->getID());
-      $timestamp = $order->getChangedTime();
-      drupal_set_message('Timestamp: ' . date('Y/m/d - H:i:s', $timestamp));
-
-      drupal_set_message('**** We could change now the timestamp, List of fields ****');
 
       // Change Timestamp
       $order->setChangedTime(time());
