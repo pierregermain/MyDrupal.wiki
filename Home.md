@@ -1,5 +1,11 @@
 # MyDrupal Wiki
 
+# Attempting to re-run cron while it is already running.
+
+```
+DELETE FROM semaphore WHERE name='cron'
+```
+
 ## Cache
 
 - [Disable Drupal 8 caching during development](https://www.drupal.org/node/2598914)
