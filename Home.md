@@ -1,10 +1,13 @@
 # MyDrupal Wiki
 
-# Attempting to re-run cron while it is already running.
+## Attempting to re-run cron while it is already running.
 
 ```
 DELETE FROM semaphore WHERE name='cron'
 ```
+## Examples
+
+https://git.drupalcode.org/project/examples
 
 ## Cache
 
