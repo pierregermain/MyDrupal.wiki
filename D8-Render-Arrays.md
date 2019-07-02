@@ -6,5 +6,16 @@ Two Main Parts:
   - Render caching
 2. Render pipeline
 
+Render Element Properties:
+
+ - `#markup` for simple HTML
+ - `#theme` for using a template file
+ - `#type` encapsulates complexity and will be tranformed to `#markup` or `#theme` automatically.
+
+Value Properties:
+ - `#prefix`, `#title`, `#weight`
+
+Callable Properties:
+ - `#pre_render`, `#post_render`
 
 
