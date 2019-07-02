@@ -29,3 +29,18 @@ $output = array(
   '#url' => 'about',
 );
 ```
+For using a #item_list this implementation is onde in the drupal_common_theme()
+
+```
+'item_list' => array(
+  'variables' => array(
+    'items' => array(),
+    'title' => '',
+    'list_type' => 'ul',
+    'wrapper_attributes' => array(),
+    'attributes' => array(),
+    'empty' => NULL,
+    'context' => array()
+  ),
+),
+```
