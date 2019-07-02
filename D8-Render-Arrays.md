@@ -1,24 +1,26 @@
 [Drupalizeme](https://drupalize.me/tutorial/render-api-overview?p=2766)
 
-Two Main Parts:
+## Two Main Parts:
 1. Render arrays:
     - Render elements
     - Render caching
 2. Render pipeline
 
-Render Element Properties:
+## Render Element Properties:
 
  - `#markup` for simple HTML
  - `#theme` for using a template file
  - `#type` encapsulates complexity and will be tranformed to `#markup` or `#theme` automatically.
 
-Value Properties:
+## Value Properties:
  - `#prefix`, `#title`, `#weight`
 
-Callable Properties:
+## Callable Properties:
  - `#pre_render`, `#post_render`
 
-For example, for a link you will use:
+## Examples
+
+For a link you will use:
 
 ```
 $output = array(
