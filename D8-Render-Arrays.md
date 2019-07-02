@@ -44,3 +44,17 @@ For using a `#item_list` this implementation is defined in the drupal_common_the
   ),
 ),
 ```
+
+So, to define instanciate an `item_list` we would do 
+
+```
+$list = array(
+  '#theme' = 'item_list',
+  '#title' => Drupal::t('A list of items'),
+  '#items' => array(
+    array('value' => Drupal::t('Item one')),
+    array('value' => Drupal::t('Item two'), 'attributes' => array('class' => 'blue')),
+  ),
+  '#attributes' => array('class' => array('my-item-list')),
+);
+```
