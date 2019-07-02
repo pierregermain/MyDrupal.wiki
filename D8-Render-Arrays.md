@@ -29,7 +29,7 @@ $output = array(
   '#url' => 'about',
 );
 ```
-For using a #item_list this implementation is onde in the drupal_common_theme()
+For using a `#item_list` this implementation is defined in the drupal_common_theme()
 
 ```
 'item_list' => array(
