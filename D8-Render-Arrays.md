@@ -18,4 +18,12 @@ Value Properties:
 Callable Properties:
  - `#pre_render`, `#post_render`
 
+For example, for a link you will use:
 
+```
+$output = array(
+  '#type' => 'link',
+  '#title' => 'About',
+  '#url' => 'about',
+);
+```
