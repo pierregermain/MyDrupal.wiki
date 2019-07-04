@@ -58,3 +58,12 @@ $list = array(
   '#attributes' => array('class' => array('my-item-list')),
 );
 ```
+
+# Render Elements
+
+They are shortcuts to render elements. Ex.) Links and Forms.
+
+We use the #type to render predefined elements.
+
+[api](https://api.drupal.org/api/drupal/elements/8.7.x)
+
