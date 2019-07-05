@@ -67,3 +67,72 @@ We use the #type to render predefined elements.
 
 [api](https://api.drupal.org/api/drupal/elements/8.7.x)
 
+# Output content with template files
+
+Example:
+
+### From the controller
+
+```
+$build['marquee'] = [
+  '#theme' => 'render_example_marquee',
+  '#content' => $this->t('Hello world!'),
+  '#attributes' => [
+    'class' => ['my-marquee-element'],
+    'direction' => 'right',
+  ],
+];
+```
+
+### From the theme hook
+
+
+```
+/**
+ * Implements hook_theme().
+ */
+function render_example_theme() {
+  return [
+    'render_example_marquee' => [
+      'variables' => [
+        'content' => '',
+        'attributes' => array(),
+      ],
+    ],
+  ];
+}
+```
+
+### From the twig file
+
+```
+{#
+/**
+ * @file
+ * Default theme implementation for the marquee render element.
+ *
+ * Available variables:
+ * - attributes: Attributes for the marquee tag.
+ * - content: The text to display within the marquee tag.
+ *
+ * @ingroup themeable
+ * @ingroup render_example
+ */
+#}
+<marquee{{ attributes }}>{{ content }}</marquee>
+```
+
+### From the theme preprocess
+
+```
+function template_preprocess_render_example_marquee(&$variables) {
+  // The $variables array contains the same keys as in the hook_theme() implementation
+  // by default. Any new values added will be new variables available in the
+  // template file.
+  $variables['direction'] = $variables['attributes']['direction'];
+  // Convert attributes to a proper \Drupal\Core\Template\Attribute object.
+  $variables['attributes'] = new Attribute($variables['attributes']);
+}
+```
+
+
