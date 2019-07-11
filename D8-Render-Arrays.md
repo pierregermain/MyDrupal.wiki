@@ -135,4 +135,119 @@ function template_preprocess_render_example_marquee(&$variables) {
 }
 ```
 
+# Big example
+
+```
+
+  /**
+   * Examples of defining content using renderable arrays.
+   *
+   * Methods on a controller that are the target of a route should return a
+   * renderable array which contains any content to display for that route.
+   */
+  public function testArrays($grouped) {
+
+    $build = [];
+
+    // Simple markup example.
+    $build['simple'] = [
+      '#markup' => '<p>' . t('markup of simple markup') . '</p>',
+      '#description' => t('Example of using #markup'),
+    ];
+
+    // Example of using prefix and suffix.
+    $build['simple_extras'] = [
+      '#description' => t('Example of using #prefix and #suffix'),
+      // Note the addition of '#type' => 'markup' in this example compared to
+      // the one above. Because #markup is such a commonly used element type you
+      // can exclude the '#type' => 'markup' line and it will be assumed
+      // automatically if the '#markup' property is present.
+      '#type' => 'markup',
+      '#markup' => '<p>' . t('This one adds a prefix and suffix, which put a blockqoute tag around the item.') . '</p>',
+      '#prefix' => '<blockquote>',
+      '#suffix' => '</blockquote>',
+    ];
+
+    // Example of using theme hook.
+    $build['theme_element'] = [
+      // The '#theme' property can be set to any valid theme hook. For more
+      // information about theme hooks, and to discover available theme hooks
+      // that you can use when creating render arrays see the documentation for
+      // hook_theme().
+      //
+      // Many of the most commonly used theme hooks are defined in
+      // drupal_common_theme().
+      '#theme' => 'item_list',
+      '#title' => t('Example of using #theme'),
+      // The #items property is specific to the 'item_list' theme hook, and
+      // corresponds to the variable {{ items }} in the item-list.twig.html
+      // template file.
+      '#items' => [
+        t('This is an item in the list'),
+        t('This is some more text that we need in the list'),
+      ],
+    ];
+
+    // Render arrays can be nested any level deep. This allows you to group
+    // like things together. A great example of this is the $page array used in
+    // conjunction with the page.html.twig template. The top level contains all
+    // the regions, each of which contain the blocks placed in that region,
+    // which in turn contain their own content. In fact, when this array is
+    // ultimately displayed on a page it will be as part of the $page array.
+    $build['nested_example'] = [
+      '#description' => t('Example of nesting elements'),
+      '#markup' => '<p>' . t('markup of nested_example') . '</p>',
+      'nested_child_element' => [
+        // An un-ordered list of links.
+        // See /core/modules/system/templates/item-list.html.twig.
+        '#theme' => 'item_list',
+        '#title' => t('Links'),
+        '#list_type' => 'ol',
+        '#items' => [
+          'one', 'two',
+        ],
+      ],
+    ];
+
+    // Example of adding a link to a nested array
+    $build['nested_example']['another_nested_child'] = [
+      // See \Drupal\Core\Render\Element\Link.
+      '#type' => 'link',
+      '#title' => t('A link to example.com'),
+      '#url' => 'https://example.com',
+    ];
+
+    $output = [];
+    // We are going to create a new output render array that pairs each
+    // example with a set of helper render arrays. These are used to display
+    // the description as a title and the unrendered content alongside the
+    // examples.
+    foreach (Element::children($build) as $key) {
+      if (isset($build[$key])) {
+        $output[$key] = [
+          '#theme' => 'render_array',
+          'description' => [
+            '#type' => 'markup',
+            '#markup' => isset($build[$key]['#description']) ? $build[$key]['#description'] : '',
+          ],
+          'rendered' => $build[$key],
+          'unrendered' => [
+            '#type' => 'markup',
+            '#markup' => htmlentities(Variable::export($build[$key])),
+          ],
+        ];
+      }
+    }
+
+    foreach (Element::properties($build) as $key) {
+      $output[$key] = $build[$key];
+    }
+
+    $rendered = \Drupal::service('renderer')->render($output);
+
+    var_dump($rendered);die;
+    return $rendered;
+
+  }
+```
 
