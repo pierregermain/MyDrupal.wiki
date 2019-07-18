@@ -125,6 +125,9 @@ function render_example_theme() {
 ### From the theme preprocess
 
 ```
+/**
+ * Implements hook_preprocess_HOOK().
+ */
 function template_preprocess_render_example_marquee(&$variables) {
   // The $variables array contains the same keys as in the hook_theme() implementation
   // by default. Any new values added will be new variables available in the
@@ -134,6 +137,12 @@ function template_preprocess_render_example_marquee(&$variables) {
   $variables['attributes'] = new Attribute($variables['attributes']);
 }
 ```
+
+where:
+ - "template" is the name of the template or module
+ - "render_example_marquee" is the name of the theme
+
+
 
 # Big example
 
