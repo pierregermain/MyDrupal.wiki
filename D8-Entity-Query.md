@@ -4,6 +4,7 @@
 ```
 $field = 'field_name';
 $now = date('Y-m-d', time());
+$start = date('Y-m-d',strtotime($now.'-'.$days.' days'));
 
 // Get past ids using entityQuery.
 $ids = \Drupal::entityQuery('entity_type')
