@@ -38,7 +38,7 @@ phpcs --config-set installed_paths ~/.composer/vendor/drupal/coder/coder_sniffer
 # 5. Verify
 phpcs -i
 
-```
+# 6. Have fun
 cd /var/html/www/
 phpcs --standard=Drupal,DrupalPractice <path-to-module>
 ```
