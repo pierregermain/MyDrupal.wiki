@@ -20,7 +20,6 @@ https://git.drupalcode.org/project/examples
 
  - https://www.drupal.org/node/1419988
 
-
 ```
 # Install coder
 ~ $ composer global require drupal/coder
@@ -32,7 +31,7 @@ https://git.drupalcode.org/project/examples
 export PATH="$PATH:$HOME/.composer/vendor/bin
 ```
 
-phpcs --standard=Drupal,DrupalPractice <path-to-module>` 
+`phpcs --standard=Drupal,DrupalPractice <path-to-module>` 
 
 ## From IDE
  - Code sniffer with coder from Drupal.org 
