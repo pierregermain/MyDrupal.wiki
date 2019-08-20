@@ -28,7 +28,7 @@ https://git.drupalcode.org/project/examples
 ~ $ composer global show -P
 
 # Add this to your .bashrc (to make `phpcs` and `phpcbf` available)
-export PATH="$PATH:$HOME/.composer/vendor/bin
+export PATH="$PATH:$HOME/.composer/vendor/bin"
 ```
 
 `phpcs --standard=Drupal,DrupalPractice <path-to-module>` 
