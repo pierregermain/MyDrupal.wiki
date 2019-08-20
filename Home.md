@@ -19,8 +19,24 @@ https://git.drupalcode.org/project/examples
 ## From IDE
  - Code sniffer with coder from Drupal.org 
  - https://www.jetbrains.com/help/phpstorm/using-php-code-sniffer.html
+
+## Using drupal/coder
+
  - https://www.drupal.org/node/1419988
- - `phpcs --standard=Drupal,DrupalPractice <path-to-module>` 
+
+
+```
+# Install coder
+~ $ composer global require drupal/coder
+
+# Check the installed location (needed in next step)
+~ $ composer global show -P
+
+# Add this to your .bashrc (to make `phpcs` and `phpcbf` available)
+export PATH="$PATH:$HOME/.composer/vendor/bin
+
+
+phpcs --standard=Drupal,DrupalPractice <path-to-module>` 
 
 ## Quickly
 
