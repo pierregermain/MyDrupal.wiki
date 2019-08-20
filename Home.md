@@ -14,11 +14,14 @@ https://git.drupalcode.org/project/examples
 - [Disable Drupal 8 caching during development](https://www.drupal.org/node/2598914)
 - [Enable Drupal 8 caching during development](https://www.dx-experts.nl/blog/2017/drupal-8-development-caching)
 
-TODO: Sniff code
+# Sniff code
 
- i use in my IDE Code sniffer with coder from Drupal.org , but if I want quicly I'm using this:
-you go to CMD and run:
-docker run -it --rm -v "%cd%":/app -w /app hussainweb/drupal-code-quality:latest phpcs --standard=Drupal,DrupalPractice,DrupalSecure --extensions=php,module,inc,install,test,profile,theme .
+## From IDE
+ - Code sniffer with coder from Drupal.org 
+
+## Quickly
+
+``` docker run -it --rm -v "%cd%":/app -w /app hussainweb/drupal-code-quality:latest phpcs --standard=Drupal,DrupalPractice,DrupalSecure --extensions=php,module,inc,install,test,profile,theme ```
 
 
 on your directory you want to check
