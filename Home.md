@@ -25,9 +25,10 @@ https://git.drupalcode.org/project/examples
 ``` docker run -it --rm -v "%cd%":/app -w /app hussainweb/drupal-code-quality:latest phpcs --standard=Drupal,DrupalPractice,DrupalSecure --extensions=php,module,inc,install,test,profile,theme ```
 
 
-on your directory you want to check
-with code sniffer I have Drupal,DrupalPractice
+on your directory you want to check with code sniffer I have Drupal,DrupalPractice
 
-or
+https://github.com/hussainweb/drupal-code-quality/blob/master/README.md
+
+## Drupal Check
 
 https://glamanate.com/blog/proper-introduction-drupal-check?utm_source=The+Weekly+Drop&utm_medium=email&utm_campaign=The_Weekly_Drop_Issue_388_05_16_2019
