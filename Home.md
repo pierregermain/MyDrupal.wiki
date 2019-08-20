@@ -18,6 +18,7 @@ https://git.drupalcode.org/project/examples
 
 ## From IDE
  - Code sniffer with coder from Drupal.org 
+ - https://www.jetbrains.com/help/phpstorm/using-php-code-sniffer.html
 
 ## Quickly
 
