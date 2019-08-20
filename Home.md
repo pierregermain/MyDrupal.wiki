@@ -39,8 +39,9 @@ phpcs --config-set installed_paths ~/.composer/vendor/drupal/coder/coder_sniffer
 phpcs -i
 
 ```
-
-`phpcs --standard=Drupal,DrupalPractice <path-to-module>` 
+cd /var/html/www/
+phpcs --standard=Drupal,DrupalPractice <path-to-module>
+```
 
 ## From IDE
  - Code sniffer with coder from Drupal.org 
