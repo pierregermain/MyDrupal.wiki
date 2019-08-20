@@ -34,6 +34,10 @@ export PATH="$PATH:$HOME/.composer/vendor/bin"
 composer global require drupal/coder:^8.3.1
 composer global require dealerdirect/phpcodesniffer-composer-installer
 phpcs --config-set installed_paths ~/.composer/vendor/drupal/coder/coder_sniffer
+
+# 5. Verify
+phpcs -i
+
 ```
 
 `phpcs --standard=Drupal,DrupalPractice <path-to-module>` 
