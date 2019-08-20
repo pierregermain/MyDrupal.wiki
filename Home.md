@@ -22,18 +22,18 @@ https://git.drupalcode.org/project/examples
 
 ```
 # 1. Install coder
-~ $ composer global require drupal/coder
+composer global require drupal/coder
 
 # 2. Check the installed location (needed in next step)
-~ $ composer global show -P
+composer global show -P
 
 # 3. Add this to your .bashrc (to make `phpcs` and `phpcbf` available)
 export PATH="$PATH:$HOME/.composer/vendor/bin"
 
 # 4. Register the Drupal and DrupalPractice Standards
-~ $ composer global require drupal/coder:^8.3.1
-~ $ composer global require dealerdirect/phpcodesniffer-composer-installer
-~ $ phpcs --config-set installed_paths ~/.composer/vendor/drupal/coder/coder_sniffer
+composer global require drupal/coder:^8.3.1
+composer global require dealerdirect/phpcodesniffer-composer-installer
+phpcs --config-set installed_paths ~/.composer/vendor/drupal/coder/coder_sniffer
 ```
 
 `phpcs --standard=Drupal,DrupalPractice <path-to-module>` 
