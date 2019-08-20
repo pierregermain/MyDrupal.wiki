@@ -16,10 +16,6 @@ https://git.drupalcode.org/project/examples
 
 # Sniff code
 
-## From IDE
- - Code sniffer with coder from Drupal.org 
- - https://www.jetbrains.com/help/phpstorm/using-php-code-sniffer.html
-
 ## Using drupal/coder
 
  - https://www.drupal.org/node/1419988
@@ -37,6 +33,10 @@ export PATH="$PATH:$HOME/.composer/vendor/bin
 ```
 
 phpcs --standard=Drupal,DrupalPractice <path-to-module>` 
+
+## From IDE
+ - Code sniffer with coder from Drupal.org 
+ - https://www.jetbrains.com/help/phpstorm/using-php-code-sniffer.html
 
 ## Quickly
 
