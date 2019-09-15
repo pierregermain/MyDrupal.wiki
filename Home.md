@@ -59,3 +59,7 @@ https://github.com/hussainweb/drupal-code-quality/blob/master/README.md
 ## Drupal Check
 
 https://glamanate.com/blog/proper-introduction-drupal-check?utm_source=The+Weekly+Drop&utm_medium=email&utm_campaign=The_Weekly_Drop_Issue_388_05_16_2019
+
+## Config - Unable to uninstall
+
+https://karthikeyanmanivasagam.wordpress.com/2018/02/12/unable-to-install-already-exist-in-active-configuration-drupal-8/
