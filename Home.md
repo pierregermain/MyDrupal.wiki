@@ -63,3 +63,9 @@ https://glamanate.com/blog/proper-introduction-drupal-check?utm_source=The+Weekl
 ## Config - Unable to uninstall
 
 https://karthikeyanmanivasagam.wordpress.com/2018/02/12/unable-to-install-already-exist-in-active-configuration-drupal-8/
+
+## Tests
+
+```
+./vendor/bin/phpunit -c ./core ./modules/custom/
+```
