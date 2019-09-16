@@ -67,5 +67,6 @@ https://karthikeyanmanivasagam.wordpress.com/2018/02/12/unable-to-install-alread
 ## Tests
 
 ```
-./vendor/bin/phpunit -c ./core ./modules/custom/
+vim ./core/phpunit.xml.dist
+./vendor/bin/phpunit -c ./core/phpunit.xml.dist ./modules/custom/
 ```
