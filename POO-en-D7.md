@@ -19,7 +19,7 @@ En Drupal usamos el concecto de objectos para los siguientes componentes:
 
 Nodes: 
  - Sirve para crear contenido.
- - Definido en node.module
+ - Definido en [node.module](https://github.com/drupal/drupal/blob/7.x/modules/node/node.module)
 
 
 
