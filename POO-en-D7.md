@@ -119,9 +119,9 @@ El sistema de hooks en sí usa este patrón, de modo que los módulos no tienen 
 
 ## Conclusión
 
- - D7 sigue sin ser POO por haber usado un lenguaje no orientado a objetos pero usa muchos conceptos internamente de la POO.
+ - Drupal 7 sigue sin ser POO por haber usado un lenguaje no orientado a objetos pero usa muchos conceptos internamente de la POO.
 
-
+ - En Drupal 8 se hace un uso más intensivo de la Programación Orientada a Objetos que en versiones anteriores. Es por ello que debe conocerse a la perfección y controlarse de una forma fluida y natural.
 
 
 
