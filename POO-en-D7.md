@@ -123,6 +123,23 @@ El sistema de hooks en sí usa este patrón, de modo que los módulos no tienen 
 
  - En Drupal 8 se hace un uso más intensivo de la Programación Orientada a Objetos que en versiones anteriores. Es por ello que debe conocerse a la perfección y controlarse de una forma fluida y natural.
 
+ - En D8 hay que conocer los siguientes conceptos de la POO:
+   - Crear Clases y objetos
+   - Constructores y destructores
+   - Herencia de clases
+   - Clases abstractas
+   - Interfaces
+   - Traits
+   - Excepciones
+ - En cuanto a los patrones usados en D8 son los siguientes:
+   -  El patrón Factory method
+   -  El patrón Singleton
+   -  El patrón Adapter
+   -  El patrón Decorator
+   -  El patrón Strategy
+   -  El patrón Observer
+   -  El patrón Inyección de dependencias
+
 
 
 
