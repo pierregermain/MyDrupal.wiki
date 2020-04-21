@@ -141,7 +141,7 @@ El sistema de hooks en sí usa este patrón, de modo que los módulos no tienen 
    -  El patrón Inyección de dependencias
 
 
-
+https://www.srijan.net/blog/revisiting-php-design-pattern-concepts-in-drupal-8?utm_source=The+Weekly+Drop&utm_medium=email&utm_campaign=drupal-newsletter-20200416
 
 
 
