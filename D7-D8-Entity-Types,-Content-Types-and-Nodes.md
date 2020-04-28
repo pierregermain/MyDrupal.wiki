@@ -52,3 +52,6 @@ Ejemplo Content:
  - Para hacer operaciones CRUD usamos el módulo [Entity API](https://www.drupal.org/project/entity)
    - En Drupal 8 este módulo lo usamos para hacer mejoras futuras, lo básico ya está en core.
   
+# Misc Info
+
+ - En D7 tienes https://www.drupal.org/project/eck para hacer entidades usando la UI
