@@ -135,6 +135,34 @@ Esto es lo que nos dice *entity.inc* al respecto:
 
 Deberíás leer esta documentación cuando no sepas hacer algo. Vas a perder tiempo, si, pero vas a saber cómo usarlo bien sin usar tanto los foros y sin hacer tanto copy paste.
 
+## Una Query compleja
+
+Esta query también está sacado del link que compartí antes.
+
+```
+$query = new EntityFieldQuery();
+$query->entityCondition('entity_type', 'node')
+  ->entityCondition('bundle', 'article')
+  ->propertyCondition('status', NODE_PUBLISHED)
+  ->fieldCondition('field_news_types', 'value', 'spotlight', '=')
+  // See the comment about != NULL above.
+  ->fieldCondition('field_photo', 'fid', 'NULL', '!=')
+  ->fieldCondition('field_faculty_tag', 'tid', $value)
+  ->fieldCondition('field_news_publishdate', 'value', db_like($year) . '%', 'like') // Equal to "starts with"
+  ->fieldCondition('field_news_subtitle', 'value', '%' . db_like($year) . '%', 'like') // Equal to "contains"
+  ->fieldOrderBy('field_photo', 'fid', 'DESC')
+  ->range(0, 10)
+  // Run the query as user 1.
+  ->addMetaData('account', user_load(1));
+
+$result = $query->execute();
+if (isset($result['node'])) {
+  $news_items_nids = array_keys($result['node']);
+  $news_items = entity_load('node', $news_items_nids);
+} 
+```
+
+Es un buen ejercicio buscar para cada condición su respectivo método (tal cómo hicimos en el ejemplo básico)
 
 
 
