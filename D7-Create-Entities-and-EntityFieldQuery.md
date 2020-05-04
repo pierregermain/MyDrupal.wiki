@@ -16,7 +16,7 @@ https://www.drupal.org/node/1343708
 ## Documentación Oficial
 
 Vamos a ver ejemplos, pero para entenderlo es importante entender la documentación oficial. Dicha documentación se encuentra propiamente en el codebase de drupal en el siguiente fichero:
-/www/includes/entity.inc
+*/www/includes/entity.inc*
 
 Recomiendo ver dicho fichero con phpstorm usando la pestaña *Structure* para ver los métodos existentes.
 
