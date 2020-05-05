@@ -23,9 +23,11 @@ Para configurar XDEBUG en PHPSTORM hay que ir comprobando pasito a paso cada opc
          /home/pierre/webapps/devilbox/data/www/drupal-7/drupal-7.69 se relaciona con  
          /shared/httpd/drupal-7/www
 
-## Desde Configuration Settings en el menú de xdebug: No hace falta crear ninguna configuración. Toma la de por defecto creada en el Settings general.
+## Desde Configuration Settings en el menú de xdebug: 
 
-# Php.ini del devilbox (en la maquina local (Host))
+No hace falta crear ninguna configuración. Toma la de por defecto creada en el Settings general.
+
+## Php.ini del devilbox (en la maquina local (Host))
 
 En cuanto al php.ini he usado estos datos:
 ```
