@@ -59,6 +59,8 @@ xdebug.remote_connect_back=1
 Mas info vieja en:
 
 https://github.com/pierregermain/MyDrupal/wiki/IDE-INTEGRATION-with-VAGRANT
+
+En la documentación de devilbox dicen que hay que hacer redirects usando ssh -i que a mi nunca me ha echo falta.
   
 ---
 
