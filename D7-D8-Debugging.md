@@ -23,46 +23,36 @@ Para configurar XDEBUG en PHPSTORM hay que ir comprobando pasito a paso cada opc
          /home/pierre/webapps/devilbox/data/www/drupal-7/drupal-7.69 se relaciona con  
          /shared/httpd/drupal-7/www
 
+## Desde Configuration Settings en el menú de xdebug: No hace falta crear ninguna configuración. Toma la de por defecto creada en el Settings general.
 
+# Php.ini del devilbox (en la maquina local (Host))
 
-
-
- y luego crear una configuración
-
-xdebug	phpstorm dbgproxy
-
+En cuanto al php.ini he usado estos datos:
 ```
-Idekey: PHPSTORM, 
-Host: 0.0.0.0, 
-Port: 9000
-```
+; I need a lot of memory
+memory_limit = 4096M
+; Uploads
+; Note: "post_max_size" should be greater than "upload_max_filesize"
+post_max_size           = 1000M
+upload_max_filesize     = 900M
+max_file_uploads        = 10
 
-xdebug	phpstorm debug port	9000
-
-
-xdebug phpstorm server
-```	
-URL drupal-7.loc, 
-Port 80, 
-Use path mapping 
-./data/www/drupal-7 ==> /shared/httpd/drupal-7
-
-xdebug	php.ini (./cfg/php-ini-7.2/php.ini)
-```
-; idekey value is specific to PhpStorm
-xdebug.idekey=PHPSTORM
-
-; Defaults
-xdebug.default_enable=1
-xdebug.remote_enable=1
-xdebug.remote_port=9000
-
+; Xdebug
+xdebug.default_enable   = On
+xdebug.profiler_enable  = On
+xdebug.remote_enable    = On
+xdebug.remote_autostart = On
+xdebug.remote_handler   = dbgp
+xdebug.remote_port      = 9000
+xdebug.idekey           = PHPSTORM
+xdebug.remote_log       = /var/log/php/xdebug.log
 ; The Linux way
+xdebug.remote_host=172.168.238.1
 xdebug.remote_connect_back=1
 
-; Optional: Set to true to always auto-start xdebug
-xdebug.remote_autostart=false
 ```
+
+---
 
 Mas info vieja en:
 
@@ -80,8 +70,6 @@ https://github.com/pierregermain/MyDrupal/wiki/IDE-INTEGRATION-with-VAGRANT
  - Meterle un ` echo "hola";die();` al principio de tu `index.php` para ver que entra en tu código.
  - Tienes que meterle un PHP DEGUG configuration file a tu visual studio. Si por error metes uno para node js tienes que borrarlo desde el sistema de ficheros (en la carpeta `.vscode`)
  - Ahora si: Puedes agregar un breakpoint a tu código.
- 
-
 
  - Misc:
     - Si no te va hay un wizard (copias y pegas el output del php info) y te dice lo que te falta
