@@ -1,10 +1,30 @@
+# XDEBUG en Devilbox usando Phpstorm
+
+Para configurar XDEBUG en PHPSTORM hay que ir comprobando pasito a paso cada opción de configuración.
+
+## Desde Settings
+
+ 1. Desde *File > Settings > Language and Frameworks > PHP* seleccionar
+    - PHP 7.2
+    - CLI Interpreter no hace falta configurarlo
+ 2. Desde *File > Settings > Language and Frameworks > PHP > Debug*
+    - Seguir los 4 pasos. 
+    - Al hacer el validation script. Te dirá las cosas que te faltan. En mi caso me dice que debo usar "172.16.238.1" para la variable xdebug.remote_host en el php.ini (de mi computadora local (host))
+    - Por defecto usamos el puerto 9000 para XDEBUG 
+ 3. Desde *File > Settings > Language and Frameworks > PHP > Debug > DBGp Proxy* usar lo siguiente:
+    - IDE KEY : PHPSTORM
+    - Host: 0.0.0.0
+    - Port: 9001
+ 4. Desde *File > Settings > Language and Frameworks > PHP > Servers * creamos un nuevo Server:
+     - Host: 172.16.238.1
+     - Port: 9000
+     - Debugger: Xdebug
+     - Relacionamos Path Mapping (esto es muy importante hacerlo bien):
+         /home/pierre/webapps/devilbox/data/www/drupal-7/drupal-7.69 se relaciona con  
+         /shared/httpd/drupal-7/www
 
 
-# Phpstorm
 
-Ir comprobando cada opción desde el settings general:
- - Hacer el validation script. Te dirá las cosas que te faltan. En mi caso me dice que debo usar "172.16.238.1" para la variable xdebug.remote_host
- - 
 
 
  y luego crear una configuración
