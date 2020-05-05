@@ -14,7 +14,9 @@
  - Misc:
     - Si no te va hay un wizard (copias y pegas el output del php info) y te dice lo que te falta
 
+# Phpstorm
 
+https://github.com/pierregermain/MyDrupal/wiki/IDE-INTEGRATION-with-VAGRANT
   
 
 
