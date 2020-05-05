@@ -17,7 +17,12 @@
 
 # Phpstorm
 
-Ir comprobando cada opción
+Ir comprobando cada opción desde el settings general:
+ - Hacer el validation script. Te dirá las cosas que te faltan. En mi caso me dice que debo usar "172.16.238.1" para la variable xdebug.remote_host
+ - 
+
+
+ y luego crear una configuración
 
 xdebug	phpstorm dbgproxy
 
