@@ -13,6 +13,7 @@
 
  - Misc:
     - Si no te va hay un wizard (copias y pegas el output del php info) y te dice lo que te falta
+ - Info en devilbox https://devilbox.readthedocs.io/en/latest/intermediate/configure-php-xdebug/toolbox/vscode.html#configure-php-xdebug-toolbox-vscode
 
 # Phpstorm
 
