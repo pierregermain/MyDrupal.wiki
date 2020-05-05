@@ -1,5 +1,7 @@
 # Visual Studio y XDEBUG
 
+ - Requisito: Tener la extensión de xdebug de PHP instalada / habilitada
+
 
 
 ---
