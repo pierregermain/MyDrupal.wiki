@@ -1,7 +1,11 @@
 # Visual Studio y XDEBUG
 
- - Requisito: Tener la extensión de xdebug de PHP instalada / habilitada
+ - Requisitos: 
+   - Tener la extensión de xdebug de PHP instalada / habilitada
+   - Instalar felixfbecker.php-debug
 
+ - Ver configuración de PHP en http://drupal-7.loc/admin/reports/status/php
+  
 
 
 ---
