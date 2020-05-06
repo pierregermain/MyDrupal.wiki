@@ -40,6 +40,9 @@ composer install
 
 # Updating
 
+Do have handy the git tipps
+https://github.com/pierregermain/MyTux/wiki/git
+
 https://www.drupal.org/docs/8/update/update-modules
 
 1. Put site in maintenance 
