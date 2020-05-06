@@ -40,13 +40,35 @@ composer install
 
 # Updating
 
+https://www.drupal.org/docs/8/update/update-modules
+
+## Update modules (not being core) to recommended minor version
+
+I just use composer require without options.
+
+composer require 'drupal/admin_toolbar:^2.2';
+composer require 'drupal/ctools:^3.4';
+composer require 'drupal/fullcalendar_view:^2.6';
+composer require 'drupal/pathauto:^1.8';
+composer require 'drupal/redirect:^1.5';
+composer require 'drupal/token:^1.7';
+composer require 'drupal/typed_data:^1.0';
+
+
+1. Put site in maintenance 
+ - Get Files 
+ - Git pull your code
+1. Listing of outdated modules
+ - composer outdated "drupal/*"
+
 ## To update core
 
 https://www.drupal.org/docs/8/update/update-core-via-composer
 
-## Update core to minor version
 
-1. Update drupal modules (not core)
+
+
+
 
 2. Update drupal core
 
