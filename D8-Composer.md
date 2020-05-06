@@ -42,3 +42,13 @@ composer install
 
 https://www.drupal.org/docs/8/update/update-core-via-composer
 
+## Update core to minor version
+
+1. Update drupal modules (not core)
+
+2. Update drupal core
+
+
+
+
+
