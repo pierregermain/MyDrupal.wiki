@@ -60,6 +60,8 @@ https://www.drupal.org/docs/8/update/update-core-via-composer
 2. Update drupal core
 
 
+Links interesantes
 
+https://www.drupal.org/project/drupal/issues/3100173#comment-13388195
 
 
