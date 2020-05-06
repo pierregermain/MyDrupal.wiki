@@ -38,6 +38,8 @@ composer remove vender/package
 composer install
 ```
 
+# Updating
+
 ## To update core
 
 https://www.drupal.org/docs/8/update/update-core-via-composer
