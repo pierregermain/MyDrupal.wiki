@@ -45,11 +45,13 @@ https://github.com/pierregermain/MyTux/wiki/git
 
 https://www.drupal.org/docs/8/update/update-modules
 
-1. Put site in maintenance 
- - Get Files 
- - Git pull your code
-1. Listing of outdated modules
- - composer outdated "drupal/*"
+Get the latest files and code from PROD
+
+```
+composer outdated "drupal/*"
+composer update
+drush updb
+```
 
 ## To update core
 
