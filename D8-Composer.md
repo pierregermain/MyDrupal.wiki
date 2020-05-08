@@ -52,6 +52,7 @@ composer outdated "drupal/*"
 composer update
 drush updb
 drush cr
+drush cex
 ```
 
 ## To update core
