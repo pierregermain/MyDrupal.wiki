@@ -51,6 +51,7 @@ Get the latest files and code from PROD
 composer outdated "drupal/*"
 composer update
 drush updb
+drush cr
 ```
 
 ## To update core
