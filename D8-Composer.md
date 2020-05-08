@@ -68,5 +68,6 @@ https://www.palantir.net/blog/guide-drupal-8-8-update
 
 If something fails do one of the following:
  - have a look at your composer.json file
+   - *Maybe core is in "replace" so it is defined as a polyfill and won't update*
  - delete vendor folders
 
