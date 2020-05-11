@@ -1,3 +1,13 @@
+# XDEBUG en Netbeans contra servidor remoto
+
+Abrimos un túnel haciendo
+
+```
+sshpass -p your-password ssh -p2220 your-user@your-remote-host -R 9002:127.0.0.1:9002
+```
+
+
+
 # XDEBUG en Devilbox usando Phpstorm
 
 Para configurar XDEBUG en PHPSTORM hay que ir comprobando pasito a paso cada opción de configuración.
