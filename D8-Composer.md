@@ -66,8 +66,7 @@ https://www.drupal.org/project/drupal/issues/3100173#comment-13388195
 https://www.palantir.net/blog/guide-drupal-8-8-update
 
 ```
-rm composer.lock 
-rm -rf vendor/
+rm -rf composer.lock; rm -rf vendor/; rm -rf modules/contrib/; rm -rf core
 composer require --update-with-dependencies drupal/core:^8.8
 ```
 
