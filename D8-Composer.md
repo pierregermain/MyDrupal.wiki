@@ -111,7 +111,7 @@ git push origin drupal8_8
 10. chmod u+w sites/default
 10. drush updb
 11. Hacer Testing
-12. Activar módulos que se tuvieron que desactivarse para el update
+12. Activar módulos que se tuvieron que desactivarse para el update (en el caso de pathauto hay que borrar sus configs y volver a regenerarlas despues)
 
 # Pro Tipps
 
