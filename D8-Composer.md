@@ -86,6 +86,18 @@ composer create-project drupal/recommended-project drupal-8.8
 ```
 Instala la DB de Drupal con la UI: usa una DB nueva por ahora
 
+2. Inicializa el proyecto con git hacia una nueva rama
+
+```
+git init
+git add --all
+git commit -m "Install drupal 8.8"
+git remote add origin <url-del-proyecto>
+git remote -v
+git checkout -b drupal8_8
+git push origin drupal8_8 
+```
+
 # Pro Tipps
 
 If something fails do one of the following:
