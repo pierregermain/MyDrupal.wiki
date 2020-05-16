@@ -101,7 +101,7 @@ git push origin drupal8_8
 
 3. Haz backup de la db
 
-4. Haz `composer require` de los módulos y themes usados
+4. Haz `composer require` de TODOS los módulos y themes usados
 5. Copia módulos custom hacia el nuevo proyecto
 6. Copia themes custom hacia el nuevo proyecto
 7. Copia files al nuevo proyecto
