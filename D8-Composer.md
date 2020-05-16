@@ -105,6 +105,7 @@ git push origin drupal8_8
 5. Copia módulos custom hacia el nuevo proyecto
 6. Copia themes custom hacia el nuevo proyecto
 7. Copia files al nuevo proyecto
+8. Crea y configura carpeta de configuraciones
 8. Configura el settings para que use la DB antigua
 9. drush cr
 10. drush updb
