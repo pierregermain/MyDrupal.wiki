@@ -65,6 +65,9 @@ https://www.drupal.org/docs/8/update/update-core-via-composer
 https://www.drupal.org/project/drupal/issues/3100173#comment-13388195
 https://www.palantir.net/blog/guide-drupal-8-8-update
 
+Ojo si no estas usando una distro de drupal correcta (mirar comentario #2 y #3)
+https://www.drupal.org/project/drupal/issues/3049055
+
 ```
 rm -rf composer.lock; rm -rf vendor/; rm -rf modules/contrib/; rm -rf core
 composer require --update-with-dependencies drupal/core:^8.8
