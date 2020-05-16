@@ -62,8 +62,9 @@ https://www.drupal.org/docs/8/update/update-core-via-composer
 
 # Notes about Update Drupal core 8.7 to 8.8
 
-https://www.drupal.org/project/drupal/issues/3100173#comment-13388195
-https://www.palantir.net/blog/guide-drupal-8-8-update
+https://www.drupal.org/project/drupal/issues/3100173#comment-13388195  
+https://www.palantir.net/blog/guide-drupal-8-8-update  
+https://www.drupal.org/docs/develop/using-composer/using-drupals-composer-scaffold  
 
 Ojo si no estas usando una distro de drupal correcta (mirar comentario #2 y #3)
 https://www.drupal.org/project/drupal/issues/3049055
