@@ -100,6 +100,8 @@ git push origin drupal8_8
 
 3. Haz backup de la db
 
+4. Haz `composer require` de los módulos y themes usados
+
 # Pro Tipps
 
 If something fails do one of the following:
