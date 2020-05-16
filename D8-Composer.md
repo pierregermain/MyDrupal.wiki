@@ -74,22 +74,23 @@ rm -rf composer.lock; rm -rf vendor/; rm -rf modules/contrib/; rm -rf core
 composer require --update-with-dependencies drupal/core:^8.8
 ```
 
-## Manual para hacer el updte desde 8.7 a 8.8
+# Manual para hacer el update desde 8.7 a 8.8
 
-Esto es en el caso de haber tenido un proyecto en 8.7 sin el drupal/core-recommended
+Manera de actualizar drupal de la forma más segura posible cuando no es posible hacerlo de forma automática 
+por no usar drupal/core-recommended
 
-1. Instala Drupal con composer la versión que quieras:
+1. Instalar Drupal con composer a la versión que quereamos (8.8 en nuestro caso):
     Comando sacado de: https://www.drupal.org/docs/develop/using-composer/using-composer-to-install-drupal-and-manage-dependencies
 
-    Corre dicho comando en una nueva carpeta y crea un nuevo virtualhost
+    Correr dicho comando en una nueva carpeta y crear un nuevo virtualhost
 
     ```
     composer create-project drupal/recommended-project drupal-8.8
     ```
 
-    Instala la DB de Drupal con la UI: usa una DB nueva por ahora
+    Instalar la DB de Drupal con la UI: usa una DB nueva por ahora.
 
-2. Inicializa el proyecto con git hacia una nueva rama
+2. Inicializar el proyecto con git hacia una nueva rama
 
 ```
 git init
@@ -101,19 +102,20 @@ git checkout -b drupal8_8
 git push origin drupal8_8 
 ```
 
-3. Haz backup de la db
+3. Hacer backup de la db
 
-4. Haz `composer require` de TODOS los módulos y themes usados
-5. Copia módulos custom hacia el nuevo proyecto
-6. Copia themes custom hacia el nuevo proyecto
-7. Copia files al nuevo proyecto
-8. Crea y configura carpeta de configuraciones
-8. Configura el settings para que use la DB antigua
+4. Hacer `composer require` de TODOS los módulos y themes usados
+5. Alternativamente meter los require en el composer.json y ejecuta composer update
+5. Copiar módulos custom hacia el nuevo proyecto
+6. Copiar themes custom hacia el nuevo proyecto
+7. Copiar files al nuevo proyecto
+8. Crear y configura carpeta de configuraciones config/sync (desde el settings.php)
+8. Configurar el settings.php para que use la DB antigua
 9. drush cr
 10. chmod u+w sites/default
 10. drush updb
-11. Testing
-12. Activar módulos que se tuvieron que desactivar para el update
+11. Hacer Testing
+12. Activar módulos que se tuvieron que desactivarse para el update
 
 # Pro Tipps
 
