@@ -77,14 +77,15 @@ composer require --update-with-dependencies drupal/core:^8.8
 ## Upgrade Manual desde 8.7 a 8.8
 
 1. Instala Drupal con composer la versión que quieras:
-Comando sacado de: https://www.drupal.org/docs/develop/using-composer/using-composer-to-install-drupal-and-manage-dependencies
+    Comando sacado de: https://www.drupal.org/docs/develop/using-composer/using-composer-to-install-drupal-and-manage-dependencies
 
-Corre dicho comando en una nueva carpeta y crea un nuevo virtualhost
+    Corre dicho comando en una nueva carpeta y crea un nuevo virtualhost
 
-```
-composer create-project drupal/recommended-project drupal-8.8
-```
-Instala la DB de Drupal con la UI: usa una DB nueva por ahora
+    ```
+    composer create-project drupal/recommended-project drupal-8.8
+    ```
+
+    Instala la DB de Drupal con la UI: usa una DB nueva por ahora
 
 2. Inicializa el proyecto con git hacia una nueva rama
 
@@ -101,7 +102,12 @@ git push origin drupal8_8
 3. Haz backup de la db
 
 4. Haz `composer require` de los módulos y themes usados
-5. Copia módulos custom y themes custom
+5. Copia módulos custom hacia el nuevo proyecto
+6. Copia themes custom hacia el nuevo proyecto
+7. Copia files al nuevo proyecto
+8. Configura el settings para que use la DB antigua
+9. drush cr
+10. drush updb
 
 # Pro Tipps
 
