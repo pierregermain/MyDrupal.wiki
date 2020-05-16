@@ -81,3 +81,8 @@ If something fails do one of the following:
    - *Maybe core is in "replace" so it is defined as a polyfill and won't update*
  - delete vendor folders
 
+# Composer templates
+
+https://github.com/drupal/legacy-project
+https://github.com/drupal/recommended-project
+
