@@ -101,6 +101,7 @@ git push origin drupal8_8
 3. Haz backup de la db
 
 4. Haz `composer require` de los módulos y themes usados
+5. Copia módulos custom y themes custom
 
 # Pro Tipps
 
