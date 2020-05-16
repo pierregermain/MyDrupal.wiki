@@ -98,6 +98,8 @@ git checkout -b drupal8_8
 git push origin drupal8_8 
 ```
 
+3. Haz backup de la db
+
 # Pro Tipps
 
 If something fails do one of the following:
