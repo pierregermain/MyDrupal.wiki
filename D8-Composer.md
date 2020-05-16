@@ -83,6 +83,6 @@ If something fails do one of the following:
 
 # Composer templates
 
-https://github.com/drupal/legacy-project
+https://github.com/drupal/legacy-project  
 https://github.com/drupal/recommended-project
 
