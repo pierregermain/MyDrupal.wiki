@@ -74,6 +74,15 @@ rm -rf composer.lock; rm -rf vendor/; rm -rf modules/contrib/; rm -rf core
 composer require --update-with-dependencies drupal/core:^8.8
 ```
 
+## Upgrade Manual desde 8.7 a 8.8
+
+1. Instala Drupal, la versión que quieras:
+Comando sacado de: https://www.drupal.org/docs/develop/using-composer/using-composer-to-install-drupal-and-manage-dependencies
+```
+composer create-project drupal/recommended-project drupal-8.8
+```
+Instala Drupal con la UI, usa una DB nueva por ahora
+
 # Pro Tipps
 
 If something fails do one of the following:
