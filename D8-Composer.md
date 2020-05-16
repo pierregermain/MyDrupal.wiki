@@ -69,10 +69,6 @@ https://www.drupal.org/docs/develop/using-composer/using-drupals-composer-scaffo
 Ojo si no estas usando una distro de drupal correcta (mirar comentario #2 y #3)
 https://www.drupal.org/project/drupal/issues/3049055
 
-```
-rm -rf composer.lock; rm -rf vendor/; rm -rf modules/contrib/; rm -rf core
-composer require --update-with-dependencies drupal/core:^8.8
-```
 
 # Manual para hacer el update desde 8.7 a 8.8
 
