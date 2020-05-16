@@ -110,6 +110,8 @@ git push origin drupal8_8
 9. drush cr
 10. chmod u+w sites/default
 10. drush updb
+11. Testing
+12. Activar módulos que se tuvieron que desactivar para el update
 
 # Pro Tipps
 
