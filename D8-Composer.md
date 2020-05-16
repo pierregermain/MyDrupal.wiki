@@ -108,6 +108,7 @@ git push origin drupal8_8
 8. Crea y configura carpeta de configuraciones
 8. Configura el settings para que use la DB antigua
 9. drush cr
+10. chmod u+w sites/default
 10. drush updb
 
 # Pro Tipps
