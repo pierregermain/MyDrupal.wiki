@@ -5,6 +5,8 @@ This has been tested under drush8 but if you need to select specific objects you
  - drush 7
  - PHP 5.6
 
+And still, the part to select objects didn't work well in my case.
+
 ## List of drush commands
 
 ```
