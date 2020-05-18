@@ -81,11 +81,13 @@ By default it will export all your exportable objects to a module called "export
 
 ## Enabling your exportable objects
 
-As you can see, our view called ultimo_articulo is in the following state: In database
+As you can see, our view called ultimo_articulo is in the following state: In database  
+
 If we enable our exported module with `drush8 en export_module` we will see that our view will now be in the following state: `Database overriding code`.
 
 
 ```
+drush en export_module
 ```
 
 
