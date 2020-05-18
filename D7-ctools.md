@@ -1,7 +1,6 @@
-# Exportable objects
+# Exportable objects with drush ctools
 
-You will need:
- 1. drush ctools commands: https://drushcommands.com/drush-7x/ctools/
+This has been tested under drush8
 
 ## List of drush commands
 
