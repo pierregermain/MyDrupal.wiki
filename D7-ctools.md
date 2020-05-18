@@ -6,7 +6,7 @@ You will need:
 # To see drush commands:
 
 ```
-drush8 | grep ctools
+$ drush8 | grep ctools
 
 CTools commands: (ctools)
  ctools-export (ctex)          Export multiple CTools exportable objects directly to code.        
@@ -22,4 +22,10 @@ CTools commands: (ctools)
 
 ```
 drush8 ctools-export-disable views_view
+```
+
+## To enable all views:
+
+```
+$ drush8 ctools-export-enable views_view
 ```
