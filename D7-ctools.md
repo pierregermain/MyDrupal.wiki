@@ -3,7 +3,7 @@
 You will need:
  1. drush ctools commands: https://drushcommands.com/drush-7x/ctools/
 
-# To see drush commands:
+## List of drush commands
 
 ```
 $ drush8 | grep ctools
