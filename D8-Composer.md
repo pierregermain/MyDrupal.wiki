@@ -125,3 +125,7 @@ If something fails do one of the following:
 https://github.com/drupal/legacy-project  
 https://github.com/drupal/recommended-project
 
+## Install Drupal using drupal recommended project
+
+https://www.drupal.org/docs/develop/using-composer/starting-a-site-using-drupal-composer-project-templates
+
