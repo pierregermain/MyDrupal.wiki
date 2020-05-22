@@ -1,5 +1,8 @@
 # MyDrupal Wiki
 
+## Backup drupal-8 db
+mysqldump -h mysql -p -u root drupal-8 > drupal-8-$(date +%Y-%m-%d-%H.%M).sql
+
 ## Attempting to re-run cron while it is already running.
 
 ```
