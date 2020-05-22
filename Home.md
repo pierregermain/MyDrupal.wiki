@@ -2,7 +2,7 @@
 
 ## Backup drupal db
 
-`mysqldump -h mysql -p -u root drupal-8 > drupal-8-$(date +%Y-%m-%d-%H.%M).sql`
+`mysqldump -h mysql -p -u root drupal-8 > drupal-8-$(date +%Y-%m-%d-%H.%M).sql`  
 `mysqldump -h mysql -p -u root drupal-9 > drupal-9-$(date +%Y-%m-%d-%H.%M).sql`
 
 
