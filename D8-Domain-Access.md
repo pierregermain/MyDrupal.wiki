@@ -1,7 +1,7 @@
 Base Module:  
 https://www.drupal.org/project/domain
 
-Other modules:
+Other modules:  
 https://www.drupal.org/project/entity_domain_access (no)  
 https://www.drupal.org/project/domain_entity  
 https://www.drupal.org/project/domain_group  
