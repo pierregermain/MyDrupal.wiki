@@ -1,1 +1,2 @@
-Req: https://www.drupal.org/project/domain
+Base Module:  
+https://www.drupal.org/project/domain
