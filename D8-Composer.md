@@ -130,6 +130,7 @@ https://github.com/drupal/recommended-project
 https://www.drupal.org/docs/develop/using-composer/starting-a-site-using-drupal-composer-project-templates
 
 ```
-composer create-project drupal/recommended-project:~9.0.0-beta3 drupal-9.0
+composer show drupal/recommended-project --all
+composer create-project drupal/recommended-project:8.9.0 drupal-8.9
 ```
 
