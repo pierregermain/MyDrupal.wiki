@@ -135,3 +135,5 @@ composer show drupal/recommended-project --all
 composer create-project drupal/recommended-project:8.9.0 drupal-8.9
 ```
 
+More about versions: https://getcomposer.org/doc/articles/versions.md
+
