@@ -137,3 +137,10 @@ composer create-project drupal/recommended-project:8.9.0 drupal-8.9
 
 More about versions: https://getcomposer.org/doc/articles/versions.md
 
+```
+mysqladmin -u root -h mysql -p create databasename
+mysql -u root -h mysql -p
+# At the mysql prompt
+
+GRANT SELECT, INSERT, UPDATE, DELETE, CREATE, DROP, INDEX, ALTER, CREATE TEMPORARY TABLES, LOCK TABLES ON databasename.*
+TO 'username'@'mysql' IDENTIFIED BY 'password';
