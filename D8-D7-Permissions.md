@@ -1,4 +1,13 @@
-# Permisos
+# Drupal 8
+
+```
+#!/usr/bin/env bash
+chmod 555 web/sites/default/
+chmod 400 web/sites/default/settings.php
+chmod 775 web/sites/default/files
+```
+
+# Drupal 7
 
 ## Home
 
