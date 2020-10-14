@@ -1,4 +1,4 @@
-# Some functions
+# Get File Path
 
 ```
   protected function getFilePath($fid) {
@@ -10,4 +10,15 @@
 
     return $filePath;
   }
+```
+
+# Redirect based on entity->file_name
+
+```
+// Redirect to destination url.
+$destination_uri = $entity->get('field_name')->getValue()['0']['uri'];
+$url = Url::fromUri($destination_uri);
+$destination = $url->toString();
+$response = new RedirectResponse($destination, 301);
+$response->send();
 ```
