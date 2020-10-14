@@ -12,7 +12,7 @@
   }
 ```
 
-# Redirect based on entity->file_name
+# Redirect giving field_name
 
 ```
 // Redirect to destination url.
