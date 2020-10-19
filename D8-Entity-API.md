@@ -1,5 +1,9 @@
 # Drupal 8 Entity API
 
+Las entidades se programan a través de la Entity API, y los campos a través de la Field API.
+Nuestro objetivo en Drupal 8 será programar más tipos de entidades y menos
+tipos de contenido.
+
 ---
 
 **(this is a stub)**
