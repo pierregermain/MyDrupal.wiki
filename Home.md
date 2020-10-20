@@ -39,14 +39,18 @@ export PATH="$PATH:$HOME/.composer/vendor/bin"
 # 4. Register the Drupal and DrupalPractice Standards
 composer global require drupal/coder:^8.3.1
 composer global require dealerdirect/phpcodesniffer-composer-installer
-phpcs --config-set installed_paths ~/.composer/vendor/drupal/coder/coder_sniffer
+phpcs  --config-set installed_paths ~/.composer/vendor/drupal/coder/coder_sniffer
+phpcbf --config-set installed_paths <path-to-code_sniffer>
 
 # 5. Verify
 phpcs -i
+phpcbf -i
 
 # 6. Have fun
 cd /var/html/www/
 phpcs --standard=Drupal,DrupalPractice <path-to-module>
+# To Fix Errors automatically
+phpcbf --standard=Drupal,DrupalPractice <path-to-module>
 ```
 
 ## From IDE
