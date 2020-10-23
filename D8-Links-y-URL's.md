@@ -3,8 +3,6 @@
 - La clase [Link](https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Link.php/class/Link/) genera el HTML (<a href>)
 - La clase [Url](https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Url.php/class/Url/) tiene la info de una ruta. Sirve para que Link genere el enlace
 
-# Ejemplos:
-
 ## Enlaces Internos
 
 ```
@@ -71,7 +69,34 @@ $url8->setOptions($link_options);
 $link8 = Link::fromTextAndUrl(t('Link to drupal.org'), $url8);
 ```
 
+# Route, RouteMatch y CurrentRouteMatch
 
+ - El objeto *Route* contiene la información especificada en el archivo de routing YML para una ruta determinada. No es un objeto que se utilice habitualmente por sí solo. Se utiliza, por ejemplo, como objeto contenido dentro de un objeto RouteMatch.
+
+ - El objeto *RouteMatch* contiene el nombre de la ruta, el objeto Route y los parámetros utilizados para generar una ruta en particular.
+
+ - El objeto *CurrentRouteMatch* es un RouteMatch pero que contiene información de la ruta actual.
+
+Ejemplo: hook_help($route_name, \Drupal\Core\Routing\RouteMatchInterface $route_match)
+
+```
+/**
+ * Implements hook_help().
+ */
+function forcontu_pages_help($route_name, RouteMatchInterface $route_match) {
+  switch ($route_name) {
+    case 'entity.node.edit_form':
+      $node = $route_match->getParameter('node');
+      $output = '';
+      $output .= '<p>' . t('Text A. node edit form. Type:%type,id:%id',
+          ['%type' => $node->getType(), '%id' => $node->id()]) . '</p>';
+      if ($node->getType() == 'page') {
+        $output .= '<p>' . t('Text B. This is Basic page. ') . '</p>';
+      }
+      return $output;
+  }
+}
+```
 
 
 
