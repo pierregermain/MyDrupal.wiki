@@ -39,8 +39,10 @@ Si queremos enlazar a la edición o borrado de dicho nodo podemos usar:
 
 ## Enlace a una URL externa
 
-$url6 = Url::fromUri('https://www.forcontu.com');
-$link6 = Link::fromTextAndUrl(t('Link to www.forcontu.com'), $url6);
+```
+$url6 = Url::fromUri('https://www.example.com');
+$link6 = Link::fromTextAndUrl(t('Link to www.example.com'), $url6);
+```
 
 ## Enlace a una URL interna no registrada
 
