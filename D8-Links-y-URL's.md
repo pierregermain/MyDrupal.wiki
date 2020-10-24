@@ -10,7 +10,7 @@ $url1 = Url::fromRoute('block.admin_display');
 $link1 = Link::fromTextAndUrl(t('Go to internal link'), $url1); // Genera el Link que guarda la estructura HTML <a href>
 ```
 
-### Si necsitas convertir Link a string
+### Si necesitas convertir Link a string
 
 ```
 $link1_string = $link1->toString();
