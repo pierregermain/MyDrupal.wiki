@@ -121,6 +121,28 @@ my_module.my_menu:
 ```
 Para añadir un link hijo a dicho menu creamos una nueva entrada con `parent:my_module.my_menu` y además necesitamos crear un nuevo route para dicha entrada.
 
+## Añadir un icono al elemento de menú
+
+Primero definimos nuestra librería
+```
+my_module.css:
+  version: 1.x
+  css:
+    theme:
+      css/my_module.css: {}
+```
+Luego añadimos la librería desde el hook toolbar_alter.
+
+```
+/**
+ * Implements hook_toolbar_alter().
+ */
+function my_module_toolbar_alter(&$items) {
+  $items['administration']['#attached']['library'][] =
+    'my_module/my_module.css';
+}
+```
+
 
 
 
