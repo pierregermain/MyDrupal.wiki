@@ -146,14 +146,37 @@ function my_module_toolbar_alter(&$items) {
 ## Enlace de Menu con argumentos
 
 ```
-forcontu_pages.user:
+my_module.user:
   title: 'User page'
   description: 'User page'
-  route_name: forcontu_pages.user
+  route_name: my_module.user
   route_parameters:
     user: 1
-  parent: forcontu_pages.admin_forcontu_pages
+  parent: my_module.my_menu
   weight: 4
 ```
 
+# Pestañas
+
+## Crear un grupo de pestañas
+
+Para crear un grupo de dos pestañas necesitamos tener dos páginas con sus routes ya creados. A continuación podemos crear el fichero my_module.links.task.yml que incluya el siguiente código
+
+```
+my_module.tab1:
+  route_name: my_module.tab1
+  title: Tab 1
+  base_route: my_module.tab1
+  weight: 10
+my_module.tab2:
+  route_name: my_module.tab2
+  title: Tab 2
+  base_route: my_module.tab1
+  weight: 20
+my_module.tab3:
+  route_name: my_module.tab3
+  title: Tab 3
+  base_route: my_module.tab1
+  weight: 30
+```
 
