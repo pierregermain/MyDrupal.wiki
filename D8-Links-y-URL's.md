@@ -143,6 +143,17 @@ function my_module_toolbar_alter(&$items) {
 }
 ```
 
+## Enlace de Menu con argumentos
 
+```
+forcontu_pages.user:
+  title: 'User page'
+  description: 'User page'
+  route_name: forcontu_pages.user
+  route_parameters:
+    user: 1
+  parent: forcontu_pages.admin_forcontu_pages
+  weight: 4
+```
 
 
