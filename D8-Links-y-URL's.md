@@ -98,5 +98,28 @@ function forcontu_pages_help($route_name, RouteMatchInterface $route_match) {
 }
 ```
 
+# Enlace de Menú
+
+Primero creamos o necesitamos una ruta a donde va a apuntar el menú, lo hacemos desde el routing
+```
+my_module.my_route:
+  path: '/admin/my_module'
+  defaults:
+     _controller: '\Drupal\system\Controller\SystemController::systemAdminMenuBlockPage'
+  _title: 'My Module'
+  requirements:
+    _access: 'TRUE'
+```
+Y a continuación, creamos el menú desde el fichero de menus, diciendole donde queremos meter el menú asignandolo a un padre.
+```
+my_module.my_menu:
+  title: 'My Menu'
+  parent: system.admin
+  route_name: my_module.my_menu
+  description: 'Links to pages created during this course'
+  weight: -11
+```
+
+
 
 
