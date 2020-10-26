@@ -180,3 +180,26 @@ my_module.tab3:
   weight: 30
 ```
 
+## Crear subpestañas
+
+Igual que en el ejemplo anterior, necesitamos que dichas pestañas tengan su routing creado. Una vez creado podemos crear las pestañas cómo se hizo en el ejemplo anterior
+
+```
+my_module.tab2a:
+  route_name: my_module.tab2a
+  title: Tab 3b
+  parent_id: my_module.tab2
+  weight: 20
+```
+
+## Agregar pestaña a un grupo de pestañas existentes
+
+Por ejemplo para agregar una pestaña a /admin/content (usa el grupo de pestañas system.admin_content definido en system.links.task.yml) hacemos lo siguiente
+
+```
+my_module.extratab:
+  route_name: my_module.extratab
+  title: Extra tab
+  base_route: system.admin_content
+  weight: 10
+```
