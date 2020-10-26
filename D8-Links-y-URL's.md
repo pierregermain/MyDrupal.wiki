@@ -119,7 +119,7 @@ my_module.my_menu:
   description: 'Links to pages created during this course'
   weight: -11
 ```
-Para añadir un link hijo a dicho menu creamos una nueva entrada con `parent:my_module.my_menu`
+Para añadir un link hijo a dicho menu creamos una nueva entrada con `parent:my_module.my_menu` y además necesitamos crear un nuevo route para dicha entrada.
 
 
 
