@@ -103,7 +103,7 @@ Ejemplo: hook_help($route_name, \Drupal\Core\Routing\RouteMatchInterface $route_
 /**
  * Implements hook_help().
  */
-function forcontu_pages_help($route_name, RouteMatchInterface $route_match) {
+function my_module_help($route_name, RouteMatchInterface $route_match) {
   switch ($route_name) {
     case 'entity.node.edit_form':
       $node = $route_match->getParameter('node');
@@ -257,7 +257,7 @@ Desde el routing usamos el nombre del permiso
 my_module.calculator:
   path: '/my_module/pages/calculator'
   defaults:
-    _controller: '\Drupal\forcontu_pages\Controller\my_moduleController::calculator'
+    _controller: '\Drupal\my_module\Controller\my_moduleController::calculator'
   requirements:
     _permission: 'access calculator'
 ```
@@ -268,7 +268,7 @@ my_module.calculator:
 my_module.calculator:
   path: '/my_module/pages/calculator'
   defaults:
-    _controller: '\Drupal\forcontu_pages\Controller\my_moduleController::calculator'
+    _controller: '\Drupal\my_module\Controller\my_moduleController::calculator'
   requirements:
     _role: 'gestor'
 ```
