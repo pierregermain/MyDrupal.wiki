@@ -1,4 +1,5 @@
-TOC:  
+Índice:  
+  
 - [URL y Link](#url-y-link)
 	- [Enlaces Internos](#enlaces-internos)
 		- [Si necesitas convertir Link a string](#si-necesitas-convertir-link-a-string)
@@ -223,5 +224,17 @@ my_module.extratab:
   weight: 10
 ```
 
-# Enlaces de acción
+# Enlaces de acción (Action links)
+
+- Son los típicos botones que hay en la UI de Drupal (Por ejemplo Add content en /admin/content).
+- Con el appears_on le decijmos en que página queremos añadir el botón
+
+```
+my_module.link_action:
+route_name: my_module.action1
+title: 'Add Something link 1'
+appears_on:
+- my_module.links
+```
+
 
