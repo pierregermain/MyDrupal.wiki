@@ -237,6 +237,30 @@ appears_on:
 - my_module.links
 ```
 
+# Control de acceso
+
+## Definición de permisos
+
+Para añadir un permiso a /admin/people/permissions lo hacemos desde el fichero my_module.permissions.yml
+
+```
+'access calculator':
+  title: Access Calculator page
+  description: Allow users to access Calculator page
+```
+
+## Control de acceso a una ruta
+
+Desde el routing usamos el nombre del permiso 
+
+```
+my_module.tab2:
+  path: '/my_module/pages/tabs/tab2'
+  defaults:
+    _controller: '\Drupal\forcontu_pages\Controller\my_moduleController::tab2'
+  requirements:
+    _permission: 'access tab2 page'
+```
 
 
 
