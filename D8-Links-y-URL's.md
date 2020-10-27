@@ -262,5 +262,15 @@ my_module.calculator:
     _permission: 'access calculator'
 ```
 
+## Control de accesso por rol
+
+```
+my_module.calculator:
+  path: '/my_module/pages/calculator'
+  defaults:
+    _controller: '\Drupal\forcontu_pages\Controller\my_moduleController::calculator'
+  requirements:
+    _role: 'gestor'
+```
 
 
