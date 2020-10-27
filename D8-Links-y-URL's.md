@@ -227,7 +227,7 @@ my_module.extratab:
 # Enlaces de acción (Action links)
 
 - Son los típicos botones que hay en la UI de Drupal (Por ejemplo Add content en /admin/content).
-- Con el appears_on le decijmos en que página queremos añadir el botón
+- Con el appears_on le decimos a Drupal en que página queremos añadir el botón
 
 ```
 my_module.link_action:
@@ -236,5 +236,7 @@ title: 'Add Something link 1'
 appears_on:
 - my_module.links
 ```
+
+
 
 
