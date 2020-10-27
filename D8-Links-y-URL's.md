@@ -203,3 +203,6 @@ my_module.extratab:
   base_route: system.admin_content
   weight: 10
 ```
+
+# Enlaces de acción
+
