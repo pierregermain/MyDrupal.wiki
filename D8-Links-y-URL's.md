@@ -273,4 +273,13 @@ my_module.calculator:
     _role: 'gestor'
 ```
 
+## Ruta pública
+
+Para que una ruta siempre sea accesible usaremos
+
+```
+requirements:
+  _access: 'TRUE'
+```
+
 
