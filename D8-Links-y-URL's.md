@@ -254,12 +254,12 @@ Para añadir un permiso a /admin/people/permissions lo hacemos desde el fichero 
 Desde el routing usamos el nombre del permiso 
 
 ```
-my_module.tab2:
-  path: '/my_module/pages/tabs/tab2'
+my_module.calculator:
+  path: '/my_module/pages/calculator'
   defaults:
-    _controller: '\Drupal\forcontu_pages\Controller\my_moduleController::tab2'
+    _controller: '\Drupal\forcontu_pages\Controller\my_moduleController::calculator'
   requirements:
-    _permission: 'access tab2 page'
+    _permission: 'access calculator'
 ```
 
 
