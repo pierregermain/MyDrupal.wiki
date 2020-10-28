@@ -1,5 +1,3 @@
-Índice:  
-  
 - [URL y Link](#url-y-link)
 	- [Enlaces Internos](#enlaces-internos)
 		- [Si necesitas convertir Link a string](#si-necesitas-convertir-link-a-string)
@@ -16,7 +14,13 @@
 	- [Crear un grupo de pestañas](#crear-un-grupo-de-pestañas)
 	- [Crear subpestañas](#crear-subpestañas)
 	- [Agregar pestaña a un grupo de pestañas existentes](#agregar-pestaña-a-un-grupo-de-pestañas-existentes)
-- [Enlaces de acción](#enlaces-de-acción)
+- [Enlaces de acción (Action links)](#enlaces-de-acción-action-links)
+- [Control de acceso](#control-de-acceso)
+	- [Definición de permisos](#definición-de-permisos)
+	- [Control de acceso a una ruta](#control-de-acceso-a-una-ruta)
+	- [Control de accesso por rol](#control-de-accesso-por-rol)
+	- [Ruta pública](#ruta-pública)
+- [Tablas en DB](#tablas-en-db)
 
 # URL y Link
 
