@@ -1,5 +1,4 @@
-# Inyección de servicios en la clase
-controladora
+# Inyección de servicios en la clase controladora
 
 ## Acceso directo al contenedor de servicios
 
