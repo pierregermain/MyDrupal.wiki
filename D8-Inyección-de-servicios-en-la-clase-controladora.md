@@ -2,34 +2,44 @@
 
 ## Acceso directo al contenedor de servicios
 
-Los servicios disponibles se definen en los archivos .services.yml
+Los servicios disponibles se definen en los archivos `.services.yml`
 
 ```
 if (\Drupal::currentUser()->hasPermission('administer nodes')) {
 //...
 }
 ```
+
 ```
 if(\Drupal::service('current_user')->hasPermission('administer nodes')) {
 //...
 }
 ```
+
 ## Inyección de servicios en la clase controladora
+
 ```
 <?php
 // ...
 use Symfony\Component\DependencyInjection\ContainerInterface;
 use Drupal\Core\Session\AccountInterface;
+
 class myController extends ControllerBase {
+
   protected $currentUser;
+
   public function __construct(AccountInterface $current_user) {
     $this->currentUser = $current_user;
   }
+
   public static function create(ContainerInterface $container) {
     return new static($container->get('current_user'));
   }
+
 // ...
+
 }
+
 ```
 ```
 if($this->currentUser->hasPermission('administer nodes')){
