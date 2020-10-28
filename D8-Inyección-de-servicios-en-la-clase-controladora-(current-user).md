@@ -16,7 +16,7 @@ if(\Drupal::service('current_user')->hasPermission('administer nodes')) {
 }
 ```
 
-## Inyección de servicios en la clase controladora
+## Inyección de servicios en la clase controladora (current user)
 
 ```
 <?php
@@ -45,4 +45,33 @@ class myController extends ControllerBase {
 if($this->currentUser->hasPermission('administer nodes')){
   //...
 }
+```
+
+## Inyección de servicios en la clase controladora (current date)
+
+```
+<?php
+// ...
+
+
+class myController extends ControllerBase {
+
+  protected $dateFormatter;
+
+  public function __construct(DateFormatter $dateFormatter) {
+    $this->dateFormatter = $dateFormatter;
+  }
+
+  public static function create(ContainerInterface $container) {
+    return new static($container->get('date.formatter'));
+  }
+
+// ...
+
+}
+
+```
+```
+$mydate = $this->dateFormatter->format(time(), '', 'Y:m:d');
+
 ```
