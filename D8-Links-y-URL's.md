@@ -282,4 +282,9 @@ requirements:
   _access: 'TRUE'
 ```
 
+# Tablas en DB
+
+ - menu_tree: guarda los menus creados
+ - router: guarda las rutas definidas
+ - url_alias
 
