@@ -33,7 +33,7 @@ $keyvalues = [
   'module.variable2' => 'foo',
 ];
 \Drupal::state()->setMultiple($keyvalues);
-
+```
 ## Borrado de variables de estado
 
 ```
