@@ -44,3 +44,24 @@ $keys = ['module.variable1', 'module.variable2'];
 \Drupal::state()->deleteMultiple($keys);
 ```
 
+# Configuración simple
+
+## Nomenclatura
+
+```
+módulo.subsistema.yml
+```
+
+## Cargar configuración (sólo lectura)
+
+Ejemplo: Cargar la configuración relacionada con el fichero de configuración `system.date.yml`:
+```
+$config = new ImmutableConfig;
+$config = \Drupal::config('system.date');
+```
+
+## Cargar configuración (escritura / lectura)
+
+$config = \Drupal::service('config.factory')->getEditable('system.date');
+
+
