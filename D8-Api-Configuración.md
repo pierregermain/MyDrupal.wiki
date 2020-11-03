@@ -46,6 +46,8 @@ $keys = ['module.variable1', 'module.variable2'];
 
 # Configuración simple
 
+La configuración activa de guarda en la tabla *config*.
+
 ## Nomenclatura
 
 ```
@@ -60,8 +62,67 @@ $config = new ImmutableConfig;
 $config = \Drupal::config('system.date');
 ```
 
-## Cargar configuración (escritura / lectura)
+## Cargar configuración (para escritura y lectura)
 
 $config = \Drupal::service('config.factory')->getEditable('system.date');
+
+## Cargar configuración de variable anidada
+
+Ejemplo:
+```
+$config = \Drupal::config('system.performance');
+$max_age = $config->get('cache.page.max_age');
+```
+se corresponde en yml a:
+```
+cache:
+  page:
+    max_age: 0
+```
+
+## Carga variable con hijos
+Al cargar una variable con hijos nos lo devuelve cómo array.  
+Ejemplo:
+```
+$cache = $config->get('cache');
+```
+no cargaría
+```
+$cache => Array (
+  [page] => Array (
+  [max_age] => 0
+  )
+)
+```
+
+## Escritura de variable de configuración 
+
+```
+// Obtener config para lectura/escritura
+$config = \Drupal::service('config.factory')->getEditable('system.date');
+//asigna un valor único
+$config->set('country.default', 'US');
+//asigna un array
+$timezone = ['warn' => TRUE, 'default' => 1];
+$config->set('timezone.user', $timezone);
+$config->save();
+```
+
+## Eliminar configuraciónes individuales
+Una vez eliminado el valor sera el por defecto.
+```
+$config = \Drupal::service('config.factory')->getEditable('system.date');
+$config->clear('country.default');
+$config->save();
+```
+
+## Eliminar configuraciones enteras
+```
+$config = \Drupal::service('config.factory')
+->getEditable('system.date')->delete();
+```
+
+
+
 
 
