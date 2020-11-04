@@ -21,7 +21,7 @@ Ejemplo:
 /**
  * Implements hook_schema().
  */
-function file_schema() {
+function mymodule_schema() {
   $schema['file_usage'] = [
     'description' => 'Track where a file is used.',
     'fields' => [
