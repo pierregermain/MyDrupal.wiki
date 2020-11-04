@@ -100,7 +100,7 @@ $schema->renameTable('foo', 'new_name');
 $tableExists = $schema->tableExists('foo');
 $tables = $schema->findTables('test_%');
 $schema->dropField('table_name', 'field_name');
-$fieldExists = $schema->fieldExists('table_name', 'field_name')
+$fieldExists = $schema->fieldExists('table_name', 'field_name');
 ```
 
 Añadir un nuevo campo:
