@@ -122,6 +122,13 @@ $config = \Drupal::service('config.factory')
 ->getEditable('system.date')->delete();
 ```
 
+# Esquema de configuración (Schema)
+
+Se guarda en módulo.schema.yml en la ruta /config/schema
+https://www.drupal.org/node/1905070
+
+
+
 
 
 
