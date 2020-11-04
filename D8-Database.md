@@ -7,13 +7,46 @@ $connection = \Drupal::database();
 $connection = \Drupal::service('database');
 ```
 
+## Creación Schema
+
 [Schema API](https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Database!database.api.php/group/schemaapi/8): Usamos los ficheros schema para definir cómo guardar nuestros datos en DB
 
 Desde hook_schema() cremos nuestras tablas. Se declara en los ficheros *.install
  
 Primero se ejecuta hook_schema y despues hook_install al instalar un módulo.
 
+Ejemplo:
 
+```
+/**
+ * Implements hook_schema().
+ */
+function file_schema() {
+  $schema['file_usage'] = [
+    'description' => 'Track where a file is used.',
+    'fields' => [
+      'fid' => [
+        'description' => 'File ID.',
+        'type' => 'int',
+        'unsigned' => TRUE,
+        'not null' => TRUE,
+      ],
+      'module' => [
+        'description' => 'The name of the module that is using the file.',
+        'type' => 'varchar_ascii',
+        'length' => DRUPAL_EXTENSION_NAME_MAX_LENGTH,
+        'not null' => TRUE,
+        'default' => '',
+      ],
+    ],
+    'primary key' => ['fid'],
+    'indexes' => [
+      'fid_module' => ['fid', 'module'],
+    ],
+  ];
+  return $schema;
+}
+```
 # Search through a whole database in Drupal? 
 (thanks to @juampynr)
 ```
