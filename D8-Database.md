@@ -47,6 +47,35 @@ function mymodule_schema() {
   return $schema;
 }
 ```
+
+### Tipos de campos muy usados
+
+```
+// Autoincrementado
+      'id' => [
+        'description' => 'ID.',
+        'type' => 'serial',
+        'unsigned' => TRUE,
+        'not null' => TRUE,
+      ],
+// Status con 0 y 1
+      'status' => [
+        'description' => 'A flag to indicate true (1) or false (0).',
+        'type' => 'int',
+        'size' => 'small',
+        'not null' => TRUE,
+        'default' => 0,
+      ],
+// Título
+      'title' => [
+        'description' => 'The node title.',
+        'type' => 'varchar',
+        'length' => 255,
+        'not null' => TRUE,
+        'default' => '',
+      ],
+
+```
 # Search through a whole database in Drupal? 
 (thanks to @juampynr)
 ```
