@@ -118,7 +118,30 @@ $field_definition = [
 ];
 $schema->changeField('table_name', 'field', 'field', $field_definition);
 ```
+## Trabajar con índices
+```
+$schema->addPrimaryKey('table', ['uid', 'nid']);
+$schema->dropPrimaryKey('table');
 
+$schema->addUniqueKey('table', 'name', ['field']);
+$schema->dropUniqueKey('table', 'name');
+```
+
+Añadir Índice
+```
+$spec = drupal_get_module_schema('module_name', 'table_name');
+$schema->addIndex('bar', 'nid', ['nid'], $spec);
+```
+
+Borrar Índice
+```
+$schema->dropIndex('bar', 'nid');
+```
+
+Comprobar si existe un índice:
+```
+$schema->indexExists('bar', 'nid')
+```
 
 # Search through a whole database in Drupal? 
 (thanks to @juampynr)
