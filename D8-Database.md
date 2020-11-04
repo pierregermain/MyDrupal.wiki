@@ -7,7 +7,7 @@ $connection = \Drupal::database();
 $connection = \Drupal::service('database');
 ```
 
-## Creación Schema
+# Creación Schema
 
 [Schema API](https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Database!database.api.php/group/schemaapi/8): Usamos los ficheros schema para definir cómo guardar nuestros datos en DB
 
@@ -48,7 +48,7 @@ function mymodule_schema() {
 }
 ```
 
-### Tipos de campos muy usados
+# Tipos de campos muy usados
 
 ```
 // Autoincrementado
@@ -76,6 +76,50 @@ function mymodule_schema() {
       ],
 
 ```
+
+# Trabajar con Schema pragmáticamente
+
+Una vez realizado la conexión ($connection) a la db podemos obtener el schema pragmáticamente
+
+```
+$schema = $this->connection->schema();
+```
+
+Creación de nueva tabla:
+```
+$table_definition = [
+// ...
+];
+$schema->createTable('cachetags', $table_definition);
+```
+
+Otros métodos de tabla:
+```
+$schema->dropTable('cachetags');
+$schema->renameTable('foo', 'new_name');
+$tableExists = $schema->tableExists('foo');
+$tables = $schema->findTables('test_%');
+$schema->dropField('table_name', 'field_name');
+$fieldExists = $schema->fieldExists('table_name', 'field_name')
+```
+
+Añadir un nuevo campo:
+```
+$field_definition = [
+// ...
+];
+$schema->addField('table_name', 'new_field', $field_definition);
+```
+
+Cambiar un campo:
+```
+$field_definition = [
+// ...
+];
+$schema->changeField('table_name', 'field', 'field', $field_definition);
+```
+
+
 # Search through a whole database in Drupal? 
 (thanks to @juampynr)
 ```
