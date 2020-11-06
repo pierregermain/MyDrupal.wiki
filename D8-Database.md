@@ -143,6 +143,40 @@ Comprobar si existe un índice:
 $schema->indexExists('bar', 'nid')
 ```
 
+# Realizar Select
+
+## Sentencias estáticas
+
+```
+$result = $this->connection->query('SELECT source, alias, langcode
+FROM {url_alias} WHERE pid = :pid', [':pid' => $pid])
+->fetchAssoc();
+```
+
+## Sentencias dinámicas: DBTNG (Database: The Next Generation)
+
+Nos devuelve [\Drupal\Core\Database\StatementInterface](https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Database!StatementInterface.php/interface/StatementInterface/8)
+
+```
+$query = $this->connection->select('node', 'n')
+  ->fields('n', ['nid', 'type'])
+  ->condition('nid', 1, '>');
+
+//Podemos seguir añadiendo métodos al objeto query (select)
+$query->orderBy('type', 'ASC');
+
+//Ejecuta la sentencia
+$result = $query->execute();
+
+//Recuperamos los valores devueltos por la sentencia
+while($record = $result->fetchAssoc()) {
+  //operaciones a realizar con cada registro
+}
+```
+
+
+---
+
 # Search through a whole database in Drupal? 
 (thanks to @juampynr)
 ```
