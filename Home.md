@@ -32,6 +32,7 @@ composer global require drupal/coder
 
 # 2. Check the installed location (needed in next step)
 composer global show -P
+We assume route "~/.composer/vendor/drupal/coder"
 
 # 3. Add this to your .bashrc (to make `phpcs` and `phpcbf` available)
 export PATH="$PATH:$HOME/.composer/vendor/bin"
