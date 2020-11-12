@@ -162,7 +162,6 @@ FROM {url_alias} WHERE pid = :pid', [':pid' => $pid])
 
 Se hacen las sentencias por partes partiendo del objeto $query.
 
-
 Nos devuelve [\Drupal\Core\Database\StatementInterface](https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Database!StatementInterface.php/interface/StatementInterface/8)
 
 ```
@@ -180,6 +179,67 @@ $result = $query->execute();
 while($record = $result->fetchAssoc()) {
   //operaciones a realizar con cada registro
 }
+```
+
+Para probar sentencias podemos usar [drupalconsole snippet](https://drupalconsole.com/docs/hi/commands/snippet).
+
+## Recuperación de datos
+
+### Foreach
+
+```
+$connection = \Drupal::database();
+$result = $connection->query('SELECT nid, totalcount FROM {node_counter}');
+foreach ($result as $record){
+  //valores disponibles: $record->nid y $record->totalcount
+}
+```
+
+### fetchObject()
+
+```
+while ($record = $result->fetchObject()){
+  //valores disponibles: $record->nid y $record->totalcount
+};
+```
+
+### fetchAssoc()
+
+```
+while ($record = $result->fetchAssoc()){
+//valores disponibles: $record['nid'] y $record['totalcount']
+};
+```
+
+### fetchAll() y fetchAllAssoc()
+
+Recupear todos los valores sin bucle.
+
+```
+$records = $result->fetchAll();
+//dump($records);
+$records[12]->nid = 12;
+$records[15]->nid = 15;
+
+$records = $result->fetchAllAssoc('nid');
+//dump($records);
+$records[12]['nid'] = 12;
+$records[12]['totalcount'] = 3;
+```
+
+### fetchCol()
+
+```
+$records = $result->fetchCol('nid');
+//dump($records);
+$records[0] = 12;
+$records[1] = 15;
+```
+
+### rowCount()
+
+```
+$contador = $result->rowCount();
 ```
 
 
