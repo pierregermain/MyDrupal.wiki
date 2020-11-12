@@ -242,5 +242,38 @@ $records[1] = 15;
 $contador = $result->rowCount();
 ```
 
+## Sentencias estáticas
+
+### Método Connection:query()
+
+El método [Connection::query($query, $args, $options)](https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Database!Connection.php/f
+unction/Connection::query/8) ejecuta una sentencia estática sobre la base de datos.
+
+Ejemplo:
+
+```
+$result = $connection->query('SELECT * FROM {users_field_data} u
+WHERE u.uid = :uid', [':uid' => $uid]);
+```
+
+### Método Connection:query_range()
+
+El método [Connection::queryRange($query, $from, $count, $args, $options)](https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Database!Connection.php/f
+unction/Connection::queryRange/8) es similar a Connection::query() pero permite obtener un número limitado de
+registros en la consulta. El funcionamiento es similar a utilizar LIMIT dentro de la sentencia.
+
+Ejemplo:
+
+```
+$uid = 1;
+$result = $connection->queryRange('SELECT * FROM {watchdog} u WHERE u.uid = :uid', 0, 5, [':uid' => $uid]);
+foreach ($result as $record){
+  //dump($record);
+}
+```
+
+## Sentencias dinámicas: Select
+
+
 
 
