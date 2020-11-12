@@ -29,7 +29,6 @@ $connection = \Drupal::service('database');
 
 Se obtiene con ello [\Drupal\Core\Database\Connection](https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Database!Connection.php/class/Connection/8)
 
-Esta 
 
 # Creación Schema
 
