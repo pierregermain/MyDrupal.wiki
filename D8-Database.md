@@ -264,8 +264,7 @@ $contador = $result->rowCount();
 
 ### Método Connection:query()
 
-El método [Connection::query($query, $args, $options)](https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Database!Connection.php/f
-unction/Connection::query/8) ejecuta una sentencia estática sobre la base de datos.
+El método [Connection::query($query, $args, $options)](https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Database!Connection.php/function/Connection::query/8) ejecuta una sentencia estática sobre la base de datos.
 
 Ejemplo:
 
@@ -276,8 +275,7 @@ WHERE u.uid = :uid', [':uid' => $uid]);
 
 ### Método Connection:query_range()
 
-El método [Connection::queryRange($query, $from, $count, $args, $options)](https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Database!Connection.php/f
-unction/Connection::queryRange/8) es similar a Connection::query() pero permite obtener un número limitado de
+El método [Connection::queryRange($query, $from, $count, $args, $options)](https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Database!Connection.php/function/Connection::queryRange/8) es similar a Connection::query() pero permite obtener un número limitado de
 registros en la consulta. El funcionamiento es similar a utilizar LIMIT dentro de la sentencia.
 
 Ejemplo:
