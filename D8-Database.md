@@ -290,6 +290,187 @@ foreach ($result as $record){
 
 ## Sentencias dinámicas: Select
 
+Todas las clases de sentencias dinámicas heredan de [Query](https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Database!Query!Query.php
+/class/hierarchy/Query/8)
+
+### Sentencia Select
+
+[Select](https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Database!Query!Select.php
+/class/Select/8)
+
+Definición en la API de la clase Select:
+
+```
+class Select extends Query implements SelectInterface {
+use QueryConditionTrait;
+```
+
+Ejemplo de Uso:
+```
+// Siempre definimos nuestra tabla con un alias, en este caso 'n'
+$query = $connection->select('node_counter', 'n')
+  ->fields('n')
+  ->condition('n.totalcount', 1, '>');
+
+// Añadir más métodos
+$query->orderBy('n.totalcount', 'DESC')->orderBy('n.timestamp', 'DESC');
+
+// Ejecuta la sentencia
+$result = $query->execute();
+
+// Se obtienen los resultados
+foreach ($result as $record){
+  dump($record);
+}
+```
+
+### Depuración de sentencias SQL con dpq()
+
+```
+dpq($query);
+```
+
+Obtenemos la SQL ejecutada :)
+
+### Métodos de la clase Select
+
+Más info en la [API de Select](https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Database!Query!Select.php/class/Select/8)
+
+#### fields()
+
+```
+$query->fields('n', ['nid', 'totalcount', 'daycount']);
+$query->fields('n'); // Añade todos los campos (SELECT *)
+```
+#### addField()
+```
+$query->addField('n', 'title', 'node_title');
+```
+
+#### distinct()
+```
+$query->distinct();
+```
+
+#### condition()
+```
+// El valor de nid = 1
+$query->condition('n.nid', 1);
+// El valor de nid > 1
+$query->condition('n.nid', 1, '>');
+// El valor de nid está entre 5 y 10
+$query->condition('n.nid', [5, 10], 'BETWEEN');
+// El valor de name comienza por 'node_'
+$query->condition('n.name', 'node_%', 'LIKE');
+```
+
+#### andConditionGroup(), orConditionGroup()
+```
+// OR: Se debe cumplir una de las condiciones
+$query->orConditionGroup()
+  ->condition('n.id', 100, '>')
+  ->condition('n.name', 'node_%', 'LIKE');
+
+// AND: Se deben cumplir todas las condiciones
+$query->andConditionGroup()
+  ->condition('n.nid', $node->id())
+  ->condition('n.langcode', 'es');
+```
+
+#### isNull(), isNotNull()
+```
+// El campo title debe ser NULL
+$query->isNull('title');
+
+// El campo uid no debe ser NULL
+$query->isNotNull('uid');
+```
+
+#### exits(), notExists()
+```
+// Se define una subquery como objeto Select independiente
+$subquery = $connection->select('foo', 'f')
+  ->fields('f')
+  ->condition('f.bar', 100, '>');
+
+// Se comprueba si la subquery no devuelve resultados
+$query->notExists($subquery);
+```
+
+#### orderBy()
+```
+// Ordena por el campo title, en orden ascendente
+$query->orderBy('title', 'ASC');
+```
+
+#### range()
+```
+// Devuelve 10 elementos a partir del quinto elemento
+$query->range(5, 10);
+// Devuelve los 10 primeros resultados
+$query->range(0, 10);
+```
+
+#### addExpression()
+```
+// Cuenta los registros devueltos
+$query->addExpression('COUNT(*)', 'counter');
+// Devuelve el valor máximo de nid
+$query->addExpression('MAX(nid)', 'max_nid');
+```
+
+#### groupBy()
+```
+$query->groupBy('uid');
+```
+
+#### having(), havingCondition(), havingIsNull(), havingExists(), etc.
+```
+$query->havingCondition('uid', 1, '<>');
+```
+
+#### join(), addJoin(), innerJoin(), leftJoin() y rightJoin()
+```
+$query = $this->connection->select('book', 'b')
+->fields('b', array('nid', 'bid'));
+
+// Join con la tabla menu_links
+// con la condicón b.mlid = ml.mlid
+$query->join('menu_links', 'ml', 'b.mlid = ml.mlid');
+
+// Ejemplo de join utilizando placeholders
+$query->join('user', 'u', 'n.uid = u.uid AND u.uid = :uid',
+[':uid' => 5]);
+```
+
+#### union()
+```
+// Realiza un UNION ALL de los resultados de $query y $query2
+$query->union($query2, 'ALL');
+```
+
+#### countQuery()
+```
+$query = $connection->select('node_counter', 'n')
+  ->fields('n')
+  ->condition('n.totalcount', 1, '>');
+
+// Obtiene el número de registros
+$count = $query->countQuery()->execute()->fetchField();
+
+// Ejecuta la sentencia para obtener los registros
+$result = $query->execute();
+```
+
+#### Más métodos
+ - extend()
+ - execute()
+ - addExpresion()
+ - [Subqueries](https://www.drupal.org/node/2770421)
+
+
+
+
 
 
 
