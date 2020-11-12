@@ -1,3 +1,23 @@
+- [Conectarse a la DB](#conectarse-a-la-db)
+- [Creación Schema](#creación-schema)
+- [Tipos de campos muy usados](#tipos-de-campos-muy-usados)
+- [Trabajar con Schema pragmáticamente](#trabajar-con-schema-pragmáticamente)
+  - [Trabajar con índices](#trabajar-con-índices)
+- [Realizar Sentencias](#realizar-sentencias)
+  - [Sentencias estáticas (SQL Directo)](#sentencias-estáticas-sql-directo)
+  - [Sentencias dinámicas: DBTNG (Database: The Next Generation)](#sentencias-dinámicas-dbtng-database-the-next-generation)
+  - [Recuperación de datos](#recuperación-de-datos)
+    - [Foreach](#foreach)
+    - [fetchObject()](#fetchobject)
+    - [fetchAssoc()](#fetchassoc)
+    - [fetchAll() y fetchAllAssoc()](#fetchall-y-fetchallassoc)
+    - [fetchCol()](#fetchcol)
+    - [rowCount()](#rowcount)
+  - [Sentencias estáticas](#sentencias-estáticas)
+    - [Método Connection:query()](#método-connectionquery)
+    - [Método Connection:query_range()](#método-connectionquery_range)
+  - [Sentencias dinámicas: Select](#sentencias-dinámicas-select)
+
 # Conectarse a la DB
 
 3 maneras de hacerlo:
