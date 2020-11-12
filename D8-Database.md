@@ -310,13 +310,11 @@ foreach ($result as $record){
 
 ## Sentencias dinámicas: Select
 
-Todas las clases de sentencias dinámicas heredan de [Query](https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Database!Query!Query.php
-/class/hierarchy/Query/8)
+Todas las clases de sentencias dinámicas heredan de [Query](https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Database!Query!Query.php/class/hierarchy/Query/8)
 
 ### Sentencia Select
 
-[Select](https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Database!Query!Select.php
-/class/Select/8)
+[Select](https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Database!Query!Select.php/class/Select/8)
 
 Definición en la API de la clase Select:
 
