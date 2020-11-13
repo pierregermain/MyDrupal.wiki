@@ -487,6 +487,40 @@ $result = $query->execute();
  - [Subqueries](https://www.drupal.org/node/2770421)
 
 
+#### Ejemplo
+
+Mostrar resultados en una tabla $build
+
+```
+$query = $this->connection
+      ->select('comment', 'c');
+$query->join('comment_field_data', 'cfd', 'c.cid = cfd.cid');
+$query->fields('c', array('uuid', 'extra'));
+$query->fields('cfd', ['cid', 'entity_id', 'subject', 'uid']);
+
+$query->orderBy('cid', 'DESC');
+dpq($query);
+
+$result = $query->execute();
+$rows = [];
+
+$build['forcontu_comment_table'] = [
+  '#type' => 'table',
+  '#header' => ['subject','uuid','cid','entity_id','uid','extra'],
+];
+foreach ($result as $record){
+  $rows[] = [
+    $record->subject,
+    $record->uuid,
+    $record->cid,
+    $record->entity_id,
+    $record->uid,
+    $record->extra,
+  ];
+}
+
+$build['forcontu_comment_table']['#rows'] = $rows;
+
 
 
 
