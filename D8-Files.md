@@ -20,10 +20,10 @@ FileSystem
 ## Formularios: 
 
 ### Elementos
-   - file:
+ - file:
     - managed: file_managed_save_data()
     - unmanaged: file_save_upload()
-   - managed_file
+ - managed_file
 
 ### Pasos para formulario Unmanged: 
  1. Crear ruta
