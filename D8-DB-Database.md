@@ -579,3 +579,106 @@ $insert->values([
 ```
 
  - execute()
+
+## Sentencias dinámicas: Update
+
+[Métodos disponibles](https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Database!Query!Update.php/class/Update/8)
+
+```
+// Actualiza los registros de la tabla foo
+// en los que se cumple la condición fid = $node->fid
+$connection->update('nombre_tabla')
+  ->fields([
+    'vid' => $foo->vid,
+    'title' => $foo->title,
+  ])
+  ->condition('fid', $node->fid)
+  ->execute();
+```
+
+Retorno de datos con *$options['return']:
+
+$options['return'] = Database::RETURN_AFFECTED
+Devuelve número de registros modificados
+
+Se pueden usar los otros valores visto en el INSERT.
+
+### Métodos de UPDATE
+
+ - fields()
+ - Condiciones:
+   - condition()
+   - andConditionGroup()
+   - orConditionGroup()
+   - exists
+   - notExists
+   - isNull
+   - notIsNull
+ - execute()
+
+### Uso de expresiones
+
+Podemos usar el método expression para realizar actualizaciones en función de una expresión
+
+Ejemplo: bar = bar + $step
+```
+$connection->update('foo')
+  ->fields([
+    'vid' => $foo->vid,
+    'title' => $foo->title,
+  ])
+  ->condition('fid', $node->fid)
+  ->expression('bar', 'bar + :step', array(':step' => $step))
+  ->execute();
+```
+
+
+## Sentencias dinámicas: Upsert
+
+Crea una sentencia que ejecuta un UPDATE o un INSERT en función de si el registro existe o no existe en la tabla.
+
+Esta clase solo puede ser utilizada con tablas que tienen un índice único, generalmente la clave primaria.
+
+```
+$upsert = $connection->upsert('test_people')
+  ->key('job')
+  ->fields(['job', 'age', 'name']);
+
+// Añade un nuevo registro
+$upsert->values([
+  'job' => 'Presenter',
+  'age' => 31,
+  'name' => 'Tiffany',
+]);
+
+// Actualiza un registro existente
+$upsert->values([
+  'job' => 'Speaker',
+  'age' => 32, //modifica el valor anterior
+  'name' => 'Meredith',
+]);
+
+$upsert->execute();
+```
+
+## Sentencia dinámica: Merge
+
+https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Database!Query!Merge.php/class/Merge/8
+
+
+## Sentencias dinámicas: Delete
+
+```
+$connection->delete('batch')
+  ->condition('bid', $bid)
+  ->execute();
+```
+
+## Sentencia dinámica: Truncate
+
+```
+// Vacía la tabla watchdog
+$connection->truncate('watchdog')->execute();
+```
+
+# Transacciones
