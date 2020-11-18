@@ -644,6 +644,16 @@ $connection->update('foo')
   ->execute();
 ```
 
+Otro ejemplo:
+
+```
+      $update = $this->connection->update('forcontu_database_counter')
+        ->fields(['lastcount' => time()])
+        ->condition('uid', $uid)
+        ->condition('route', $route)
+        ->expression('user_count', 'user_count + 1');
+```
+
 
 ## Sentencias dinámicas: Upsert
 
