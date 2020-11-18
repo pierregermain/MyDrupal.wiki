@@ -36,6 +36,18 @@
 			- [union()](#union)
 			- [countQuery()](#countquery)
 			- [Más métodos](#más-métodos)
+			- [Ejemplo](#ejemplo)
+	- [Sentencias dinámicas: Insert](#sentencias-dinámicas-insert)
+		- [Retorno de datos en la INSERT](#retorno-de-datos-en-la-insert)
+		- [Métodos disponibles en la INSERT](#métodos-disponibles-en-la-insert)
+	- [Sentencias dinámicas: Update](#sentencias-dinámicas-update)
+		- [Métodos de UPDATE](#métodos-de-update)
+		- [Uso de expresiones](#uso-de-expresiones)
+	- [Sentencias dinámicas: Upsert](#sentencias-dinámicas-upsert)
+	- [Sentencia dinámica: Merge](#sentencia-dinámica-merge)
+	- [Sentencias dinámicas: Delete](#sentencias-dinámicas-delete)
+	- [Sentencia dinámica: Truncate](#sentencia-dinámica-truncate)
+- [Transacciones](#transacciones)
 
 
 # Conectarse a la DB
