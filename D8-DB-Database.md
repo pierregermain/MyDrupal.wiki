@@ -647,7 +647,7 @@ $connection->update('foo')
 Otro ejemplo:
 
 ```
-      $update = $this->connection->update('forcontu_database_counter')
+      $update = $this->connection->update('nombre_tabla')
         ->fields(['lastcount' => time()])
         ->condition('uid', $uid)
         ->condition('route', $route)
