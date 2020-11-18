@@ -521,8 +521,61 @@ foreach ($result as $record){
 
 $build['forcontu_comment_table']['#rows'] = $rows;
 
+```
 
+## Sentencias dinámicas: Insert
 
+[Métodos disponibles](https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Database!Query!Insert.php/class/Insert)
 
+Ejemplo:
 
+```
+// Inserta en la tabla semaphore los valores de los campos
+// name, value
+$connection->insert('semaphore')
+  ->fields([
+    'name' => $name,
+    'value' => $this->getLockId(),
+    ])
+->execute();
+```
 
+### Retorno de datos en la INSERT
+
+Si queremos que la sentencia nos devuelva datos podemos usar lo siguiente
+
+```
+$connection->insert('tabla',$options);
+```
+
+donde:
+
+ - $options['return'] = Database::RETURN_INSERT_ID;
+Devuelve el ID de la clave primaria insertado.
+
+ - $options['return'] = Database::RETURN_NULL;
+Devuelve siempre NULL
+
+ - $options['return'] = Database::RETURN_AFFECTED;
+Devuelve el número de registros modificados
+
+### Métodos disponibles en la INSERT
+
+- fields()
+
+- values()
+
+En este caso usaremos fields() para designar los campos, y values() para insertar los valores
+
+```
+$insert = $connection->insert('test_people')
+  ->fields(['job', 'age', 'name']);
+
+$insert->values([
+  'job' => 'Presenter',
+  'age' => 31,
+  'name' => 'Tiffany',
+]);
+```
+
+ - execute()
