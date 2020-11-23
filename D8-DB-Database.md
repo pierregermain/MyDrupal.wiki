@@ -48,6 +48,9 @@
 	- [Sentencias dinámicas: Delete](#sentencias-dinámicas-delete)
 	- [Sentencia dinámica: Truncate](#sentencia-dinámica-truncate)
 - [Transacciones](#transacciones)
+- [Etiquetado de sentencias](#etiquetado-de-sentencias)
+- [Añadir DB al Settings](#añadir-db-al-settings)
+	- [Añadir DB en código](#añadir-db-en-código)
 
 
 # Conectarse a la DB
