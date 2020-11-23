@@ -721,3 +721,24 @@ catch (\Exception $e) {
   throw $e;
 }
 ```
+
+# Etiquetado de sentencias
+
+ - solo las sentencias de tipo Select permiten el uso de etiquetas.
+ - Permiten que otros módulos o funciones puedan localizar una sentencia y actuar sobre ella.
+
+Ejemplo:
+
+```
+/**
+* Implements hook_query_alter().
+*/
+function my_module_query_alter(AlterableInterface $query)
+{
+// Comprobamos si la $query tiene la etiqueta que buscamos
+  if ($query->hasTag('my_tag')) {
+    $query->range(0, 2);
+    $query->condition('bar', 100, '>');
+  }
+}
+```
