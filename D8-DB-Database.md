@@ -705,7 +705,9 @@ $connection->truncate('watchdog')->execute();
 
 # Transacciones
 
-[Transaction](https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Database!Transaction.php/class/Transaction/8) permite hacer rollback sobre acciones ya realizadas.
+ - [Transaction](https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Database!Transaction.php/class/Transaction/8) permite hacer rollback sobre acciones ya realizadas.
+
+ - es necesario que la basede datos soporte transacciones.
 
 Ejemplo:
 
