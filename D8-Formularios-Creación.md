@@ -9,7 +9,7 @@
 
 Pasos:
 
-1. Crear el fichero routing
+**1. Crear el fichero routing**
 
 ```
 my_module.simple:
@@ -21,7 +21,7 @@ my_module.simple:
     _permission: 'access content'
 ```
 
-2. Creación de la clase, nombre debe coincidir con el nombre de la clase
+**2. Creación de la clase, nombre debe coincidir con el nombre de la clase**
 `/src/Form/Simple.php`
 
 Extendemos de [FormBase](https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Form!FormBase.php/class/FormBase/8)
@@ -65,7 +65,7 @@ class Simple extends FormBase {
 }
 ```
 
-3. Definimos la estructura del formulario desde el buildForm():
+**3. Definimos la estructura del formulario desde el buildForm():**
 
 ```
     $form['title'] = [
