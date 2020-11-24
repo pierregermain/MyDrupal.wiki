@@ -77,4 +77,80 @@ class Simple extends FormBase {
     ];
 ```
 
+**4. Definir el botón de Envío**
 
+Lo metemos dentro del contenedor de "actions".
+
+```
+    $form['actions'] = [
+      '#type' => 'actions',
+    ];
+    $form['actions']['submit'] = [
+      '#type' => 'submit',
+      '#value' => $this->t('Submit'),
+    ];
+
+```
+
+## Inyectar servicios en un formulario
+
+Añadimos a la clase un contstructor y create con los servicios a ser inyectados.
+
+```
+//..
+class Simple extends FormBase {
+
+  protected $database;
+  protected $currentUser;
+
+  public function __construct(Connection $database,
+                              AccountInterface $current_user) {
+    $this->database = $database;
+    $this->currentUser = $current_user;
+  }
+
+  public static function create(ContainerInterface $container) {
+    return new static(
+      $container->get('database'),
+      $container->get('current_user')
+    );
+  }
+  public function buildForm(array $form, FormStateInterface $form_state) {
+  //..
+```
+
+
+## Propiedades de elementos de formularios
+
+[Listado de Propiedades](https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Render!Element!FormElement.php/class/FormElement/8)
+[Listado de Propiedades de Arrays Renderizables](https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Render!Element!RenderElement.php/class/RenderElement/8)
+
+### Type textfield
+
+```
+    $form['title'] = [
+      '#type' => 'textfield',
+      '#title' => $this->t('Title'),
+      '#description' => $this->t('The title must be at least 5 characters long.'),
+      '#required' => TRUE,
+    ];
+```
+
+### Type Select
+
+```
+    $form['color'] = [
+      '#type' => 'select',
+      '#title' => $this->t('Color'),
+      '#options' => [
+        0 => $this->t('Black'),
+        1 => $this->t('Red'),
+        2 => $this->t('Blue'),
+        3 => $this->t('Green'),
+        4 => $this->t('Orange'),
+        5 => $this->t('White'),
+      ],
+      '#default_value' => 2,
+      '#description' => $this->t('Choose a color.'),
+    ];
+```
