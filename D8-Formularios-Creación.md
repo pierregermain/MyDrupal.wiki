@@ -49,6 +49,7 @@ use Drupal\Core\Form\FormStateInterface;
 class Simple extends FormBase {
 
   public function buildForm(array $form, FormStateInterface $form_state) {
+    //.. Definir estructura
     return $form;
   }
 
