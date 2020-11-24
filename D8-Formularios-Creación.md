@@ -154,3 +154,16 @@ class Simple extends FormBase {
       '#description' => $this->t('Choose a color.'),
     ];
 ```
+
+## Agregar Validaciones
+
+```
+  public function validateForm(array &$form, FormStateInterface $form_state) {
+    $title = $form_state->getValue('title');
+    if (strlen($title) < 5) {
+      // Set an error for the form element with a key of "title".
+      $form_state->setErrorByName('title', $this->t('The title must
+be at least 5 characters long.'));
+    }
+  }
+```
