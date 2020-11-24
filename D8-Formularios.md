@@ -2,7 +2,7 @@
 - [Formulario básico](#formulario-básico)
 	- [1. Crear el fichero routing](#1-crear-el-fichero-routing)
 	- [2. Creación de la clase](#2-creación-de-la-clase)
-	- [3. Definimos la estructura del formulario desde el buildForm():**](#3-definimos-la-estructura-del-formulario-desde-el-buildform)
+	- [3. Definimos la estructura del formulario desde el buildForm()](#3-definimos-la-estructura-del-formulario-desde-el-buildform)
 	- [4. Definimos el botón de Envío](#4-definimos-el-botón-de-envío)
 - [Cómo Inyectar servicios en un formulario](#cómo-inyectar-servicios-en-un-formulario)
 - [Propiedades de elementos de formularios](#propiedades-de-elementos-de-formularios)
@@ -83,7 +83,7 @@ class Simple extends FormBase {
 }
 ```
 
-## 3. Definimos la estructura del formulario desde el buildForm():**
+## 3. Definimos la estructura del formulario desde el buildForm()
 
 ```
     $form['title'] = [
