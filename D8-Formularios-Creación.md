@@ -7,9 +7,9 @@
 
 # Formulario básico
 
-Pasos:
+Pasos para realizar un formulario básico
 
-**1. Crear el fichero routing**
+## Crear el fichero routing
 
 ```
 my_module.simple:
@@ -21,7 +21,10 @@ my_module.simple:
     _permission: 'access content'
 ```
 
-**2. Creación de la clase, nombre debe coincidir con el nombre de la clase**
+## Creación de la clase
+
+OJO: el nombre de la clase debe coincidir con el nombre del Form definido en el routing
+
 `/src/Form/Simple.php`
 
 Extendemos de [FormBase](https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Form!FormBase.php/class/FormBase/8)
@@ -66,7 +69,7 @@ class Simple extends FormBase {
 }
 ```
 
-**3. Definimos la estructura del formulario desde el buildForm():**
+## Definimos la estructura del formulario desde el buildForm():**
 
 ```
     $form['title'] = [
@@ -77,7 +80,7 @@ class Simple extends FormBase {
     ];
 ```
 
-**4. Definir el botón de Envío**
+## Definimos el botón de Envío
 
 Lo metemos dentro del contenedor de "actions".
 
@@ -92,7 +95,7 @@ Lo metemos dentro del contenedor de "actions".
 
 ```
 
-## Inyectar servicios en un formulario
+# Cómo Inyectar servicios en un formulario
 
 Añadimos a la clase un contstructor y create con los servicios a ser inyectados.
 
@@ -125,12 +128,12 @@ class Simple extends FormBase {
 ```
 
 
-## Propiedades de elementos de formularios
+# Propiedades de elementos de formularios
 
-[Listado de Propiedades](https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Render!Element!FormElement.php/class/FormElement/8)
-[Listado de Propiedades de Arrays Renderizables](https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Render!Element!RenderElement.php/class/RenderElement/8)
+ - [Listado de Propiedades](https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Render!Element!FormElement.php/class/FormElement/8)
+ - [Listado de Propiedades de Arrays Renderizables](https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Render!Element!RenderElement.php/class/RenderElement/8)
 
-### Type textfield
+## Type textfield
 
 ```
     $form['title'] = [
@@ -141,7 +144,7 @@ class Simple extends FormBase {
     ];
 ```
 
-### Type Select
+## Type Select
 
 ```
     $form['color'] = [
@@ -160,7 +163,7 @@ class Simple extends FormBase {
     ];
 ```
 
-### Type Email
+## Type Email
 
 ```
     $form['email'] = [
@@ -172,7 +175,7 @@ class Simple extends FormBase {
     ];
 ```
 
-## Agregar Validaciones
+# Agregar Validaciones
 
 ```
   public function validateForm(array &$form, FormStateInterface $form_state) {
