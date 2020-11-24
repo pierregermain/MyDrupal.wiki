@@ -9,7 +9,7 @@
 
 Pasos para realizar un formulario básico
 
-## Crear el fichero routing
+## 1. Crear el fichero routing
 
 ```
 my_module.simple:
