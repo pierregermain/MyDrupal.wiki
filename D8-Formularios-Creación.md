@@ -102,17 +102,22 @@ class Simple extends FormBase {
 
   protected $database;
   protected $currentUser;
+  protected $emailValidator;
+
 
   public function __construct(Connection $database,
                               AccountInterface $current_user) {
     $this->database = $database;
     $this->currentUser = $current_user;
+    $this->emailValidator = $email_validator;
+
   }
 
   public static function create(ContainerInterface $container) {
     return new static(
       $container->get('database'),
-      $container->get('current_user')
+      $container->get('current_user'),
+      $container->get('email.validator')
     );
   }
   public function buildForm(array $form, FormStateInterface $form_state) {
