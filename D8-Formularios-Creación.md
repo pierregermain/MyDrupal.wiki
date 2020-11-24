@@ -155,6 +155,18 @@ class Simple extends FormBase {
     ];
 ```
 
+### Type Email
+
+```
+    $form['email'] = [
+      '#type' => 'email',
+      '#title' => $this->t('Email'),
+      '#description' => $this->t('Your email.'),
+      '#default_value' => $this->currentUser->getEmail(),
+      '#required' => FALSE,
+    ];
+```
+
 ## Agregar Validaciones
 
 ```
@@ -165,5 +177,11 @@ class Simple extends FormBase {
       $form_state->setErrorByName('title', $this->t('The title must
 be at least 5 characters long.'));
     }
+
+    if(!$this->emailValidator->isValid($email)) {
+      $form_state->setErrorByName('email', $this->t('%email is
+not a valid email address.', ['%email' => $email]));
+    }
+
   }
 ```
