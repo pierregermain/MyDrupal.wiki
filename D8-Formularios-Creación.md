@@ -21,7 +21,7 @@ my_module.simple:
     _permission: 'access content'
 ```
 
-## Creación de la clase
+## 2. Creación de la clase
 
 OJO: el nombre de la clase debe coincidir con el nombre del Form definido en el routing
 
@@ -69,7 +69,7 @@ class Simple extends FormBase {
 }
 ```
 
-## Definimos la estructura del formulario desde el buildForm():**
+## 3. Definimos la estructura del formulario desde el buildForm():**
 
 ```
     $form['title'] = [
@@ -80,7 +80,7 @@ class Simple extends FormBase {
     ];
 ```
 
-## Definimos el botón de Envío
+## 4. Definimos el botón de Envío
 
 Lo metemos dentro del contenedor de "actions".
 
@@ -94,6 +94,8 @@ Lo metemos dentro del contenedor de "actions".
     ];
 
 ```
+
+Finalmente nos encargaríamos de crear el validate y submit.
 
 # Cómo Inyectar servicios en un formulario
 
