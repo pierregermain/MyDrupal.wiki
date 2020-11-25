@@ -1,3 +1,18 @@
+- [Links Importantes:](#links-importantes)
+- [Formulario básico](#formulario-básico)
+	- [1. Crear el fichero routing](#1-crear-el-fichero-routing)
+	- [2. Creación de la clase](#2-creación-de-la-clase)
+	- [3. Definimos la estructura del formulario desde el buildForm()](#3-definimos-la-estructura-del-formulario-desde-el-buildform)
+	- [4. Definimos el botón de Envío](#4-definimos-el-botón-de-envío)
+- [Cómo Inyectar servicios en un formulario](#cómo-inyectar-servicios-en-un-formulario)
+- [Propiedades de elementos de formularios](#propiedades-de-elementos-de-formularios)
+	- [Type textfield](#type-textfield)
+	- [Type Select](#type-select)
+	- [Type Email](#type-email)
+- [Agregar Validaciones](#agregar-validaciones)
+- [Agregar Submit](#agregar-submit)
+- [Creación de formularios con la consola](#creación-de-formularios-con-la-consola)
+
 # Links Importantes:
 
  - [Form Api](https://api.drupal.org/api/drupal/core!core.api.php/group/form_api/8)
