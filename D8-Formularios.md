@@ -209,3 +209,27 @@ not a valid email address.', ['%email' => $email]));
 
   }
 ```
+
+# Agregar Submit
+
+```
+  public function submitForm(array &$form, FormStateInterface $form_state) {
+// hacer cosas
+// ...
+
+// Escribir un mensaje
+    \Drupal::messenger()->addStatus(t('tu mensaje'));
+
+// Escribir a watchdog
+    \Drupal::logger('my_module')->notice('New entry
+from uid %uid, name %name, title %title inserted.',
+      [
+        '%uid' => $uid,
+        '%name' => $username,
+        '%title' => $title,
+      ]);
+
+// rederigir
+$form_state->setRedirect('nombre-de-la-ruta');
+}
+```
