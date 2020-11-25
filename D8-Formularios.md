@@ -233,3 +233,10 @@ from uid %uid, name %name, title %title inserted.',
 $form_state->setRedirect('nombre-de-la-ruta');
 }
 ```
+
+# Creación de formularios con la consola
+
+```
+drupal gf
+```
+
