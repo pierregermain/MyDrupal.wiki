@@ -20,7 +20,7 @@ Características:
 '#title_display' => 'after',
 '#title_display' => 'invisible', // ocultar title por css
 '#title_display' => 'attribute', // hover para radios y checkboxes
-
+```
 
 ### #description
 
