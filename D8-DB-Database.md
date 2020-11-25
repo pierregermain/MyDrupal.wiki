@@ -750,7 +750,17 @@ function my_module_query_alter(AlterableInterface $query)
 
 Podemos añadir db's al settings, para acceder a ellas desde nuestro código haríamos 
 ```
-Database::setActiveConnection('extradb');`
+// Guardamos base de datos actual
+$default_db = Database::getConnection()->getKey();
+
+// Nos conectamos a la extradb
+Database::setActiveConnection('extradb');
+
+// Operaciones sobre la BD extradb
+// ...
+
+// Recupera la conexión a la base de datos anterior
+Database::setActiveConnection($default_db);
 ```
 
 ## Añadir DB en código
