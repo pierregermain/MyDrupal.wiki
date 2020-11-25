@@ -101,4 +101,48 @@ Es similar a #markup, pero todo el texto se convierte a texto plano. Cuando se d
 
 ## Elementos de agrupación
 
+### [fieldset](https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Render!Element!Fieldset.php/class/Fieldset/8)
+
+ - Agrupar elementos con un rectángulo
+ - solo puede ser utilizado en formularios
+
+```
+$form['personal_data'] = [
+  '#type' => 'fieldset',
+  '#title' => $this->t('Personal Data'),
+];
+$form['personal_data']['first_name'] = [
+  '#type' => 'textfield',
+  //...
+];
+$form['personal_data']['last_name'] = [
+  '#type' => 'textfield',
+  //...
+];
+```
+
+### details
+
+ - Parecido al fieldset pero plebale
+ - Utiliza la etiqueta <details> de HTML5.
+ - Mediante la propiedad #open podemos indicar si el grupo estará abierto (TRUE) o cerrado (FALSE) por defecto.
+
+
+```
+$form['personal_data'] = [
+  '#type' => 'details',
+  '#title' => $this->t('Personal Data'),
+  '#description' => $this->t('Lorem ipsum '),
+  '#open' => TRUE,
+];
+$form['personal_data']['first_name'] = [
+  '#type' => 'textfield',
+  //...
+];
+$form['personal_data']['last_name'] = [
+  '#type' => 'textfield',
+  //...
+];
+```
+
 
