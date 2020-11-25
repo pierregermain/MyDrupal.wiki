@@ -1,3 +1,63 @@
+- [Propiedades](#propiedades)
+	- [Propiedades comunes](#propiedades-comunes)
+		- [#type](#type)
+		- [#title, #title_display](#title-title_display)
+		- [#description](#description)
+		- [#default_value](#default_value)
+		- [#disabled](#disabled)
+		- [#required](#required)
+		- [#access](#access)
+		- [#field_prefix, #field_suffix, #prefix, #suffix](#field_prefix-field_suffix-prefix-suffix)
+		- [#attributes](#attributes)
+		- [#id](#id)
+		- [#markup](#markup)
+		- [#plain_text](#plain_text)
+		- [#weight](#weight)
+	- [Elementos de agrupación](#elementos-de-agrupación)
+		- [fieldset](#fieldset)
+		- [details](#details)
+		- [container](#container)
+		- [fieldgroup](#fieldgroup)
+		- [vertical_tabs](#vertical_tabs)
+		- [table](#table)
+	- [Elementos de texto](#elementos-de-texto)
+		- [textfield](#textfield)
+		- [textarea](#textarea)
+		- [email](#email)
+		- [number](#number)
+		- [password](#password)
+		- [password_confirm](#password_confirm)
+		- [tel](#tel)
+		- [text_format](#text_format)
+		- [hidden](#hidden)
+		- [value](#value)
+	- [Elementos de lista y selección](#elementos-de-lista-y-selección)
+		- [select](#select)
+		- [checkboxes](#checkboxes)
+		- [radios](#radios)
+		- [checkbox](#checkbox)
+		- [radio](#radio)
+		- [range](#range)
+		- [tableselect](#tableselect)
+	- [Elementos de fechas](#elementos-de-fechas)
+		- [date](#date)
+		- [datelist](#datelist)
+		- [datetime](#datetime)
+	- [Botones y Enlaces](#botones-y-enlaces)
+		- [submit](#submit)
+		- [actions](#actions)
+		- [button](#button)
+		- [image_button](#image_button)
+	- [Otros Elementos de formulario](#otros-elementos-de-formulario)
+		- [color](#color)
+		- [file](#file)
+		- [weight](#weight-1)
+		- [path](#path)
+		- [machine_name](#machine_name)
+		- [entity_autocomplete](#entity_autocomplete)
+		- [language_select](#language_select)
+		- [search](#search)
+
 # Propiedades
 
 Documentación oficial:
@@ -121,7 +181,7 @@ $form['personal_data']['last_name'] = [
 ];
 ```
 
-### details
+### [details](https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Render!Element!Details.php/class/Details/8)
 
  - Parecido al fieldset pero plebale
  - Utiliza la etiqueta <details> de HTML5.
@@ -144,5 +204,112 @@ $form['personal_data']['last_name'] = [
   //...
 ];
 ```
+
+### container
+
+
+ - Sirve para agrupar elementos en un <div>
+
+```
+$form['personal_data'] = [
+  '#type' => 'container',
+  '#title' => $this->t('Personal Data'),
+];
+$form['personal_data']['first_name'] = [
+  '#type' => 'textfield',
+  //...
+];
+$form['personal_data']['last_name'] = [
+  '#type' => 'textfield',
+  //...
+];
+```
+
+### fieldgroup
+
+Igual que fieldset. Es mejor usar fieldset.
+
+### vertical_tabs
+
+(...)
+
+### table
+
+(...)
+
+
+## Elementos de texto
+
+### textfield
+
+### textarea
+
+### email
+
+### number
+
+### password
+
+### password_confirm
+
+### tel
+
+### text_format
+
+### hidden
+
+### value
+
+## Elementos de lista y selección
+
+### select
+
+### checkboxes
+
+### radios
+
+### checkbox
+
+### radio
+
+### range
+
+### tableselect
+
+## Elementos de fechas
+
+### date
+
+### datelist
+
+### datetime
+
+## Botones y Enlaces
+
+### submit
+
+### actions
+
+### button
+
+### image_button
+
+## Otros Elementos de formulario
+
+### color
+
+### file
+
+### weight
+
+### path
+
+### machine_name
+
+### entity_autocomplete
+
+### language_select
+
+### search
 
 
