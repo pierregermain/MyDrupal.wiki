@@ -467,6 +467,20 @@ $form['foto'] = [
 
 ### [machine_name](https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Render!Element!MachineName.php/class/MachineName/8)
 
+Sirve para añadir un nombre de sistema.
+
+Atributos adicionales que se pueden usar:
+ - *exists*:Nombre del método que comprueba si el valor es único.
+ - *source*: contiene el nombre del campo asociado al nombre de sistema. Si por ejemplo queremos usar cómo source el elemento $form['foo']['bar']['beer'] tendremos que usar `'source' => ['foo', 'bar', 'beer'];`.
+ - *label*. Texto a mostrar como etiqueta del campo. Por defecto el valor es "Machine name".
+ - *replace_pattern*. Expresión regular que indica los caracteres no permitidos. Por defecto sólo se permiten letras en minúscula, números y guión bajo ('[^a-z0-9_]+').
+ - *replace*. Carácter de reemplazo para los caracteres no permitidos. Por defecto '_'.
+ - *error*. Mensaje de error para informar de que la cadena contiene caracteres no permitidos.
+ - *#maxlength*
+ - *#disabled*. Estableciendo el valor a TRUE el nombre de máquina no podrá ser editado tras la creación inicial (cuando se esté editando el
+formulario con un elemento creado previamente).
+
+
 ```
 $form['element_name'] = [
   '#type' => 'textfield',
