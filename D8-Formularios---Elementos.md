@@ -305,6 +305,17 @@ $form['description'] = [
 
 ### email
 
+```
+$form['user_email'] = [
+  '#type' => 'email',
+  '#title' => $this->t('User email'),
+  '#description' => $this->t('Your email.'),
+  '#required' => TRUE,
+  '#size' => 60,
+  '#maxlength' => 128,
+];
+```
+
 ### number
 
 ### password
