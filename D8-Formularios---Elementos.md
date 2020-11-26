@@ -281,6 +281,17 @@ $form['access_data']['password'] = [
 
 ### textfield
 
+```
+$form['first_name'] = [
+  '#type' => 'textfield',
+  '#title' => $this->t('First name'),
+  '#required' => TRUE,
+  '#size' => 40,
+  '#maxlength' => 80,
+  '#default_value' => $this->t('Your first name'),
+];
+```
+
 ### textarea
 
 ### email
@@ -303,6 +314,29 @@ $form['access_data']['password'] = [
 
 ### select
 
+```
+    $form['months'] = [
+      '#type' => 'select',
+      '#title' => $this->t('Month'),
+      '#default_value' => date('n'),
+      '#options' => [
+        1 => $this->t('January'),
+        2 => $this->t('February'),
+        3 => $this->t('March'),
+        4 => $this->t('April'),
+        5 => $this->t('May'),
+        6 => $this->t('June'),
+        7 => $this->t('July'),
+        8 => $this->t('August'),
+        9 => $this->t('September'),
+        10 => $this->t('October'),
+        11 => $this->t('November'),
+        12 => $this->t('December'),
+      ],
+      '#description' => t('Select month'),
+    ];
+```
+
 ### checkboxes
 
 ### radios
@@ -318,6 +352,14 @@ $form['access_data']['password'] = [
 ## Elementos de fechas
 
 ### date
+
+```
+$form['start_date'] = [
+  '#type' => 'date',
+  '#title' => $this->t('Start Date'),
+  '#default_value' => '2021-01-13',
+];
+```
 
 ### datelist
 
@@ -338,6 +380,13 @@ $form['access_data']['password'] = [
 ### color
 
 ### file
+
+```
+$form['file_upload'] = array(
+  '#type' => 'file',
+  '#title' => t('Upload a file'),
+);
+```
 
 ### weight
 
