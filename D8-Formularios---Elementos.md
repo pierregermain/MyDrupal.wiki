@@ -379,7 +379,7 @@ $form['start_date'] = [
 
 ### color
 
-### file
+### file y managedfile
 
 ```
 $form['file_upload'] = array(
@@ -387,6 +387,17 @@ $form['file_upload'] = array(
   '#title' => t('Upload a file'),
 );
 ```
+
+$form['foto'] = [
+  '#title' => $this->t('Foto'),
+  '#type' => 'managed_file',
+  '#upload_location' => 'public://managed',
+  '#upload_validators' => [
+    'file_validate_extensions' => ['jpg png'],
+   ],
+   '#required' => TRUE,
+];
+
 
 ### weight
 
