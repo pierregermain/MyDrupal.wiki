@@ -465,7 +465,7 @@ $form['foto'] = [
 
 ### path
 
-### machine_name
+### [machine_name](https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Render!Element!MachineName.php/class/MachineName/8)
 
 ```
 $form['element_name'] = [
