@@ -323,6 +323,14 @@ $form['user_email'] = [
 ### password_confirm
 
 ### tel
+```
+$form['tel_number'] = [
+  '#type' => 'tel',
+  '#title' => t('Telephone number'),
+  '#maxlength' => 64,
+  '#size' => 30,
+];
+```
 
 ### text_format
 
