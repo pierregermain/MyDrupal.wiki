@@ -294,6 +294,15 @@ $form['first_name'] = [
 
 ### textarea
 
+```
+$form['description'] = [
+  '#type' => 'textarea',
+  '#title' => t('Description'),
+  '#cols' => 60,
+  '#rows' => 5,
+];
+```
+
 ### email
 
 ### number
