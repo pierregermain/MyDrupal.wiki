@@ -367,7 +367,40 @@ $form['tel_number'] = [
 
 ### checkboxes
 
+```
+$form['colors'] = [
+  '#type' => 'checkboxes',
+  '#title' => $this->t('Colors'),
+  '#default_value' => ['red','green'],
+  '#options' => [
+    'red' => $this->t('Red'),
+    'green' => $this->t('Green'),
+    'blue' => $this->t('Blue'),
+    'yellow' => $this->t('Yellow'),
+  ],
+  '#description' => $this->t('Select your preferred colors.'),
+];
+```
+
 ### radios
+
+```
+$form['day'] = [
+  '#type' => 'radios',
+  '#title' => $this->t('Day of the week'),
+  '#options' => [
+    1 => $this->t('Monday'),
+    2 => $this->t('Tuesday'),
+    3 => $this->t('Wednesday'),
+    4 => $this->t('Thursday'),
+    5 => $this->t('Friday'),
+    6 => $this->t('Saturday'),
+    7 => $this->t('Sunday'),
+  ],
+  '#description' => $this->t('Choose the day of the week.'),
+  '#default_value' => date('N'),
+];
+```
 
 ### checkbox
 
@@ -433,6 +466,21 @@ $form['foto'] = [
 ### path
 
 ### machine_name
+
+```
+$form['element_name'] = [
+  '#type' => 'textfield',
+  '#title' => $this->t('Element name'),
+];
+$form['element_machine_name'] = [
+  '#type' => 'machine_name',
+  '#description' => $this->t('A unique name for this item. It must
+  only contain lowercase letters, numbers, and underscores.'),
+  '#machine_name' => [
+  'source' => ['element_name'],
+  ],
+];
+```
 
 ### entity_autocomplete
 
