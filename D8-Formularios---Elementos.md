@@ -388,6 +388,7 @@ $form['file_upload'] = array(
 );
 ```
 
+```
 $form['foto'] = [
   '#title' => $this->t('Foto'),
   '#type' => 'managed_file',
@@ -397,7 +398,7 @@ $form['foto'] = [
    ],
    '#required' => TRUE,
 ];
-
+```
 
 ### weight
 
