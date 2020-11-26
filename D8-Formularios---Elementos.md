@@ -89,8 +89,8 @@ Características:
 ### #disabled
 
 ```
-'#disabled' => 'TRUE',
-'#disabled' => 'FALSE',
+'#disabled' => TRUE,
+'#disabled' => FALSE,
 ```
 
 ### #required
