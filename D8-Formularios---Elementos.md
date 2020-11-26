@@ -231,7 +231,46 @@ Igual que fieldset. Es mejor usar fieldset.
 
 ### vertical_tabs
 
-(...)
+```
+// Definición del contenedor de Tabs Verticales
+$form['information'] = array(
+  '#type' => 'vertical_tabs',
+);
+// Definimos los elementos de cada Tab usando #group
+$form['personal_data'] = [
+  '#type' => 'details',
+  '#title' => $this->t('Personal Data'),
+  '#description' => $this->t('Lorem ipsum. '),
+  '#group' => 'information',
+];
+// A cada grupo añadimos elementos cómo siempre
+$form['personal_data']['first_name'] = [
+  '#type' => 'textfield',
+  //...
+];
+$form['personal_data']['last_name'] = [
+  '#type' => 'textfield',
+  //...
+];
+// Definimos los elementos de cada Tab usando #group
+$form['access_data'] = [
+  '#type' => 'details',
+  '#title' => $this->t('Access Data'),
+  '#description' => $this->t('Curabitur non.'),
+  '#group' => 'information',
+];
+// A cada grupo añadimos elementos cómo siempre
+$form['access_data']['user_email'] = [
+  '#type' => 'email',
+  '#title' => $this->t('User email'),
+  '#required' => TRUE,
+];
+$form['access_data']['password'] = [
+  '#type' => 'password_confirm',
+  '#title' => $this->t('Password'),
+  '#required' => TRUE,
+];
+```
 
 ### table
 
