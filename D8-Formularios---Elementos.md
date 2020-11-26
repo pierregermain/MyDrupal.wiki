@@ -336,8 +336,27 @@ $form['tel_number'] = [
 
 ### hidden
 
+Permite añadir información oculta al formulario. Hay que tener en cuenta que este campo se renderiza y su valor sí está visible en el código HTML, aunque no se muestra en el formulario.
+
+El campo hidden puede usar las propiedades #default_value (Js la puede modificar) y #value (mas seguro).
+
+```
+$form['entity_id'] = [
+  '#type' => 'hidden',
+  '#value' => $entity_id,
+];
+```
+
 ### value
 
+Campo que no se muestra en el html y permanece al 100% oculta.
+
+```
+$form['entity_id'] = [
+  '#type' => 'value',
+  '#value' => $entity_id,
+];
+```
 ## Elementos de lista y selección
 
 ### select
