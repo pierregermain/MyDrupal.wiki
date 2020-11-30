@@ -43,6 +43,16 @@ Añadimos lo siguiente al *.info.yml de nuestro módulo para poder tener un link
 configure: my_module_forms.settings
 ```
 
+## Crear el fichero de configuración
+
+
+```
+message: 'Default message'
+allowed_types:
+- page
+- article
+```
+
 ## Crear la clase
 
 Consideraciones importantes:
@@ -109,15 +119,7 @@ class my_moduleSettingsForm extends ConfigFormBase {
 
 ```
 
-## Crear el fichero de configuración
 
-
-```
-message: 'Default message'
-allowed_types:
-- page
-- article
-```
 
 
 
