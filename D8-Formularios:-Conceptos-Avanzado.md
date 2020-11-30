@@ -132,4 +132,15 @@ class my_moduleSettingsForm extends ConfigFormBase {
 
 
 
-# ...
+# Mofificar otros Formularios
+
+## Averiguar el form_id
+
+```
+/**
+* Implements hook_form_alter.
+*/
+function my_module_form_alter(&$form, \Drupal\Core\Form\FormStateInterface $form_state, $form_id) {
+  dpm($form_id);
+}
+```
