@@ -242,4 +242,88 @@ $form['#attributes']['class']= ['node-article-form', 'node-form'];
 $form['#attributes']['style'] = 'color:#DDD; font-size: 12px;';
 ```
 
+## #validate, #submit
+
+### Referenciar validate y submit iterno de una clase
+
+```
+$form['#validate'][] = '::validateForm';
+$form['#submit'][] = '::submitForm';
+```
+
+### Referenciar validate y submit custom interno de la clase
+
+```
+public function buildForm(array $form, FormStateInterface $form_state) {
+  $form['#validate'][] = '::customValidateForm';
+  $form['#submit'][] = '::customSubmitForm';
+  // ...
+}
+public function customValidateForm(array &$form,
+                                   FormStateInterface $form_state) {
+  // ...
+}
+public function customSubmitForm(array &$form,
+                                 FormStateInterface $form_state) {
+  // ...
+}
+```
+
+### Referenciar clase externa
+
+```
+$form['#submit'][] = 'contact_form_user_admin_settings_submit';
+```
+
+## #element_validate
+
+- No es una propiedad de $form sino de un elemento del $form.
+- Sirve para validar cada elemento por separado sin usar la función validate.
+
+Referencia hacia funcionar externas:
+```
+$form['pattern_container']['pattern'] = [
+  '#type' => 'textfield',
+  '#title' => 'Path pattern',
+  '#default_value' => $this->entity->getPattern(),
+  '#size' => 65,
+  '#maxlength' => 1280,
+  '#element_validate' => [
+    'token_element_validate',
+    'pathauto_pattern_validate'
+  ],
+];
+```
+
+Referencia hacia funciones internas de la clase:
+
+```
+$form['foo'] = [
+  '#title' => 'Test foo',
+  '#type' => 'textfield',
+  '#element_validate' => ['::elementCustomValidation'],
+];
+
+$form['foo'] = [
+  '#title' => 'Test foo',
+  '#type' => 'textfield',
+  '#element_validate' => [
+    [get_class($this), 'elementCustomValidation'],
+  ],
+];
+```
+
+Ahora definimos la función
+
+```
+public function elementCustomValidation($element, FormStateInterface $form_state) {
+  if ($element['#value'] == 'invalid') {
+    $form_state->setError($element, $t('@label element is invalid', ['@label' => $element['#title']]));
+  }
+}
+```
+
+## Añadir botones adicionales tipo submit
+
+(...)
 
