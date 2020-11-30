@@ -146,7 +146,7 @@ function my_module_form_alter(&$form, \Drupal\Core\Form\FormStateInterface $form
 }
 ```
 
-## Modificación del formulario
+## Modificación del formulario (sólo para un formulario concreto)
 
 ```
 /**
@@ -155,5 +155,29 @@ function my_module_form_alter(&$form, \Drupal\Core\Form\FormStateInterface $form
 function forcontu_forms_form_system_site_information_settings_alter(&$form, \Drupal\Core\Form\FormStateInterface $form_state, $form_id) {
   dpm($form);
   $form['site_information']['site_slogan']['#required'] = TRUE;
+}
+```
+
+## Modificación de varios formularios a la vez
+
+```
+function my_module_form_alter(&$form,
+                                   \Drupal\Core\Form\FormStateInterface $form_state, $form_id) {
+  switch($form_id){
+    case 'system_site_information_settings':
+      $form['site_information']['site_slogan']['#required'] = TRUE;
+      break;
+    case 'node_page_form':
+    case 'node_page_edit_form':
+      // Abre el grupo de opciones
+      $form['options']['#open'] = TRUE;
+      // Añadir un nuevo elemento llamado highlighted
+      $form['options']['highlighted'] = [
+        '#type' => 'checkbox',
+        '#title' => t('Highlighted'),
+        '#weight' => 100,
+      ];
+      break;
+  }
 }
 ```
