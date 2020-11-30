@@ -206,3 +206,30 @@ function my_module_form_node_form_alter(&$form,
   ];
 }
 ```
+
+# Propiedades de Formularios
+
+Estas propiedades se aplican directamente al formulario (array `$form`).
+
+## #type
+
+siempre es form
+
+## #form_id
+
+es el id del form
+
+## #title
+
+## #method
+
+indica el método del submit del form, por defecto es "post".
+
+## #attributes
+
+```
+$form['#attributes']['class']= ['node-article-form', 'node-form'];
+$form['#attributes']['style'] = 'color:#DDD; font-size: 12px;';
+```
+
+
