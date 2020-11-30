@@ -4,10 +4,11 @@ Formularios normales heredan de *FormBase*, los de configuración heredan de [*C
 
 Pasos para generar un formulario de configuración
 
-1. Crear route
-2. Crear menú
-3. Crear la clase
-4. Crear el fichero de configuración
-;
+## Crear route
+## Crear menú
+## Crear la clase
+## Crear el fichero de configuración
 
-# 
+
+
+# ...
