@@ -324,7 +324,7 @@ Ahora definimos la función
 ```
 public function elementCustomValidation($element, FormStateInterface $form_state) {
   if ($element['#value'] == 'invalid') {
-    $form_state->setError($element, $t('@label element is invalid', ['@label' => $element['#title']]));
+    $form_state->setError($element, t('@label element is invalid', ['@label' => $element['#title']]));
   }
 }
 ```
