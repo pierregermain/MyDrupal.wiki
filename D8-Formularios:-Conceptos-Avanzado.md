@@ -16,6 +16,12 @@
 	- [#title](#title)
 	- [#method](#method)
 	- [#attributes](#attributes)
+	- [#validate, #submit](#validate-submit)
+		- [Referenciar validate y submit iterno de una clase](#referenciar-validate-y-submit-iterno-de-una-clase)
+		- [Referenciar validate y submit custom interno de la clase](#referenciar-validate-y-submit-custom-interno-de-la-clase)
+		- [Referenciar clase externa](#referenciar-clase-externa)
+	- [#element_validate](#element_validate)
+	- [Añadir botones adicionales tipo submit](#añadir-botones-adicionales-tipo-submit)
 
 # Formularios de configuración
 
