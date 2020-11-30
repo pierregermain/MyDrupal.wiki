@@ -158,7 +158,7 @@ function forcontu_forms_form_system_site_information_settings_alter(&$form, \Dru
 }
 ```
 
-## Modificación de varios formularios a la vez
+## Modificación de varios formularios distintos a la vez
 
 ```
 function my_module_form_alter(&$form,
@@ -179,5 +179,30 @@ function my_module_form_alter(&$form,
       ];
       break;
   }
+}
+```
+
+## Modificación de formularios que usen el mismo BASE_FORM
+
+Primero averiguamos el BASE FORM desde el form_alter.
+
+```
+$form_state->getBuildInfo()['base_form_id'];
+// Para nodos por ejemplo nos da
+// "node_form"
+```
+Una vez averiguado usamos el [hook_form_BASE_FORM_ID_alter](https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Form!form.api.php/function/hook_form_BASE_FORM_ID_alter/8)
+```
+/**
+ * Implements hook_form_BASE_FORM_ID_alter() for node_form.
+ */
+function my_module_form_node_form_alter(&$form,
+                                             \Drupal\Core\Form\FormStateInterface $form_state, $form_id) {
+  $form['options']['#open'] = TRUE;
+  $form['options']['highlighted'] = [
+    '#type' => 'checkbox',
+    '#title' => t('Highlighted'),
+    '#weight' => 100,
+  ];
 }
 ```
