@@ -142,5 +142,18 @@ class my_moduleSettingsForm extends ConfigFormBase {
 */
 function my_module_form_alter(&$form, \Drupal\Core\Form\FormStateInterface $form_state, $form_id) {
   dpm($form_id);
+  // Nos da el id para usar el hook siguiente
+}
+```
+
+## Modificación del formulario
+
+```
+/**
+ * Implements hook_form_FORM_ID_alter().
+ */
+function forcontu_forms_form_system_site_information_settings_alter(&$form, \Drupal\Core\Form\FormStateInterface $form_state, $form_id) {
+  dpm($form);
+  $form['site_information']['site_slogan']['#required'] = TRUE;
 }
 ```
