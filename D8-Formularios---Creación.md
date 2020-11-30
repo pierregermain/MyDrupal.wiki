@@ -126,7 +126,8 @@ class Simple extends FormBase {
 
 
   public function __construct(Connection $database,
-                              AccountInterface $current_user) {
+                              AccountInterface $current_user,
+                              EmailValidator $email_validator) {
     $this->database = $database;
     $this->currentUser = $current_user;
     $this->emailValidator = $email_validator;
