@@ -20,8 +20,8 @@
 		- [Referenciar validate y submit iterno de una clase](#referenciar-validate-y-submit-iterno-de-una-clase)
 		- [Referenciar validate y submit custom interno de la clase](#referenciar-validate-y-submit-custom-interno-de-la-clase)
 		- [Referenciar clase externa](#referenciar-clase-externa)
-	- [#element_validate](#element_validate)
-	- [Añadir botones adicionales tipo submit](#añadir-botones-adicionales-tipo-submit)
+- [#element_validate](#element_validate)
+- [Añadir botones adicionales tipo submit](#añadir-botones-adicionales-tipo-submit)
 
 # Formularios de configuración
 
@@ -281,7 +281,7 @@ public function customSubmitForm(array &$form,
 $form['#submit'][] = 'contact_form_user_admin_settings_submit';
 ```
 
-## #element_validate
+# #element_validate
 
 - No es una propiedad de $form sino de un elemento del $form.
 - Sirve para validar cada elemento por separado sin usar la función validate.
@@ -329,7 +329,7 @@ public function elementCustomValidation($element, FormStateInterface $form_state
 }
 ```
 
-## Añadir botones adicionales tipo submit
+# Añadir botones adicionales tipo submit
 
 (...)
 
