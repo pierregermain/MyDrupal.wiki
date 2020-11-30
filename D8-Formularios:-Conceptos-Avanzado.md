@@ -5,7 +5,17 @@
 	- [Enlace de configuración](#enlace-de-configuración)
 	- [Crear el fichero de configuración](#crear-el-fichero-de-configuración)
 	- [Crear la clase](#crear-la-clase)
-- [...](#)
+- [Mofificar otros Formularios](#mofificar-otros-formularios)
+	- [Averiguar el form_id](#averiguar-el-form_id)
+	- [Modificación del formulario (sólo para un formulario concreto)](#modificación-del-formulario-sólo-para-un-formulario-concreto)
+	- [Modificación de varios formularios distintos a la vez](#modificación-de-varios-formularios-distintos-a-la-vez)
+	- [Modificación de formularios que usen el mismo BASE_FORM](#modificación-de-formularios-que-usen-el-mismo-base_form)
+- [Propiedades de Formularios](#propiedades-de-formularios)
+	- [#type](#type)
+	- [#form_id](#form_id)
+	- [#title](#title)
+	- [#method](#method)
+	- [#attributes](#attributes)
 
 # Formularios de configuración
 
