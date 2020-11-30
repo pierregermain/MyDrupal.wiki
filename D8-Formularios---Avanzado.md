@@ -5,9 +5,119 @@ Formularios normales heredan de *FormBase*, los de configuración heredan de [*C
 Pasos para generar un formulario de configuración
 
 ## Crear route
+
+```
+my_module_forms.settings:
+  path: '/admin/config/development/my_module'
+  defaults:
+    _form: '\Drupal\my_module_forms\Form\my_moduleSettingsForm'
+    _title: 'my_module Forms'
+  requirements:
+    _permission: 'my_module form access'
+```
+
 ## Crear menú
+
+```
+
+my_module_forms.settings:
+  title: my_module Forms Settings
+  route_name: my_module_forms.settings
+  parent: system.admin_config_development
+  description: 'Configuration form example.'
+```
+
+## Definir permiso
+
+```
+my_module form access:
+  title: 'my_module form access'
+  description: 'Access form'
+```
+
+## Enlace de configuración
+
+Añadimos lo siguiente al *.info.yml de nuestro módulo para poder tener un link de "configure" en el listado de los módulos.
+
+```
+configure: my_module_forms.settings
+```
+
 ## Crear la clase
+
+Consideraciones importantes:
+ - Hay que definir getEditableConfigNames() para devolver el nombre del fichero de configuración
+ - Para escribir/leer configuraciones usamos:
+ - En los nombres de elementos del formulario, añadiremos como prefijo el nombre del módulo
+
+   ```
+   $config = $this->config('my_module_forms.settings');
+   $config->get('allowed_types');
+   $config->set('allowed_types', $allowed_types);
+   ```
+ - no es necesario añadir el botón de Sumit.
+
+```
+<?php
+namespace Drupal\my_module_forms\Form;
+use Drupal\Core\Form\ConfigFormBase;
+use Drupal\Core\Form\FormStateInterface;
+class my_moduleSettingsForm extends ConfigFormBase {
+  public function getFormId() {
+    return 'my_module_forms_admin_settings';
+  }
+  protected function getEditableConfigNames() {
+    return [
+      'my_module_forms.settings'
+    ];
+  }
+  public function buildForm(array $form, FormStateInterface $form_state) {
+    $config = $this->config('my_module_forms.settings');
+    // Listado con todos los tipos de contenido
+    $types = node_type_get_names();
+    $form['my_module_forms_allowed_types'] = [
+      '#type' => 'checkboxes',
+      '#title' => $this->t('Content types allowed'),
+      '#default_value' => $config->get('allowed_types'),
+      '#options' => $types,
+      '#description' => $this->t('Select content types.'),
+      '#required' => TRUE,
+    ];
+    $form['my_module_forms_message'] = [
+      '#type' => 'textarea',
+      '#title' => t('Message'),
+      '#cols' => 60,
+      '#rows' => 5,
+      '#default_value' => $config->get('message'),
+    ];
+    return parent::buildForm($form, $form_state);
+  }
+  public function validateForm(array &$form, FormStateInterface $form_state) {
+    parent::validateForm($form, $form_state);
+  }
+  public function submitForm(array &$form, FormStateInterface $form_state) {
+    $allowed_types =
+      array_filter($form_state->getValue('my_module_forms_allowed_types'));
+    sort($allowed_types);
+    $this->config('my_module_forms.settings')
+      ->set('allowed_types', $allowed_types)
+      ->set('message', $form_state->getValue('my_module_forms_message'))
+      ->save();
+    parent::submitForm($form, $form_state);
+  }
+}
+
+```
+
 ## Crear el fichero de configuración
+
+
+```
+message: 'Default message'
+allowed_types:
+- page
+- article
+```
 
 
 
