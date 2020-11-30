@@ -1,3 +1,12 @@
+- [Formularios de configuración](#formularios-de-configuración)
+	- [Crear route](#crear-route)
+	- [Crear menú](#crear-menú)
+	- [Definir permiso](#definir-permiso)
+	- [Enlace de configuración](#enlace-de-configuración)
+	- [Crear el fichero de configuración](#crear-el-fichero-de-configuración)
+	- [Crear la clase](#crear-la-clase)
+- [...](#)
+
 # Formularios de configuración
 
 Formularios normales heredan de *FormBase*, los de configuración heredan de [*ConfigFormBase*](https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Form!ConfigFormBase.php/class/ConfigFormBase/8) que nos permite disponer del objeto $config de forma fácil.
