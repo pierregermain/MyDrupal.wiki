@@ -22,6 +22,12 @@
 		- [Referenciar clase externa](#referenciar-clase-externa)
 - [#element_validate](#element_validate)
 - [Añadir botones adicionales tipo submit](#añadir-botones-adicionales-tipo-submit)
+- [Añadir un valores por defecto a un nodo y guardarlo en DB](#añadir-un-valores-por-defecto-a-un-nodo-y-guardarlo-en-db)
+- [Control de acceso a elementos de formulario](#control-de-acceso-a-elementos-de-formulario)
+	- [Dar acceso a un campo según el rol del usuario](#dar-acceso-a-un-campo-según-el-rol-del-usuario)
+	- [Dar acceso a un form según el rol de usuario](#dar-acceso-a-un-form-según-el-rol-de-usuario)
+- [Formulario de confirmación](#formulario-de-confirmación)
+- [Formularios sin ruta](#formularios-sin-ruta)
 
 # Formularios de configuración
 
@@ -346,10 +352,24 @@ Pasos:
 $form['actions']['submit']['#submit'][] = 'nombre_modulo_custom_submit';
 ```
 
+# Control de acceso a elementos de formulario
+
+## Dar acceso a un campo según el rol del usuario
+
+```
+// Desde Clase Form POO
+$access = $this->currentUser()->hasPermission('forcontu form access');
+// Desde hook_form_alter
+$access = \Drupal::currentUser()->hasPermission('forcontu form access');
 
 
+$form['foo']['#access'] = $access;
+```
 
-# Control de acceso
+## Dar acceso a un form según el rol de usuario
+
+Lo hacemos desde el fichero de routing
+
 
 # Formulario de confirmación
 
