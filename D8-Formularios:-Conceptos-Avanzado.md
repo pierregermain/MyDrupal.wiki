@@ -483,7 +483,24 @@ class my_moduleConfirmForm extends ConfirmFormBase {
 ```
 
 
-# Formularios sin ruta
+# Cargar Formularios sin ruta
+
+## Sin Parámetros
+
+```
+$form = \Drupal::formBuilder()->getForm('Drupal\my_module\Form\Simple');
+```
+
+## Con Parámetros
+
+```
+$form = \Drupal::formBuilder()
+->getForm('Drupal\my_module\Form\ForcontuConfirmForm',
+$node);
+```
+
+[Métodos disponibles](https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Form!FormBuilderInterface.php/interface/FormBuilderInterface/8)
+
 
 
 
