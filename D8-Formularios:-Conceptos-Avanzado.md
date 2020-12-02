@@ -26,8 +26,7 @@
 - [Control de acceso a elementos de formulario](#control-de-acceso-a-elementos-de-formulario)
 	- [Dar acceso a un campo según el rol del usuario](#dar-acceso-a-un-campo-según-el-rol-del-usuario)
 	- [Dar acceso a un form según el rol de usuario](#dar-acceso-a-un-form-según-el-rol-de-usuario)
-        - [Ejecutar una validación de acceso a un elemento de un formulario](## Ejecutar una validación de acceso a un elemento de un formulario)
-
+	- [Ejecutar una validación de acceso a un elemento de un formulario](#ejecutar-una-validación-de-acceso-a-un-elemento-de-un-formulario)
 - [Formulario de confirmación](#formulario-de-confirmación)
 - [Formularios sin ruta](#formularios-sin-ruta)
 
