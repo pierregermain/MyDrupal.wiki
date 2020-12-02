@@ -138,3 +138,12 @@ composer create-project drupal/recommended-project:8.9.0 drupal-8.9
 More about versions: https://getcomposer.org/doc/articles/versions.md
 
 https://drushcommands.com/drush-9x/site/site:install/
+
+### Example
+
+```
+composer create-project drupal/recommended-project:8.9.9 folder_name
+drush si standard --db-url=mysql://user:pass@host:port/db_name --locale=es
+```
+
+
