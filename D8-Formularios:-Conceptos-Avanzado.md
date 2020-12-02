@@ -175,7 +175,7 @@ function my_module_form_alter(&$form, \Drupal\Core\Form\FormStateInterface $form
 /**
  * Implements hook_form_FORM_ID_alter().
  */
-function forcontu_forms_form_system_site_information_settings_alter(&$form, \Drupal\Core\Form\FormStateInterface $form_state, $form_id) {
+function my_module_forms_form_system_site_information_settings_alter(&$form, \Drupal\Core\Form\FormStateInterface $form_state, $form_id) {
   dpm($form);
   $form['site_information']['site_slogan']['#required'] = TRUE;
 }
@@ -359,9 +359,9 @@ $form['actions']['submit']['#submit'][] = 'nombre_modulo_custom_submit';
 
 ```
 // Desde Clase Form POO
-$access = $this->currentUser()->hasPermission('forcontu form access');
+$access = $this->currentUser()->hasPermission('my_module form access');
 // Desde hook_form_alter
-$access = \Drupal::currentUser()->hasPermission('forcontu form access');
+$access = \Drupal::currentUser()->hasPermission('my_module form access');
 
 
 $form['foo']['#access'] = $access;
@@ -389,7 +389,7 @@ $form['user_email'] = [
 public function checkEmailAccess($element) {
   $currentUser = \Drupal::currentUser();
   return ($currentUser->id() != 1) &&
-  $currentUser->hasPermission('forcontu form access');
+  $currentUser->hasPermission('my_module form access');
 }
 ```
 
@@ -404,6 +404,7 @@ public function checkEmailAccess($element) {
   - getCancelUrl().
 
 Pasos:
+
 1. Crear el routing
 
 ```
@@ -414,6 +415,71 @@ my_module.confirm:
     _title: 'Confirm Form'
   requirements:
     _permission: 'my_module form access'
+```
+
+2. Crear la clase
+
+```
+<?php
+namespace Drupal\my_module_forms\Form;
+
+use Drupal\Core\Database\Connection;
+use Drupal\Core\Url;
+use Drupal\Core\Form\ConfirmFormBase;
+use Drupal\Core\Form\FormStateInterface;
+use Drupal\node\NodeInterface;
+use Symfony\Component\DependencyInjection\ContainerInterface;
+
+class my_moduleConfirmForm extends ConfirmFormBase {
+  protected $database;
+  protected $node;
+  public function __construct(Connection $database) {
+    $this->database = $database;
+  }
+  public static function create(ContainerInterface $container) {
+    return new static(
+      $container->get('database')
+    );
+  }
+  public function getFormId() {
+    return 'my_module_forms_confirm';
+  }
+  public function buildForm(array $form,
+                            FormStateInterface $form_state,
+                            NodeInterface $node = NULL) {
+    $this->node = $node;
+    return parent::buildForm($form, $form_state);
+  }
+  public function getQuestion() {
+    return $this->t('Are you sure you want to delete node "%title"
+(%nid) from <em>my_module_node_highlighted</em> table?',
+      array('%title' => $this->node->getTitle(), '%nid' => $this->node->id()));
+}
+  public function getConfirmText() {
+    return $this->t('Delete');
+  }
+  public function getCancelText() {
+    return $this->t('Don\'t Delete');
+  }
+  public function getCancelUrl() {
+    return new Url('<front>');
+  }
+  public function submitForm(array &$form,
+                             FormStateInterface $form_state) {
+    $this->database->delete('my_module_node_highlighted')
+      ->condition('nid', $this->node->id())
+      ->execute();
+    \Drupal::messenger()->addStatus(t('The node has been removed'));
+    \Drupal::logger('my_module_forms')->notice(t('Node %nid has been deleted from custom table.'),
+      [
+        '%nid' => $this->node->id(),
+      ]);
+
+    $form_state->setRedirectUrl($this->getCancelUrl());
+  }
+}
+
+
 ```
 
 
