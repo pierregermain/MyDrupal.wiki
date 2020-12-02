@@ -396,6 +396,27 @@ public function checkEmailAccess($element) {
 
 # Formulario de confirmación
 
+- Extienden de [*ConfirmFormBase*](https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Form!ConfirmFormBase.php/class/ConfirmFormBase/8)
+- Deben implementar los siguientes métodos:
+  - getQuestion(). Devuelve la pregunta de confirmación.
+  - getConfirmText(). Devuelve el título del botón de confirmación.
+  - getCancelText(). Devuelve el título del botón de cancelación.
+  - getCancelUrl().
+
+Pasos:
+1. Crear el routing
+
+```
+my_module.confirm:
+  path: '/my_module/forms/confirm/{node}'
+  defaults:
+    _form: '\Drupal\my_module\Form\ConfirmForm'
+    _title: 'Confirm Form'
+  requirements:
+    _permission: 'my_module form access'
+```
+
+
 # Formularios sin ruta
 
 
