@@ -28,7 +28,12 @@
 	- [Dar acceso a un form según el rol de usuario](#dar-acceso-a-un-form-según-el-rol-de-usuario)
 	- [Ejecutar una validación de acceso a un elemento de un formulario](#ejecutar-una-validación-de-acceso-a-un-elemento-de-un-formulario)
 - [Formulario de confirmación](#formulario-de-confirmación)
-- [Formularios sin ruta](#formularios-sin-ruta)
+- [Cargar Formularios sin ruta](#cargar-formularios-sin-ruta)
+	- [Sin Parámetros](#sin-parámetros)
+	- [Con Parámetros](#con-parámetros)
+- [Creación de Formularios con drupal console](#creación-de-formularios-con-drupal-console)
+	- [Formulario de configuración](#formulario-de-configuración)
+	- [Modificar un formulario con hook_form_alter](#modificar-un-formulario-con-hook_form_alter)
 
 # Formularios de configuración
 
@@ -500,6 +505,20 @@ $node);
 ```
 
 [Métodos disponibles](https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Form!FormBuilderInterface.php/interface/FormBuilderInterface/8)
+
+
+# Creación de Formularios con drupal console
+
+## Formulario de configuración
+
+```
+drupal generate:form:config
+```
+
+## Modificar un formulario con hook_form_alter
+```
+drupal generate:form:alter
+```
 
 
 
