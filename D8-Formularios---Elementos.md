@@ -386,6 +386,7 @@ $form['entity_id'] = [
 
 ### checkboxes
 
+#### Ejemplo 1
 ```
 $form['colors'] = [
   '#type' => 'checkboxes',
@@ -400,6 +401,25 @@ $form['colors'] = [
   '#description' => $this->t('Select your preferred colors.'),
 ];
 ```
+
+#### Ejemplo 2: Cargar Tipo de CT en Options
+
+```
+$types = \Drupal::entityTypeManager()
+  ->getStorage('node_type')
+  ->loadMultiple();
+
+$options = [];
+foreach ($types as $key => $value){
+  $options[$key] = $key;
+}
+$form['my_module_content_types'] = [
+ '#type' => 'checkboxes',
+ '#title' => $this->t('My content types'),
+ '#options' => $options,
+];
+```
+
 
 ### radios
 
