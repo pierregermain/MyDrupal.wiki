@@ -360,6 +360,13 @@ Pasos:
 1. Crear tabla en db con un nuevo $schema['nombre_tabla'] que tenga las columnas 'nid' y 'nuevo_campo'
 2. Desde el hook_form_alter obtener el $nid usando `$nid = $form_state->getFormObject()->getEntity()->id();`
 3. Hacer una query en el hook_form_alter contra la tabla creada y obtener el valor
+     ```
+     $highlighted = $connection->select('my_table', 'f')
+     ->fields('f', ['highlighted'])
+     ->condition('f.nid', $nid)
+     ->execute()
+     ->fetchField();
+     ```
 4. Asignar el valor usando `    '#default_value' => $nuevo_campo,`
 5. Crear un nuevo custom submit que meta el valor en la 'nombre_tabla'
 6. Desde el hook_form_alter agregar el nuevo submit usando
