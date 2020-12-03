@@ -223,8 +223,10 @@ not a valid email address.', ['%email' => $email]));
 
 ```
   public function submitForm(array &$form, FormStateInterface $form_state) {
-// hacer cosas
-// ...
+// Obtener datos del formulario
+  dpm($form_state->getValue('nid'));
+  dpm($form_state->getValue('field_name'));
+
 
 // Escribir un mensaje
     \Drupal::messenger()->addStatus(t('tu mensaje'));
