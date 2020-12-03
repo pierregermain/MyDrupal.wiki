@@ -598,6 +598,67 @@ function mymodule_validate_form(&$form, FormStateInterface &$form_state) {
 
 ```
 
+# Creación de una Tabla con Dropdown de links
+
+```
+  public function messages() {
+
+  //...
+
+    $result = $query->execute();
+    $rows = [];
+
+
+    $build['forcontu_messages_table'] = [
+      '#type' => 'table',
+      '#header' => ['nid', 'title', 'active', 'message', 'operations','operations POO'],
+    ];
+    foreach ($result as $record) {
+
+      //dpm($record);
+
+      // Nid y Title
+      $nid = $record->nid;
+      $node_storage = \Drupal::entityTypeManager()->getStorage('node');
+      $node = $node = $node_storage->load($nid);
+      $title = $node->get('title')->value;
+
+      $operations = "<a href='/node/".$nid."/edit/'>Edit</a> <a href='/admin/structure/forcontu-pec-message/delete/".$nid."'>Delete</a>";
+
+      $rows[] = [
+        $nid,
+        $title,
+        $record->checked,
+        $record->message,
+        Markup::create($operations),
+        $this->renderDropbutton($nid),
+      ];
+    }
+    $build['forcontu_messages_table']['#rows'] = $rows;
+    return $build;
+}
+
+
+
+public function renderDropbutton($nid) {
+    $operations =
+     [
+      '#type' => 'dropbutton',
+      '#links' => [
+        'edit' => [
+          'title' => 'Edit',
+          'url' => Url::fromRoute('entity.node.edit_form', ['node' => $nid]),
+        ],
+        'delete' => [
+          'title' => 'Delete',
+          'url' => Url::fromRoute('mymodule.delete', ['node' => $nid]),
+        ],
+      ],
+    ];
+    return \Drupal::service('renderer')->render($operations);
+}
+```
+
 
 
 
