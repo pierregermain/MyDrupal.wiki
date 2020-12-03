@@ -40,7 +40,8 @@ Páginas relacionadas:
 - [Creación de Formularios con drupal console](#creación-de-formularios-con-drupal-console)
 	- [Formulario de configuración](#formulario-de-configuración)
 	- [Modificar un formulario con hook_form_alter](#modificar-un-formulario-con-hook_form_alter)
-- [Crear un Submit y Validate Form customizado](#crear-un-submit-y-validate-form-customizado)
+- [Agregar un Submit y Validate a un Form](#agregar-un-submit-y-validate-a-un-form)
+
 
 
 # Formularios de configuración
@@ -528,7 +529,7 @@ drupal generate:form:config
 drupal generate:form:alter
 ```
 
-# Crear un Submit y Validate Form customizado
+# Agregar un Submit y Validate a un Form
 
 ```(php)
 
