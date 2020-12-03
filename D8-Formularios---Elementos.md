@@ -449,6 +449,13 @@ $form['day'] = [
 
 ### checkbox
 
+```
+$form['legal_notice'] = [
+'#type' => 'checkbox',
+'#title' => $this->t('Accept terms and conditions.'),
+];
+```
+
 ### radio
 
 ### range
