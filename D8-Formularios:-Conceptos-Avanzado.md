@@ -1,3 +1,10 @@
+Páginas relacionadas:
+ - [Formularios - Creación](https://github.com/pierregermain/MyDrupal/wiki/D8-Formularios---Creaci%C3%B3n)
+ - []()
+ - []()
+
+Indice:
+
 - [Formularios de configuración](#formularios-de-configuración)
 	- [Crear route](#crear-route)
 	- [Crear menú](#crear-menú)
