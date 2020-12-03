@@ -4,7 +4,6 @@ Páginas relacionadas:
  - [**Formularios - Avanzado**](https://github.com/pierregermain/MyDrupal/wiki/D8-Formularios:-Avanzado)
 
 Índice:
-
 - [Formularios de configuración](#formularios-de-configuración)
 	- [Crear route](#crear-route)
 	- [Crear menú](#crear-menú)
@@ -41,6 +40,8 @@ Páginas relacionadas:
 - [Creación de Formularios con drupal console](#creación-de-formularios-con-drupal-console)
 	- [Formulario de configuración](#formulario-de-configuración)
 	- [Modificar un formulario con hook_form_alter](#modificar-un-formulario-con-hook_form_alter)
+- [Crear un Submit y Validate Form customizado](#crear-un-submit-y-validate-form-customizado)
+
 
 # Formularios de configuración
 
