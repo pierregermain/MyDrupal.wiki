@@ -56,7 +56,7 @@ class SimpleBlock extends BlockBase {
 ## Bloque con Configuración personalizada
 
  - Añadimos el siguiente método con su método de validación y submit.
- - La info se guarda en el objeto de configuración `block.block.highlightedcontent`
+ - La info se guarda en el objeto de configuración `block.block.simpleblock`
 
 ```
   public function blockForm($form, FormStateInterface $form_state) {
