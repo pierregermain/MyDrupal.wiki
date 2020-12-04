@@ -53,3 +53,28 @@ class SimpleBlock extends BlockBase {
   }
 ```
 
+## Bloque con Configuración personalizada
+
+Añadimos el siguiente método
+
+```
+  public function blockForm($form, FormStateInterface $form_state) {
+    $form['mymodule_block_message'] = array(
+      '#type' => 'textfield',
+      '#title' => $this->t('Display message'),
+      '#default_value' => $this->configuration['block_message'],
+    );
+    $range = range(1, 10);
+    $form['mymodule_node_number'] = array(
+      '#type' => 'select',
+      '#title' => $this->t('Number of nodes'),
+      '#default_value' => $this->configuration['node_number'],
+      '#options' => array_combine($range, $range),
+    );
+    return $form;
+  }
+```
+
+
+
+
