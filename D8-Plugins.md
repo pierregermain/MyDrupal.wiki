@@ -12,6 +12,8 @@ Más info en: [Block API](https://api.drupal.org/api/drupal/core!modules!block!b
     - Obliga a usar la annotation `@Block`
     - Obliga a implementar el método build.
 
+Ejemplo:
+
 ```
 namespace Drupal\mymodule\Plugin\Block;
 
