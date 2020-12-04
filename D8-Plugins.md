@@ -55,7 +55,7 @@ class SimpleBlock extends BlockBase {
 
 ## Bloque con Configuración personalizada
 
-Añadimos el siguiente método
+Añadimos el siguiente método con su método de validación
 
 ```
   public function blockForm($form, FormStateInterface $form_state) {
@@ -73,6 +73,14 @@ Añadimos el siguiente método
     );
     return $form;
   }
+
+  public function blockValidate($form, FormStateInterface $form_state) {
+    if (strlen($form_state->getValue('mymodule_block_message')) < 10) {
+      $form_state->setErrorByName('mymodule_block_message',
+        $this->t('The text must be at least 10 characters long'));
+    }
+  }
+
 ```
 
 
