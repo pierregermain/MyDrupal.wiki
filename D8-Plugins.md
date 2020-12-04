@@ -55,7 +55,10 @@ class SimpleBlock extends BlockBase {
 
 ## Bloque con Configuración personalizada
 
- - Añadimos el siguiente método con su método de validación y submit.
+ - Añadimos el siguiente método con su 
+    - método de validación
+    - submit
+    - default configuration
  - La info se guarda en el objeto de configuración `block.block.simpleblock`
 
 ```
@@ -84,6 +87,13 @@ class SimpleBlock extends BlockBase {
   public function blockSubmit($form, FormStateInterface $form_state) {
     $this->configuration['block_message'] = $form_state->getValue('mymodule_block_message');
     $this->configuration['node_number'] = $form_state->getValue('mymodule_node_number');
+  }
+
+  public function defaultConfiguration() {
+    return array(
+      'block_message' => 'List of highlighted nodes',
+      'node_number' => 5,
+    );
   }
 
 
