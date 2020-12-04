@@ -3,7 +3,7 @@
 
 # Plugin tipo Bloque
 
-[Block API](https://api.drupal.org/api/drupal/core!modules!block!block.api.php/group/block_api/8)
+Más info en: [Block API](https://api.drupal.org/api/drupal/core!modules!block!block.api.php/group/block_api/8)
 
  - Se crean en /src/Plugin/Block
  - Extendemos de [BlockBase](https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Block!BlockBase.php/class/BlockBase/8) que implementa [BlockPluginInterface](https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Block!BlockPluginInterface.php/interface/BlockPluginInterface/8)
