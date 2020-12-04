@@ -39,3 +39,17 @@ class SimpleBlock extends BlockBase {
 }
 
 ```
+
+## Formulario de configuración de bloques
+
+ - Usamos el método [buildConfigurationForm](https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Block!BlockBase.php/function/BlockBase::buildConfigurationForm/8)
+
+```
+  public function defaultConfiguration() {
+    return [
+      'label' => 'Custom Title',
+      'label_display' => FALSE,
+    ];
+  }
+```
+
