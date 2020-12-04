@@ -106,12 +106,51 @@ class SimpleBlock extends BlockBase {
 
 ```
 
-# Inyección de servicios en bloques
+# Inyección de servicios en plugins
+
+ - La clase plugin debe implementar [ContainerFactoryPluginInterface](https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Plugin!ContainerFactoryPluginInterface.php/interface/ContainerFactoryPluginInterface/8)
 
 
+Ejemplo:
 
+```
+//...
 
+class HighlightedContentBlock extends BlockBase implements
+  ContainerFactoryPluginInterface {
 
+  protected $database;
+  protected $currentUser;
 
+  public function __construct(array $configuration,
+                              $plugin_id,
+                              $plugin_definition,
+                              AccountInterface $current_user,
+                              Connection $database) {
+    parent::__construct($configuration, $plugin_id, $plugin_definition);
+    $this->currentUser = $current_user;
+    $this->database = $database;
+  }
+  public static function create(ContainerInterface $container,
+                                array $configuration,
+                                $plugin_id,
+                                $plugin_definition) {
+    return new static(
+      $configuration,
+      $plugin_id,
+      $plugin_definition,
+      $container->get('current_user'),
+      $container->get('database')
+    );
+  }
+  
+  public function build() {
+    //...
+    return $build;
+  }
+  
+  // ...
 
+}
 
+```
