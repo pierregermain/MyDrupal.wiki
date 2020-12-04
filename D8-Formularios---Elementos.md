@@ -426,6 +426,26 @@ $form['my_module_content_types'] = [
 ];
 ```
 
+##### Carga de Options con array_combine
+
+```
+$range = range(1, 3);
+array_combine($range, $range),
+```
+
+Para construir el array de opciones #options del elemento select, se puede usar las funciones `range()` y `array_combine()`. 
+Con `range()` construimos un array del tipo [1, 2, 3], y con `array_combine()` construimos un array con formato
+clave => valor, que es el formato esperado por #options:
+
+
+```
+Array
+(
+[1] => 1
+[2] => 2
+[3] => 3
+)
+```
 
 ### radios
 
