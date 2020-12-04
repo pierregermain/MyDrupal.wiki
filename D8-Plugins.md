@@ -1,3 +1,10 @@
+- [Sobre Plugins](#sobre-plugins)
+- [Plugin tipo Bloque](#plugin-tipo-bloque)
+	- [Formulario de configuración de bloques](#formulario-de-configuración-de-bloques)
+	- [Bloque con Configuración personalizada](#bloque-con-configuración-personalizada)
+- [Inyección de servicios en bloques](#inyección-de-servicios-en-bloques)
+
+
 # Sobre Plugins
 
  - [Plugin Api overview](https://www.drupal.org/docs/8/api/plugin-api/plugin-api-overview)
@@ -98,6 +105,12 @@ class SimpleBlock extends BlockBase {
 
 
 ```
+
+# Inyección de servicios en bloques
+
+
+
+
 
 
 
