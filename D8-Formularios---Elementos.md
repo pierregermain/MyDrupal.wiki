@@ -430,7 +430,7 @@ $form['my_module_content_types'] = [
 
 ```
 $range = range(1, 3);
-array_combine($range, $range),
+$options = array_combine($range, $range),
 ```
 
 Para construir el array de opciones #options del elemento select, se puede usar las funciones `range()` y `array_combine()`. 
