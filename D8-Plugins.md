@@ -154,3 +154,13 @@ class HighlightedContentBlock extends BlockBase implements
 }
 
 ```
+
+# Control de acceso a bloques
+
+Se suele añadir el siguiente método al bloque
+
+```
+protected function blockAccess(AccountInterface $account) {
+  return AccessResult::allowedIfHasPermission($account, 'access content');
+}
+```
