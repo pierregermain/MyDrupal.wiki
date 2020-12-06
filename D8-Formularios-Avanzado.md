@@ -522,6 +522,21 @@ $node);
 
 [Métodos disponibles](https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Form!FormBuilderInterface.php/interface/FormBuilderInterface/8)
 
+## Inyectar el servicio 'form_builder' en una clase
+
+```
+// ..
+public function construct (FormBuilderInterface $form_builder) {
+  $this->formBuilder = $form_builder;
+}
+public static function create(...){
+  // ..l
+  $container->get('form_builder')
+  // ..
+}
+//..
+$form =$this->formBuilder->getForm(
+``` 
 
 # Creación de Formularios con drupal console
 
