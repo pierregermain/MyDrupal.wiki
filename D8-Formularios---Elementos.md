@@ -357,11 +357,23 @@ $form['entity_id'] = [
 
 Campo que no se muestra en el html y permanece al 100% oculta.
 
+Ejemplo 1:
+
 ```
 $form['entity_id'] = [
   '#type' => 'value',
   '#value' => $entity_id,
 ];
+```
+
+Ejemplo 2:
+
+```
+$form['nid'] = [
+  '#type' => 'value',
+  '#value' => $nid,
+];
+
 ```
 ## Elementos de lista y selección
 
