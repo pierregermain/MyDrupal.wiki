@@ -169,3 +169,4 @@ protected function blockAccess(AccountInterface $account) {
 
  - Ejemplos: bloque de búsqueda y el bloque de login de usuario
  - Ver [Cargar formularios sin ruta](https://github.com/pierregermain/MyDrupal/wiki/D8-Formularios-Avanzado#cargar-formularios-sin-ruta)
+
