@@ -1,7 +1,7 @@
 # Obtener el usuario actual
 
-Servicio: `current_user`
-Clase: [Drupal\Core\Session\AccountProxy](https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Session!AccountProxy.php/class/AccountProxy/8)
+ - Servicio: `current_user`
+ - Clase: [Drupal\Core\Session\AccountProxy](https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Session!AccountProxy.php/class/AccountProxy/8)
 
 Métodos más usados:
  - getAccountName()
