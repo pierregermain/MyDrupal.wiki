@@ -324,6 +324,26 @@ $form['user_email'] = [
 
 ### number
 
+Ejemplo 1:
+```
+$form['age'] = [
+  '#type' => 'number',
+  '#title' => $this->t('Age'),
+];
+```
+
+Ejemplo 2:
+```
+$form['quantity'] = [
+  '#type' => 'number',
+  '#title' => $this->t('Quantity'),
+  '#description' => $this->t('Must be a multiple of 5'),
+  '#min' => 0,
+  '#max' => 100,
+  '#step' => 5,
+];
+```
+
 ### password
 
 ### password_confirm
