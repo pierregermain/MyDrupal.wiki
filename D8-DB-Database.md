@@ -452,17 +452,7 @@ $query->addExpression('COUNT(*)', 'counter');
 $query->addExpression('MAX(nid)', 'max_nid');
 ```
 
-Ejemplo completo:
-
-```
-      $node_vote_avg = $this->database->select('mytable', 'f')
-        ->fields('f', ['vote'])
-        ->condition('f.nid', $nid);
-      $node_vote_avg->groupBy('f.vote');
-      $node_vote_avg->addExpression('AVG(vote)', 'avg');
-      $node_vote_mean = $node_vote_avg->execute()->fetch_field();
-
-```
+Recuerda usarlo con *groupBy*!
 
 #### groupBy()
 ```
