@@ -99,7 +99,19 @@ delete(array $entities).
  - hook_user_cancel($edit, $account, $method).
  - hook_user_cancel_methods_alter(&$methods).
  - hook_user_format_name_alter(&$name,$account).
- - hook_user_login($account).
+### hook_user_login($account).
+
+```
+/**
+ * Implements hook_user_login().
+ */
+function forcontu_users_user_login(UserInterface $account) {
+  $date = date("Y-m-d", $account->getLastAccessedTime());
+  $message = "Gracias por volver, no entrabas desde el " . $date;
+  \Drupal::messenger()->addStatus(t($message));
+}
+```
+
  - hook_user_logout($account).
 
 # UserData
