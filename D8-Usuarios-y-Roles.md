@@ -105,7 +105,7 @@ delete(array $entities).
 /**
  * Implements hook_user_login().
  */
-function forcontu_users_user_login(UserInterface $account) {
+function mymodule_users_user_login(UserInterface $account) {
   $date = date("Y-m-d", $account->getLastAccessedTime());
   $message = "Gracias por volver, no entrabas desde el " . $date;
   \Drupal::messenger()->addStatus(t($message));
