@@ -98,7 +98,25 @@ delete(array $entities).
 
  - hook_user_cancel($edit, $account, $method).
  - hook_user_cancel_methods_alter(&$methods).
- - hook_user_format_name_alter(&$name,$account).
+### hook_user_format_name_alter(&$name,$account)
+
+```
+/**
+ * Implements hook_user_format_name_alter().
+ * Replaces username with (*) on all the Drupal UI
+ */
+function mymodule_users_user_format_name_alter(&$name, AccountInterface $account) {
+  $length = strlen($name);
+  $times = $length - 4;
+  if ($length > 4) {
+    $begin = substr($name, 0, 2);
+    $end = substr($name, -2);
+    $rest = str_repeat('*', $times);
+    $name = $begin . $rest . $end;
+  }
+}
+```
+
 ### hook_user_login($account).
 
 ```
