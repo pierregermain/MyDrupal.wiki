@@ -337,11 +337,13 @@ https://api.drupal.org/api/drupal/core!modules!system!templates!table.html.twig/
       '#header' => [
         $this->t('ID of user'),
         $this->t('Display Name'),
+        $this->t('Roles),
       ],
       '#rows' => [
         [
           Markup::create($this->currentUser->id()),
           Markup::create($this->currentUser->getDisplayName()),
+          Markup::create(implode(",",$this->currentUser->getRoles())),
         ],
       ],
     ];
