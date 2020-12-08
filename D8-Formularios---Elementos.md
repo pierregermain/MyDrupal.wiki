@@ -280,7 +280,54 @@ $form['access_data']['password'] = [
 
 ### table
 
-(...)
+```
+$form['members'] = array(
+  '#type' => 'table',
+  '#caption' => $this->t('Members'),
+  '#header' => [
+    $this->t('ID'), 
+    $this->t('First name'),
+    $this->t('Last name')
+  ],
+);
+```
+
+Otras propiedades:
+ - `#empty` para texto a mostrar si tabla vacía.
+ - `#responsive` por defecto es TRUE
+ - `#sticky` por defecto es FALSE
+
+### Añadir la información de las filas:
+
+#### Método 1:
+
+```
+for ($i=1; $i<=5; $i++) {
+  $form['members'][$i]['id'] = [
+    '#type' => 'number',
+    '#title' => $this->t('ID'),
+    '#title_display' => 'invisible',
+    '#size' => 3,
+  ];
+  $form['members'][$i]['first_name'] = [
+    '#type' => 'textfield',
+    '#title' => $this->t('First name'),
+    '#title_display' => 'invisible',
+    '#size' => 30,
+  ];
+  $form['members'][$i]['last_name'] = [
+    '#type' => 'textfield',
+    '#title' => $this->t('Last name'),
+    '#title_display' => 'invisible',
+    '#size' => 30,
+  ];
+}
+```
+
+#### Método 2: Usando twig y la propiedad rows
+
+https://api.drupal.org/api/drupal/core!modules!system!templates!table.html.twig/8.2.x 
+
 
 
 ## Elementos de texto
