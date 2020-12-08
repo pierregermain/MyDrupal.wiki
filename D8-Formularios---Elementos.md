@@ -299,7 +299,7 @@ Otras propiedades:
 
 ### Añadir la información de las filas:
 
-#### Método 1:
+#### Método 1: sin rows, con elementos hijos
 
 ```
 for ($i=1; $i<=5; $i++) {
@@ -328,6 +328,32 @@ for ($i=1; $i<=5; $i++) {
 
 https://api.drupal.org/api/drupal/core!modules!system!templates!table.html.twig/8.2.x 
 
+```
+  public function build() {
+
+    $build['user_table'] = [
+      '#type' => 'table',
+      '#caption' => $this->t('Actual User'),
+      '#header' => [
+        $this->t('ID of user'),
+        $this->t('Display Name'),
+      ],
+      '#rows' => [
+        [
+          Markup::create($this->currentUser->id()),
+          Markup::create($this->currentUser->getDisplayName()),
+        ],
+      ],
+    ];
+
+    return [
+      '#type' => 'markup',
+      '#markup' => render($build['user_table']),
+    ];
+
+  }
+
+```
 
 
 ## Elementos de texto
