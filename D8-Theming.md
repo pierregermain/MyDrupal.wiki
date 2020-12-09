@@ -1,3 +1,5 @@
+Conviene habilitar en devel "Reconstruir el registro de temas con cada carga de página."
+
 # Estructura de un Theme
  - *.info.yml. Es obligatorio. [Valores posibles](https://www.drupal.org/docs/8/theming-drupal-8/defining-a-theme-with-an-infoyml-file)
     - Contiene las regiones del tema. Se deberían usar los mismos nombres que las que se usan en bartik por compatibilidad
