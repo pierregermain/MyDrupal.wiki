@@ -162,6 +162,12 @@ function mymodule_theme_suggestions_node_alter(array &$suggestions,
 
 ```
 
+OJO:
+ - El array $suggestions es pasado por referencia, así que podemos
+modificar o eliminar las sugerencias existentes.
+- Los elementos en el array $suggestions están ordenados de menor a
+mayor especifidad.
+
 
 
 
