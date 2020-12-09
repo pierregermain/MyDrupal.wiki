@@ -127,6 +127,7 @@ Variables:
 # Depuración
 
 [Posibles nombres de plantillas](https://www.drupal.org/node/2354645)
+[D8-devel-kint-twig](https://github.com/pierregermain/MyDrupal/wiki/D8-devel-kint-twig)
 
 # Sugerencias de plantillas personalizadas
 
