@@ -134,7 +134,9 @@ function mymodule_users_user_login(UserInterface $account) {
 
 # UserData
 
-Guarda información adicional de usuarios
+Guarda información adicional de usuarios.
+Usa la tabla `users_data`, tabla que permite que otros módulos almacenen
+información adicional de los usuarios.
 
 ```
 Servicio: user.data
