@@ -61,3 +61,9 @@ js:
     - core/jquery
 ```
 
+# Templates
+
+Orden:
+```
+html ---> page ---> region ---> block ---> node ---> comment
+```
