@@ -134,14 +134,16 @@ function mymodule_users_user_login(UserInterface $account) {
 
 # UserData
 
-Guarda información adicional de usuarios.
-Usa la tabla `users_data`, tabla que permite que otros módulos almacenen
-información adicional de los usuarios.
-
 ```
 Servicio: user.data
 Clase: Drupal\user\UserData
 ```
+
+Guarda información adicional de usuarios.
+Usa la tabla `users_data`, tabla que permite que otros módulos almacenen
+información adicional de los usuarios.
+
+
 
 Métodos:
  - get($module, $uid = NULL, $name = NULL).
@@ -151,13 +153,12 @@ Métodos:
 Ejemplo:
 
 ```
-$account_data = \Drupal::service('user.data')->get('contact', $account->id(),
-'enabled');
+$myvariable = \Drupal::service('user.data')->get('mymodule', $account->id(),
+'myvariable');
 
 //..
 
-\Drupal::service('user.data')->set('contact', $account->id(), 'enabled', (int)
-$form_state->getValue('contact'));
+\Drupal::service('user.data')->set('mymodule', $account->id(), 'myvariable', 'myvalue');
 ```
 
 
