@@ -568,47 +568,24 @@ function mymodule_form_alter(&$form, FormStateInterface $form_state, $form_id) {
 
 // TODO usar ENTITY_form_alter
 
-  if ($form_id == 'node_nombre-del-ct_form' || 
-      $form_id == 'node_nombre-del-ct_edit_form') {
+  if ($form_id == 'my_form_id' {
   
     // custom validate
-    $form['#validate'][] = 'mymodule_validate_form';
+    $form['#validate'][] = 'mymodule_custom_validate';
      
     // custom submit
-    // https://www.drupal.org/node/2637958
-    foreach (array_keys($form['actions']) as $action) {
-      if ($action != 'preview' && isset($form['actions'][$action]['#type']) && $form['actions'][$action]['#type'] === 'submit') {
-        $form['actions'][$action]['#submit'][] = 'mymodule_node_submit_form';
-      }
-    }
-
-
+    $form['actions'][$action]['#submit'][] = 'mymodule_custom_submit';
   }
-
-}
-
-// Submit Form
-function mymodule_node_submit_form($form, FormStateInterface &$form_state) {
-
-  if ($form['#attributes']['class'][0] == 'node-nombre-del-ct-edit-form' ||
-      $form['#attributes']['class'][0] == 'node-nombre-del-ct-form') {
-  
-(...)
-  
-  }
-
 }
 
 // Validate Form
-function mymodule_validate_form(&$form, FormStateInterface &$form_state) {
+function mymodule_custom_validate($form, FormStateInterface &$form_state) {
+// ...
+}
 
-  if ($form['#attributes']['class'][0] == 'node-nombre-ct-edit-form' ||
-      $form['#attributes']['class'][0] == 'node-nombre-ct-form') {
-  
-(...)
- 
-  }
-
+// Submit Form
+function mymodule_custom_validate(&$form, FormStateInterface &$form_state) {
+// ...
 }
 
 ```
