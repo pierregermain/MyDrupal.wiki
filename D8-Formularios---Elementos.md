@@ -189,7 +189,7 @@ $form['personal_data']['last_name'] = [
 
 ### [details](https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Render!Element!Details.php/class/Details/8)
 
- - Parecido al fieldset pero plebale
+ - Parecido al fieldset pero plegable
  - Utiliza la etiqueta <details> de HTML5.
  - Mediante la propiedad #open podemos indicar si el grupo estará abierto (TRUE) o cerrado (FALSE) por defecto.
 
