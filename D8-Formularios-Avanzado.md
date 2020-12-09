@@ -566,8 +566,6 @@ use Symfony\Components\HttpFoundation\Request;
 
 function mymodule_form_alter(&$form, FormStateInterface $form_state, $form_id) {
 
-// TODO usar ENTITY_form_alter
-
   if ($form_id == 'my_form_id' {
   
     // custom validate
