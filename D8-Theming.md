@@ -1,4 +1,6 @@
-Conviene habilitar en devel "Reconstruir el registro de temas con cada carga de página."
+Conviene al trabajar en local con themes
+ - Habilitar "Reconstruir el registro de temas con cada carga de página".
+ - desactivar la opción "Combinar archivos CSS".
 
 # Estructura de un Theme
  - *.info.yml. Es obligatorio. [Valores posibles](https://www.drupal.org/docs/8/theming-drupal-8/defining-a-theme-with-an-infoyml-file)
