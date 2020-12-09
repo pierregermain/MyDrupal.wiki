@@ -64,6 +64,69 @@ js:
 # Templates
 
 Orden:
+
 ```
-html ---> page ---> region ---> block ---> node ---> comment
+html ---> page ---> region
+ ---> block 
+ ---> node ---> comment
 ```
+
+## html.html.twig
+
+`/core/modules/system/templates/html.html.twig`
+
+Variables:
+ - head_title
+ - logged_in
+ - node_type
+ - page (procesado desde page.html.twig)
+
+## page.html.twig
+
+`/core/modules/system/templates/page.html.twig`
+
+Variables:
+ - base_path
+ - is_front
+ - logged_in
+ - is_admin
+ - front_page
+ - $title
+ - messages
+ - node
+ - Regiones (page.header, etc.)
+
+## node.html.twig
+
+`/core/modules/node/templates/node.html.twig`
+
+El resultado de la plantilla se muestra
+en la plantilla de página (page.html.twig) dentro de la variable de región
+{{ page.content }}
+
+Variables:
+ - node
+ - label
+ - content
+ - etc.
+
+## block.html.twig
+
+`/core/modules/block/templates/block.html.twig`
+
+Variables:
+ - plugin_id
+ - label
+ - etc.
+
+## region.html.twig
+
+`/core/modules/system/templates/region.html.twig.`
+
+
+
+
+
+
+
+
