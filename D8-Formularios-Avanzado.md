@@ -307,7 +307,7 @@ $form['#submit'][] = 'contact_form_user_admin_settings_submit';
 - No es una propiedad de $form sino de un elemento del $form.
 - Sirve para validar cada elemento por separado sin usar la función validate.
 
-Referencia hacia funcionar externas:
+Referencia hacia funciones externas:
 ```
 $form['pattern_container']['pattern'] = [
   '#type' => 'textfield',
