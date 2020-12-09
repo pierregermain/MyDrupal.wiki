@@ -124,7 +124,43 @@ Variables:
 `/core/modules/system/templates/region.html.twig.`
 
 
+# Depuración
 
+[Posibles nombres de plantillas](https://www.drupal.org/node/2354645)
+
+# Sugerencias de plantillas personalizadas
+
+Desde el archivo *.theme podemos crear nuestras propias plantillas pesonalizadas
+
+[hook_theme_suggestions_alter(array &$suggestions, array $variables, $hook)](https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Render!theme.api.php/func
+tion/hook_theme_suggestions_alter/8)
+
+Como alternativa, si vamos a actuar sobre un HOOK específico, podemos utilizar la
+siguiente función:
+
+[hook_theme_suggestions_HOOK_alter(array &$suggestions, array $variables)](https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Render!theme.api.php/func
+tion/hook_theme_suggestions_HOOK_alter/8)
+
+
+
+## Ejemplo: Creación de node--logged-in.html.twig y node--type--logged-in.html.twig
+
+```
+/**
+ * Implements hook_theme_suggestions_HOOK_alter() for HOOK 'node'.
+ */
+function mymodule_theme_suggestions_node_alter(array &$suggestions,
+                                                 array $variables) {
+  if (\Drupal::currentUser()->isAuthenticated()) {
+    $suggestions[] = 'node__' . 'logged_in';
+    $node = $variables['elements']['#node'];
+    if($node->getType()){
+      $suggestions[] = 'node__' . $node->getType() . '__logged_in';
+    }
+  }
+}
+
+```
 
 
 
