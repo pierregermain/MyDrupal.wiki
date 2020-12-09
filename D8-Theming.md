@@ -43,3 +43,21 @@ css/style.css
 }
 ```
 
+# Añadir Js / Css al Theme
+ - [Link oficial](https://www.drupal.org/docs/8/theming-drupal-8/adding-stylesheets-css-and-javascript-js-to-a-drupal-8-theme)
+ - Normalmente se añaden desde la librería *.libraries.yml. Si hay dependencias a alguna librería externa se debe indicar
+ - Normalmente se crea una librería llamada global-styling que contiene todos los css del tema.
+ - los archivos CSS se cargarán en el orden especificado.
+
+```
+foo:
+  version: 1.x
+  css:
+    theme:
+      css/foo.css: {}
+js:
+  js/foo.js: {}
+  dependencies:
+    - core/jquery
+```
+
