@@ -142,7 +142,136 @@ Submitted by {{ author_name }} on {{ date }}
 {% endif %}
 ```
 
-p.112
+## Funciones
+
+[Nativas](http://twig.sensiolabs.org/doc/functions/index.html)
+
+## Function [De Drupal](https://www.drupal.org/node/2486991)
+
+```
+{{ url('<front>') }}
+{# Devuelve url absoluta#}
+
+{{ path('<front>') }}
+{# Devuelve url absoluta #}
+
+{{ path('entity.user.canonical', {'user': user.id}) }}
+```
+
+```
+{% for item in items %}
+<li{{ item.attributes }}>
+{{ link(item.title, item.url, {'class':['foo', 'bar']}) }}
+</li>
+{% endfor %}
+```
+
+```
+{{ attach_library('classy/node') }}
+```
+
+## Funciones con argumentos de nombres
+
+```
+{% for i in range(low=1, high=10, step=2) %}
+{{ i }},
+{% endfor %}
+```
+
+## Herencia de plantillas
+
+ - En la plantilla "padre", o plantilla base, se pueden definir bloques
+mediante la etiqueta block
+ - Una plantilla "hija" puede heredar mediante {% extends "base.html.twig" %}
+ - Un block puede extender mediante {{ parent() }}
+
+Ejemplo:
+```
+{# archivo base.html.twig #}
+{% block head %}
+  Contenido head
+{% endblock %}
+
+{# archivo content.html.twig #}
+{% extends "base.html.twig" %}
+{% block head %}
+{{ parent() }}
+<link rel="stylesheet" href="css/custom.css" />
+{% endblock %}
+```
+
+## Expresiones
+
+- Arrays 
+  - ["foo", "bar", "barz"]
+- Arrays asociativos 
+  - { 'foo': 'foo', 'bar': 'bar' }
+  - { 2: 'foo', 4: 'bar' }
+ - Operaciones matemáticas
+    - +, -, /, % (resto) y *
+    - {{ 2 // 3 }} significa 2 / 3 y devuelve el numero entero redondeado
+    - {{ 2 ** 3 }} significa 2 elevado a 3
+ - Operadores lógicos
+    - and, or, not
+ - Operadores de comparación
+    - ==, !=, <, >, >= y <=
+    ```
+           {% if 'foo' starts with 'f' %}
+           {% endif %}
+           {% if 'foo' ends with 'o' %}
+           {% endif %}
+        ```
+ - in
+
+```
+{% if 1 in [1, 2, 3] %}
+{% if 5 not in [1, 2, 3] %}
+{% if 'cd' in 'abcde' %}
+```
+
+ - is
+```
+{% if value is odd %}
+{% if post.status is constant('Post::PUBLISHED') %}
+{% if post.status is not constant('Post::PUBLISHED') %}
+```
+
+Otros:
+
+```
+{{ 1..5 }}
+{{ range(1, 5) }}
+
+{{ (1..5)|join(', ') }}
+{# Salida: 1, 2, 3, 4, 5 #}
+
+{% set name = 'Fran' %}
+{{ "Hello, " ~ name ~ "!" }}
+{# Hello, Fran! #}
+
+{{ foo ? 'yes' : 'no' }}
+
+{{ foo ?: 'no' }} equivale a {{ foo ? foo : 'no' }}
+{{ foo ? 'yes' }} equivale a {{ foo ? 'yes' : '' }}
+
+{% spaceless %}
+<div>
+<strong>foo bar</strong>
+</div>
+{% endspaceless %}
+{# Salida: <div><strong>foo bar</strong></div> #}
+
+## Atributos
+
+```
+<div id="{{ attributes.id }}" class="{{ attributes.class }}"{{
+attributes }}>
+{{ content }}
+</div>
+```
+
+
+
 
 
 
