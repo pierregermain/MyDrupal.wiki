@@ -1,3 +1,19 @@
+- [Consejos](#consejos)
+- [Estructura de un Theme](#estructura-de-un-theme)
+- [Creación de un subtema a partir de Bartik](#creación-de-un-subtema-a-partir-de-bartik)
+- [Añadir Js / Css al Theme](#añadir-js--css-al-theme)
+- [Templates](#templates)
+	- [html.html.twig](#htmlhtmltwig)
+	- [page.html.twig](#pagehtmltwig)
+	- [node.html.twig](#nodehtmltwig)
+	- [block.html.twig](#blockhtmltwig)
+	- [region.html.twig](#regionhtmltwig)
+- [Depuración](#depuración)
+- [Sugerencias de plantillas personalizadas](#sugerencias-de-plantillas-personalizadas)
+	- [Ejemplo: Creación de node--logged-in.html.twig y node--type--logged-in.html.twig](#ejemplo-creación-de-node--logged-inhtmltwig-y-node--type--logged-inhtmltwig)
+
+# Consejos
+
 Conviene al trabajar en local con themes
  - Habilitar "Reconstruir el registro de temas con cada carga de página".
  - desactivar la opción "Combinar archivos CSS".
