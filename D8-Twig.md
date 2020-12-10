@@ -152,18 +152,20 @@ Submitted by {{ author_name }} on {{ date }}
 {{ url('<front>') }}
 {# Devuelve url absoluta#}
 
-{{ path('<front>') }}
-{# Devuelve url absoluta #}
+{{ path('mymodule.route') }}
+{# Devuelve url relativa #}
 
 {{ path('entity.user.canonical', {'user': user.id}) }}
+
+{{ path('entity.node.canonical', {'node': node.id}) }}
 ```
 
 ```
-{% for item in items %}
+{%- for item in items -%}
 <li{{ item.attributes }}>
 {{ link(item.title, item.url, {'class':['foo', 'bar']}) }}
 </li>
-{% endfor %}
+{%- endfor -%}
 ```
 
 ```
