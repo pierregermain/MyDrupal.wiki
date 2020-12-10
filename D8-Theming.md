@@ -67,8 +67,10 @@ Orden:
 
 ```
 html ---> page ---> region
- ---> block 
- ---> node ---> comment
+ |
+ └---> block 
+ |
+ └---> node ---> comment
 ```
 
 ## html.html.twig
