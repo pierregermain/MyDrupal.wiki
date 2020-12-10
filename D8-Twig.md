@@ -254,6 +254,11 @@ Otros:
 {{ foo ?: 'no' }} equivale a {{ foo ? foo : 'no' }}
 {{ foo ? 'yes' }} equivale a {{ foo ? 'yes' : '' }}
 
+```
+
+Etiqueta spaceless
+
+```
 {% spaceless %}
 <div>
 <strong>foo bar</strong>
@@ -261,11 +266,12 @@ Otros:
 {% endspaceless %}
 {# Salida: <div><strong>foo bar</strong></div> #}
 
-## Atributos
+```
+
+## Atributos HTML
 
 ```
-<div id="{{ attributes.id }}" class="{{ attributes.class }}"{{
-attributes }}>
+<div id="{{ attributes.id }}" class="{{ attributes.class }}"{{ attributes }}>
 {{ content }}
 </div>
 ```
