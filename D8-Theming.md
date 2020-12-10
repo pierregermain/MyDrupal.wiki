@@ -187,6 +187,10 @@ modificar o eliminar las sugerencias existentes.
 - Los elementos en el array $suggestions están ordenados de menor a
 mayor especifidad.
 
+# Twig
+
+Ver [D8 Twig](https://github.com/pierregermain/MyDrupal/wiki/D8-Twig)
+
 
 
 
