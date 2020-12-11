@@ -191,7 +191,54 @@ mayor especifidad.
 
 Ver [D8 Twig](https://github.com/pierregermain/MyDrupal/wiki/D8-Twig)
 
+# Preprocesses
+
+## Orden de ejecución de las funciones preprocess
+
+ 1. Preprocesses del núclero
+   - template_preprocess(&$variables, $hook)
+   - template_preprocess_HOOK(&$variables)
+ 3. Preprocesses de módulos
+    - MODULE_preprocess(&$variables, $hook)
+    - MODULE_preprocess_HOOK(&$variables)
+ 5. Preprocesses del motor del tema de drupal
+    - ENGINE_engine_preprocess(&$variables, $hook)
+    - ENGINE_engine_preprocess_HOOK(&$variables)
+ 3. Preprocesses del theming
+    - THEME_preprocess(&$variables, $hook)
+    - THEME_preprocess_HOOK(&$variables)
+
+## Preprocesses del theming
+
+ - [hook_preprocess(&$variables)](https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Render!theme.api.php/function/hook_preprocess/8)
+
+ - [hook_preprocess_HOOK(&$variables)](https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Render!theme.api.php/function/hook_preprocess_HOOK/8)
+
+Nota: $variables se pasa por referencia
 
 
+### Ejemplo 1: Pasar variable globar twig_debug a todas las plantillas
+
+```
+/**
+* Implements hook_preprocess().
+*/
+function mytheme_preprocess(&$variables, $hook) {
+  $variables['twig_debug'] = \Drupal::service('twig')->isDebug();
+}
+```
+
+### Ejemplo 2: Pasar una variable a una plantilla twig en concreto
+
+ - Nombre plantilla: comment.html.twig.
+
+```
+/**
+* Implements hook_preprocess_HOOK() for comment.html.twig.
+*/
+function mytheme_preprocess_comment(&$variables) {
+  $variables['attributes']['class'][] = 'hello';
+}
+```
 
 
