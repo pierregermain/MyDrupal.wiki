@@ -241,4 +241,25 @@ function mytheme_preprocess_comment(&$variables) {
 }
 ```
 
+# Formularios de configuración de Themes
+
+## Creación
+
+- hook_form_system_theme_settings_alter()
+- Se añade a .theme o .theme-settings.php
+
+## Alterar
+
+ - hook_form_system_theme_settings_alter(&$form, &$form_state)
+
+## Pasos para añadir una configuración
+
+(...)
+
+## Valores por defecto en themes
+
+
+
+
+
 
