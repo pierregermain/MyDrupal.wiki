@@ -40,3 +40,67 @@ $build['forcontu_theming_list'] = [
     - hijos (children): Son arrays renderizables.
 
  - Los [elementos de formulario](https://github.com/pierregermain/MyDrupal/wiki/D8-Formularios---Elementos) son un subconjunto de los elementos renderizables.
+
+Propiedades más usadas:
+
+## #type
+## #theme
+Plantilla a ser usada para renderizar
+## #markup
+## #plain_text
+## #allowed_tags
+para limitar las etiquetas HTML posibles en una cadena añadida a través de #markup
+## #prefix/#suffix
+## #pre_render
+Funciones a ser ejecutadas antes de renderizar.
+## #post_render
+Funciones que actúan sobre el html generado
+## #theme_wrappers
+
+# Servicio Renderer
+
+ - Servicio: renderer
+ - Clase [Renderer](https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Render!Renderer.php/class/
+Renderer/8)
+
+Una vez inyectado podemos usar: `$this->renderer->render($build);`
+
+# Elementos Hijos
+
+```
+  public function renderChildren() {
+    $list = ['Item 1', 'Item 2', 'Item 3'];
+    $build = [
+      'container' => [
+        '#prefix' => '<div id="container">',
+        '#suffix' => '</div>',
+        '#markup' => $this->t('This is a container div'),
+        'list' => [
+          '#theme' => 'item_list',
+          '#title' => $this->t('List of items'),
+          '#list_type' => 'ol',
+          '#items' => $list,
+        ],
+      ],
+    ];
+    return $build;
+```
+
+Esto nos devuelve
+
+```
+<div id="container">This is a container div
+    <div class="item-list">
+        <h3>Lista de ítems</h3>
+        <ol>
+            <li>Item 1</li>
+            <li>Item 2</li>
+            <li>Item 3</li>
+        </ol>
+    </div>
+</div>
+```
+
+
+
+
