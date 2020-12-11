@@ -290,8 +290,41 @@ a message when Twig Debug is enabled.'),
 }
 ```
 
+2. Pasar la configuración desde un preprocess
 
+```
+$variables['show_twig_message'] = theme_get_setting('show_twig_message');
+```
+
+3. Obtener la variable en nuestro twig
+
+```
+{{ show_twig_message }}
+```
 ## Valores por defecto en themes
+
+ - Fichero: `config/install/mytheme.settings.yml`
+
+Ejemplo:
+```
+features:
+  node_user_picture: 1
+  comment_user_picture: 1
+  comment_user_verification: 1
+  favicon: 1
+logo:
+  use_default: 1
+favicon:
+  use_default: 1
+show_twig_message: 1
+```
+
+### Para obtener un valor de configuración de theme
+
+```
+$theme_settings = theme_get_setting()
+$mysetting = theme_get_setting('mysetting');
+```
 
 
 
