@@ -266,7 +266,30 @@ function mytheme_preprocess_comment(&$variables) {
 
 ## Pasos para añadir una configuración
 
-(...)
+1. Añadir la opción desde el hook
+
+```
+/**
+ * Implements hook_form_system_theme_settings_alter().
+ */
+function mytheme_form_system_theme_settings_alter(&$form,
+                                                     \Drupal\Core\Form\FormStateInterface $form_state) {
+  $form['myoption'] = array(
+    '#type'
+    => 'fieldset',
+    '#title'
+    => t('Bartik Mytheme settings'),
+  );
+  $form['mytheme']['show_twig_message'] = array(
+    '#type' => 'checkbox',
+    '#title' => t('Display "Twig Debug" message'),
+    '#default_value' => theme_get_setting('show_twig_message'),
+    '#description' => t('Check this option if you want to display
+a message when Twig Debug is enabled.'),
+  );
+}
+```
+
 
 ## Valores por defecto en themes
 
