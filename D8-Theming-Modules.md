@@ -1,3 +1,32 @@
+- [Arrays Renderizables](#arrays-renderizables)
+- [Propiedades de los arrays renderizables](#propiedades-de-los-arrays-renderizables)
+	- [Propiedades más usadas:](#propiedades-más-usadas)
+		- [#type](#type)
+		- [#theme](#theme)
+		- [#markup](#markup)
+		- [#plain_text](#plain_text)
+		- [#allowed_tags](#allowed_tags)
+		- [#prefix/#suffix](#prefixsuffix)
+		- [#pre_render](#pre_render)
+		- [#post_render](#post_render)
+		- [#theme_wrappers](#theme_wrappers)
+- [Servicio Renderer](#servicio-renderer)
+- [Elementos Hijos](#elementos-hijos)
+- [Elementos renderizables](#elementos-renderizables)
+	- [dropbutton](#dropbutton)
+	- [operations](#operations)
+	- [more_link](#more_link)
+	- [toolbar_item](#toolbar_item)
+	- [html_tag](#html_tag)
+	- [status_messages](#status_messages)
+	- [view](#view)
+	- [inline_template](#inline_template)
+- [Definición de plantillas en módulos](#definición-de-plantillas-en-módulos)
+- [Crear extensiones de Twig](#crear-extensiones-de-twig)
+
+
+
+
 # Arrays Renderizables
 
  - Servicio: renderer
