@@ -34,3 +34,9 @@ $build['forcontu_theming_list'] = [
 
 ```
 
+# Propiedades de los arrays renderizables
+ - los arrays renderizables se componen de dos tipos de elementos: 
+    - propiedades (properties): Empiezan con '#'. Describen cómo renderizar el array
+    - hijos (children): Son arrays renderizables.
+
+ - Los [elementos de formulario](https://github.com/pierregermain/MyDrupal/wiki/D8-Formularios---Elementos) son un subconjunto de los elementos renderizables.
