@@ -187,11 +187,6 @@ Para incluir plantillas hay que usar esta sintaxis en drupal:
 {% include directory ~ '/templates/node-header.html.twig' %}
 ```
 
-Pasando variables:
-```
-{% include directory ~ '/templates/node-header.html.twig' with vars %}
-```
-
 ## Herencia de plantillas
 
  - En la plantilla "padre", o plantilla base, se pueden definir bloques
