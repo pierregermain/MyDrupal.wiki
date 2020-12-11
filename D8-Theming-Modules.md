@@ -41,21 +41,21 @@ $build['forcontu_theming_list'] = [
 
  - Los [elementos de formulario](https://github.com/pierregermain/MyDrupal/wiki/D8-Formularios---Elementos) son un subconjunto de los elementos renderizables.
 
-Propiedades más usadas:
+## Propiedades más usadas:
 
-## #type
-## #theme
+### #type
+### #theme
 Plantilla a ser usada para renderizar
-## #markup
-## #plain_text
-## #allowed_tags
+### #markup
+### #plain_text
+### #allowed_tags
 para limitar las etiquetas HTML posibles en una cadena añadida a través de #markup
-## #prefix/#suffix
-## #pre_render
+### #prefix/#suffix
+### #pre_render
 Funciones a ser ejecutadas antes de renderizar.
-## #post_render
+### #post_render
 Funciones que actúan sobre el html generado
-## #theme_wrappers
+### #theme_wrappers
 
 # Servicio Renderer
 
