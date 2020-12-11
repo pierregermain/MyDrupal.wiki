@@ -101,6 +101,50 @@ Esto nos devuelve
 </div>
 ```
 
+# Elementos renderizables
+
+## dropbutton
+
+```
+    $build['dropbutton'] = [
+      '#type' => 'dropbutton',
+      '#links' => [
+        'view' => [
+          'title' => $this->t('View'),
+          'url' => Url::fromRoute('forcontu_theming.link_view'),
+        ],
+        'edit' => [
+          'title' => $this->t('Edit'),
+          'url' => Url::fromRoute('forcontu_theming.link_edit'),
+        ],
+        'delete' => [
+          'title' => $this->t('Delete'),
+          'url' => Url::fromRoute('forcontu_theming.link_delete'),
+        ],
+      ],
+    ];
+```
+
+## operations
+
+## more_link
+
+## toolbar_item
+
+## html_tag
+
+## status_messages
+
+## view
+
+## inline_template
+
+# Definición de plantillas en módulos
+
+# Crear extensiones de Twig
+
+
+
 
 
 
