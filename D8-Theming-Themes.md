@@ -11,6 +11,18 @@
 - [Depuración](#depuración)
 - [Sugerencias de plantillas personalizadas](#sugerencias-de-plantillas-personalizadas)
 	- [Ejemplo: Creación de node--logged-in.html.twig y node--type--logged-in.html.twig](#ejemplo-creación-de-node--logged-inhtmltwig-y-node--type--logged-inhtmltwig)
+- [Twig](#twig)
+- [Preprocesses](#preprocesses)
+	- [Orden de ejecución de las funciones preprocess](#orden-de-ejecución-de-las-funciones-preprocess)
+	- [Preprocesses del theming](#preprocesses-del-theming)
+		- [Ejemplo 1: Pasar variable globar twig_debug a todas las plantillas](#ejemplo-1-pasar-variable-globar-twig_debug-a-todas-las-plantillas)
+		- [Ejemplo 2: Pasar una variable a una plantilla twig en concreto](#ejemplo-2-pasar-una-variable-a-una-plantilla-twig-en-concreto)
+- [Formularios de configuración de Themes](#formularios-de-configuración-de-themes)
+	- [Creación](#creación)
+	- [Alterar](#alterar)
+	- [Pasos para añadir una configuración](#pasos-para-añadir-una-configuración)
+	- [Valores por defecto en themes](#valores-por-defecto-en-themes)
+
 
 # Consejos
 
