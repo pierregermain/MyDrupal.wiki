@@ -78,6 +78,7 @@ Este texto se convertirá a mayúsculas
 {# Resultado: Welcome Home #}
 
 {{ "now"|date("d/m/Y") }}
+{{ node.getCreatedTime()|date('d/m/Y') }}
 {# Resultado: 13/02/2020 #}
 
 {{ [1, 2, 3]|join }}
