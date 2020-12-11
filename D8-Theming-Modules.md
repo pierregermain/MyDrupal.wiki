@@ -101,6 +101,27 @@ Esto nos devuelve
 </div>
 ```
 
+# Más información sobre arrays renderizables:
+
+https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Render!Renderer.php/functi
+on/Renderer::render/8
+https://www.drupal.org/docs/8/api/render-api/render-arrays
+
+Introducción al sistema de temas
+https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Render!theme.api.php/grou
+p/themeable/8
+
+Render API
+https://api.drupal.org/api/drupal/core!lib!Drupal!Core1Render!theme.api.php/gro
+up/theme_render/8
+
+Clase RenderElement
+https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Render!Element!RenderEle
+ment.php/class/RenderElement/8
+
+Caché de arrays renderizables
+https://www.drupal.org/docs/8/api/render-api/cacheability-of-render-arrays
+
 
 
 
