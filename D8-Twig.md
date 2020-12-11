@@ -179,6 +179,13 @@ Submitted by {{ author_name }} on {{ date }}
 {{ i }},
 {% endfor %}
 ```
+## Incluir plantillas
+
+Para incluir plantillas hay que usar esta sintaxis en drupal:
+
+```
+{% include directory ~ '/templates/node-header.html.twig' %}
+```
 
 ## Herencia de plantillas
 
