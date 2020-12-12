@@ -521,7 +521,7 @@ dpq($query);
 $result = $query->execute();
 $rows = [];
 
-$build['forcontu_comment_table'] = [
+$build['comment_table'] = [
   '#type' => 'table',
   '#header' => ['subject','uuid','cid','entity_id','uid','extra'],
 ];
@@ -536,7 +536,7 @@ foreach ($result as $record){
   ];
 }
 
-$build['forcontu_comment_table']['#rows'] = $rows;
+$build['comment_table']['#rows'] = $rows;
 
 ```
 
