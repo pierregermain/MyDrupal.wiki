@@ -89,8 +89,7 @@ Funciones que actúan sobre el html generado
 # Servicio Renderer
 
  - Servicio: renderer
- - Clase [Renderer](https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Render!Renderer.php/class/
-Renderer/8)
+ - Clase [Renderer](https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Render!Renderer.php/class/Renderer/8)
 
 Una vez inyectado podemos usar: `$this->renderer->render($build);`
 
