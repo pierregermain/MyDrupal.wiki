@@ -21,9 +21,6 @@ if(\Drupal::service('current_user')->hasPermission('administer nodes')) {
 ```
 <?php
 use Symfony\Component\DependencyInjection\ContainerInterface;
-
-// ...
-use Symfony\Component\DependencyInjection\ContainerInterface;
 use Drupal\Core\Session\AccountInterface;
 
 class myController extends ControllerBase {
