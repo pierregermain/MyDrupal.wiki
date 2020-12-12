@@ -166,6 +166,19 @@ Esto nos devuelve
 
 ## view
 
+Renderiza una vista
+
+```
+$build['view'] = [
+  '#prefix' => '<div class="view-comments_recent">',
+  '#suffix' => '</div>',
+  '#type' => 'view',
+  '#name' => 'comments_recent',
+  '#display_id' => 'block_1',
+  '#embed' => TRUE,
+];
+```
+
 ## inline_template
 
 # Definición de plantillas en módulos
