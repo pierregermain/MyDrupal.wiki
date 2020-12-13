@@ -36,7 +36,7 @@
 			- [union()](#union)
 			- [countQuery()](#countquery)
 			- [Más métodos](#más-métodos)
-			- [Ejemplo](#ejemplo)
+			- [Ejemplo Mostrar resultados en una tabla $build](#ejemplo-mostrar-resultados-en-una-tabla-build)
 	- [Sentencias dinámicas: Insert](#sentencias-dinámicas-insert)
 		- [Retorno de datos en la INSERT](#retorno-de-datos-en-la-insert)
 		- [Métodos disponibles en la INSERT](#métodos-disponibles-en-la-insert)
@@ -504,9 +504,7 @@ $result = $query->execute();
  - [Subqueries](https://www.drupal.org/node/2770421)
 
 
-#### Ejemplo
-
-Mostrar resultados en una tabla $build
+#### Ejemplo Mostrar resultados en una tabla $build
 
 ```
 $query = $this->connection
