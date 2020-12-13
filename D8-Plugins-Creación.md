@@ -225,6 +225,7 @@ mymodule_plugins.fipsum:
 
 ### Controlador
 
+```
 <?php
 /**
  * @file
@@ -271,3 +272,4 @@ class mymodulePluginsController extends ControllerBase {
   }
 
 }
+```
