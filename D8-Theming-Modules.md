@@ -165,7 +165,9 @@ Esto nos devuelve
 
 ## view
 
-Renderiza una vista
+Renderiza una vista done:
+ - '#name' es el machine_name de la vista. Esto se ve en el listado de las views.
+ - '#display_id' es el machine_name del display de la vista. Esto se ve cuando editas una view.
 
 ```
 $build['view'] = [
