@@ -1,5 +1,16 @@
 # MyDrupal Wiki
 
+## Must Have Wikis
+
+ - [Routes and Menus](https://github.com/pierregermain/MyDrupal/wiki/D8-Routes,-Menus,-Tasks,-Links-and-URL's)
+ - [Api Configuration](https://github.com/pierregermain/MyDrupal/wiki/D8-Api-Configuraci%C3%B3n)
+ - [DB](https://github.com/pierregermain/MyDrupal/wiki/D8-DB-Database)
+ - [Forms](https://github.com/pierregermain/MyDrupal/wiki/D8-Formularios---Creaci%C3%B3n)
+ - [Plugins](https://github.com/pierregermain/MyDrupal/wiki/D8-Plugins)
+ - [Users and Roles](https://github.com/pierregermain/MyDrupal/wiki/D8-Usuarios-(Users)-y-Roles)
+ - [Theming Themes](https://github.com/pierregermain/MyDrupal/wiki/D8-Theming-Themes)
+ - [Theming Modules](https://github.com/pierregermain/MyDrupal/wiki/D8-Theming-Modules)
+
 ## Backup drupal db
 
 `mysqldump -h mysql -p -u root drupal-8 > drupal-8-$(date +%Y-%m-%d-%H.%M).sql`  
