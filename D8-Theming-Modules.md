@@ -622,11 +622,11 @@ class MymoduleTwigExtension extends \Twig_Extension {
 
 ```
 services:
-mymodule.twig.extension:
-class:
-  Drupal\forcontu_theming\TwigExtension\MymoduleTwigExtension
-tags:
-  - { name: twig.extension }
+  mymodule.twig.extension:
+    class: Drupal\Mymodule\TwigExtension\MymoduleTwigExtension
+    tags:
+      - { name: twig.extension }
+
 ```
 
 2. Have fun:
