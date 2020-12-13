@@ -418,18 +418,131 @@ Más ejemplos en
 
 Ver [D8 Theming Themes > Preprocesses](https://github.com/pierregermain/MyDrupal/wiki/D8-Theming-Themes#preprocesses)
 
+
 ## Añadir librerías
 
-...
+Pasos:
+
+1. Crear el fichero css
+2. Definir la librería
+```
+mymodule.css:
+  version: 1.x
+  css:
+    theme:
+      css/mymodule.css: {}
+```
+Con 'theme' estamos estableciendo el peso o nivel del estilo. Los valores
+posibles, por orden de peso, de menor a mayor, son: 
+ - base
+ - layout
+ - component
+ - state 
+ - theme
+
+### Uso de librerías
+
+#### Uso de la libería en un array renderizable
+```
+
+$build['item_dimensions'] = [
+  '#theme' => 'mymodule_dimensions',
+  '#attached' => [
+    'library' => [
+      'mymodule/mymodule.css',
+    ],
+  ],
+  '#length' => 12,
+  '#width' => 8,
+  '#height' => 24,
+];
+```
+
+#### Uso de la librería en una plantilla twig
+```
+{{ attach_library('mymodule_theming/mymodule_theming.css') }}
+```
+
+#### Uso de la librería através de un preprocess
+```
+/**
+* Implements MODULE_preprocess_HOOK() for focontu_theming_dimensions.
+*/
+function mymodule_theming_preprocess_mymodule_theming_dimensions(&$variables) {
+  $variables['#attached']['library'][] = 'mymodule_theming/mymodule_theming.css';
+}
+```
+
+Más info en [Drupal.org](https://www.drupal.org/docs/8/creating-custom-modules/adding-stylesheets-css-and-javascript-js-to-a-drupal-8-module)
 
 ## Template suggestions
 
-...
+```
+/**
+* Implements hook_theme_suggestions_HOOK_alter() for HOOK
+* 'mymodule_theming_dimensions'.
+*/
+function
+mymodule_theming_theme_suggestions_mymodule_theming_dimensions_alter(array
+&$suggestions, array $variables) {
+if (\Drupal::currentUser()->isAuthenticated()) {
+$suggestions[] = 'mymodule_theming_dimensions__logged_in';
+}
+}
+```
+
 
 ## Crear nuevos elementos renderizables
 
-...
 
+ - Se corresponden con un nuevo #type del elemento renderizable.
+
+ - Para elentos normales extendemos de [RenderElement](https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Render!Element!RenderElement.php/class/RenderElement/8)
+ - Para elementos de formularios extendemos de [FormElement](https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Render!Element!FormElement.php/class/FormElement/8)
+ - La clase se crea dentro de `/src/Element`
+
+### Creación
+
+```
+<?php
+
+namespace Drupal\mymodule_theming\Element;
+
+use Drupal\Core\Render\Element\RenderElement;
+
+/**
+ * Provides a render element to display a Dimensions item.
+ *
+ * @RenderElement("mymodule_theming_dimensions")
+ */
+class mymoduleThemingDimensions extends RenderElement {
+
+  /**
+   * Element pre render callback.
+   */
+  public static function preRendermymoduleThemingDimensions($element) {
+    return $element;
+  }
+
+  /**
+   * {@inheritdoc}
+   */
+  public function getInfo() {
+    $class = get_class($this);
+    return [
+      '#pre_render' => [
+        [$class, 'preRendermymoduleThemingDimensions'],
+      ],
+      '#length' => NULL,
+      '#width' => NULL,
+      '#height' => NULL,
+      '#unit' => 'cm.',
+      '#theme' => 'mymodule_theming_dimensions',
+    ];
+  }
+
+}
+```
 
 # Crear extensiones de Twig
 
