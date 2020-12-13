@@ -20,11 +20,10 @@
 	- [html_tag](#html_tag)
 	- [status_messages](#status_messages)
 	- [view](#view)
+		- [Ejemplo de mostrar nodos en una tabla](#ejemplo-de-mostrar-nodos-en-una-tabla)
 	- [inline_template](#inline_template)
 - [Definición de plantillas en módulos](#definición-de-plantillas-en-módulos)
 - [Crear extensiones de Twig](#crear-extensiones-de-twig)
-
-
 
 
 # Arrays Renderizables
