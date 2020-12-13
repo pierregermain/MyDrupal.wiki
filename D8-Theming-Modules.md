@@ -418,11 +418,24 @@ Más ejemplos en
 
 Ver [D8 Theming Themes > Preprocesses](https://github.com/pierregermain/MyDrupal/wiki/D8-Theming-Themes#preprocesses)
 
+## Añadir librerías
+
+...
+
+## Template suggestions
+
+...
+
+## Crear nuevos elementos renderizables
+
+...
+
+
 # Crear extensiones de Twig
 
 
 
-
+...
 
 
 
