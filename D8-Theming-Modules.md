@@ -408,6 +408,10 @@ $build['item_dimensions'] = [
 ];
 ```
 
+Más ejemplos en 
+ - hook_theme() de los módulos del núcleo (.module), y los archivos de plantilla (/templates). 
+ - El módulo Forum es un buen ejemplo de definición y uso de plantillas.
+
 # Crear extensiones de Twig
 
 
