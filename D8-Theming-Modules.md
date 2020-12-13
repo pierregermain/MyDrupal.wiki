@@ -482,12 +482,10 @@ Más info en [Drupal.org](https://www.drupal.org/docs/8/creating-custom-modules/
 * Implements hook_theme_suggestions_HOOK_alter() for HOOK
 * 'mymodule_theming_dimensions'.
 */
-function
-mymodule_theming_theme_suggestions_mymodule_theming_dimensions_alter(array
-&$suggestions, array $variables) {
-if (\Drupal::currentUser()->isAuthenticated()) {
-$suggestions[] = 'mymodule_theming_dimensions__logged_in';
-}
+function mymodule_theming_theme_suggestions_mymodule_theming_dimensions_alter(array &$suggestions, array $variables) {
+  if (\Drupal::currentUser()->isAuthenticated()) {
+    $suggestions[] = 'mymodule_theming_dimensions__logged_in';
+  }
 }
 ```
 
