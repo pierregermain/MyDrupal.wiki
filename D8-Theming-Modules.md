@@ -630,7 +630,7 @@ tags:
 ```
 
 2. Have fun:
-`{{ myfunction(20)|myOtherFunction }}`
+`{{ loripsum(20)|spaceReplace }}`
 
 
 
