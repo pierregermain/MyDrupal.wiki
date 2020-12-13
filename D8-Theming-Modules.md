@@ -489,6 +489,16 @@ function mymodule_theming_theme_suggestions_mymodule_theming_dimensions_alter(ar
 }
 ```
 
+Es **MUY IMPORTANTE** poner el suggestion con barras bajas. Hay gente que usa esto para no equivocarse
+
+```
+$new_suggestion = str_replace('-', '_', 'forcontu_theming_dimensions__logged_in');
+$suggestions[] = $new_suggestion;
+
+```
+
+**MUY IMPORTANTE:** Ahora ya podemos usar nuestro nuevo template. Dicho template hay que meterlo al tema (no al módulo) para hacerlo funcionar. El template tendrá signos "-", no contendra "_".
+
 
 ## Crear nuevos elementos renderizables
 
