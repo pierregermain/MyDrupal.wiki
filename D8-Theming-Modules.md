@@ -581,9 +581,16 @@ $build['item_dimensions_element'] = [
 
 # Crear extensiones de Twig
 
+ - Carpeta a ser usada: `src/TwigExtension`
+ - Extiende de [Twig_Extension](https://api.drupal.org/api/drupal/vendor!twig!twig!lib!Twig!Extension.php/class/Twig_Extension/8)
+ 
+Pasos:
+1. Crear la clase
+  - Se puede generar el código con `drupal generate:twig:extension`
+2. Crear el servicio
+2. Have fun:
+`{{ myfunction(20)|myOtherFunction }}`
 
-
-...
 
 
 
