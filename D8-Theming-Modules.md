@@ -515,7 +515,7 @@ use Drupal\Core\Render\Element\RenderElement;
  *
  * @RenderElement("mymodule_theming_dimensions")
  */
-class mymoduleThemingDimensions extends RenderElement {
+class MymoduleThemingDimensions extends RenderElement {
 
   /**
    * Element pre render callback.
@@ -542,6 +542,18 @@ class mymoduleThemingDimensions extends RenderElement {
   }
 
 }
+```
+
+### Uso del Elemento creado
+
+```
+$build['item_dimensions_element'] = [
+  '#type' => 'mymodule_dimensions',
+  '#length' => 11,
+  '#width' => 7,
+  '#height' => 23,
+  '#unit' => 'mm.',
+];
 ```
 
 # Crear extensiones de Twig
