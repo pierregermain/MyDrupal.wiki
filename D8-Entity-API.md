@@ -75,6 +75,141 @@ $entity->toLink();
  - Clase: [EntityTypeManager](https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Entity!EntityTypeManager.p
 hp/class/EntityTypeManager/8)
 
+```
+$node_storage = \Drupal::entityTypeManager()->getStorage('node');
+$user_storage = \Drupal::entityTypeManager()->getStorage('user');
+```
+
+### Carga de Entidades
+
+```
+$node = $node_storage->load(1);
+
+$selected_users = [4, 13, 27];
+$accounts = $user_storage->loadMultiple($selected_users);
+
+$accounts = $user_storage->loadByProperties(['name' => $username,
+'status' => 1]);
+
+```
+
+```
+hook_ENTITY_TYPE_load($entities)
+```
+
+### Crear y actualizar entidades
+
+```
+$node = $node_storage->create(['type' => 'article',
+'title' => 'Sample node']);
+
+$new_user = $user_storage->create([
+'name' => 'test_user',
+'mail' => 'foo@example.com',
+'pass' => '123456',
+]);
+$new_user->save();
+```
+
+Forzar que la entidad se vuelva a crear:
+```
+enforceIsNew(),
+```
+
+```
+hook_ENTITY_TYPE_create($entity)
+```
+
+Otros hooks:
+ - hook_ENTITY_TYPE_presave($entity)
+ - hook_ENTITY_TYPE_insert($entity)
+ - hook_ENTITY_TYPE_update($entity)
+
+### Eliminar entidades
+
+```
+$node_storage->delete([$id1 => $entity1, $id2 => $entity2]);
+```
+
+```
+$entity->delete();
+```
+
+Hooks:
+ - hook_ENTITY_TYPE_predelete($entity)
+ - hook_ENTITY_TYPE_delete($entity)
+
+### Control de accesso a entidades
+
+[Entity::access($operation, AccountInterface $account = NULL, $return_as_object = FALSE)](https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Entity!Entity.php/function/Entity::access/8)
+
+ - $operation. Indicamos la operación a evaluar: 'create', 'view', 'edit', 'delete'.
+ - $account. Si no se indica una cuenta de usuario, se evaluará sobre el usuario actual.
+
+
+```
+if ($entity->access('view')) {
+}
+```
+
+```
+$access_control_handler = \Drupal::entityTypeManager()->getAccessControlHandler('node');
+if (($account->hasPermission('add content to books') &&
+  $access_control_handler->createAccess('book'){
+}
+```
+
+### Acceso a valores de campos
+
+
+```
+$entity->get("FIELD")->getValue();
+```
+
+ - Siempre devuelve un array
+
+```
+// valor del campo
+$body[0]['value'];
+// resumen
+$body[0]['summary'];
+// formato
+$body[0]['format'];
+```
+
+Acceder a taxonomía de nodo:
+
+```
+$terms = $node->get('field_tags')->getValue();
+$term_storage = \Drupal::entityTypeManager()->getStorage('taxonomy_term');
+foreach($terms as $term_id) {
+  $term = $term_storage->load($term_id['target_id']);
+  dpm($term->label());
+}
+```
+
+## Acceso a entidades con entityQuery
+
+ - formato similar a consultas contra la db
+
+```
+$query = \Drupal::entityQuery('node')
+->condition('status', 1)
+->condition('type', 'article')
+->range(0,5)
+->sort('changed', 'DESC');
+$entity_ids = $query->execute();
+```
+
+# Entidades de configuración
+
+
+
+
+
+
+
+
 
 
 
