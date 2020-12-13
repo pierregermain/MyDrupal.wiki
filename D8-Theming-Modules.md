@@ -586,8 +586,49 @@ $build['item_dimensions_element'] = [
  
 Pasos:
 1. Crear la clase
-  - Se puede generar el código con `drupal generate:twig:extension`
+    - Se puede generar el código con `drupal generate:twig:extension`
+
+```
+<?php
+
+namespace Drupal\mymodule\TwigExtension;
+
+class MymoduleTwigExtension extends \Twig_Extension {
+  public function getFunctions() {
+    return [
+      new \Twig_SimpleFunction('loripsum', [$this, 'loripsum']),
+    ];
+  }
+  public function getFilters() {
+    return [
+      new \Twig_SimpleFilter('space_replace', [$this, 'spaceReplace']),
+    ];
+  }
+  public function getName() {
+    return 'mymodule.twig.extension';
+  }
+  public function loripsum($length = 50) {
+    return
+      substr(file_get_contents('http://loripsum.net/api/long/plaintext')
+        , 0, $length) . '.';
+  }
+  public function spaceReplace($string) {
+    return str_replace(' ', '-', $string);
+  }
+}
+```
+
 2. Crear el servicio
+
+```
+services:
+mymodule.twig.extension:
+class:
+  Drupal\forcontu_theming\TwigExtension\MymoduleTwigExtension
+tags:
+  - { name: twig.extension }
+```
+
 2. Have fun:
 `{{ myfunction(20)|myOtherFunction }}`
 
