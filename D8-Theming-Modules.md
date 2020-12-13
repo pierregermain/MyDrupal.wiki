@@ -378,6 +378,7 @@ donde:
 
 ## 2. Crear .html.twig
 
+```
 {#
 /**
 * @file
@@ -396,6 +397,7 @@ donde:
     {{ height }} {{ unit }}
 {% endtrans %}
 </span>
+```
 
 ## 3. Usar desde un render array el atributo #theme
 
