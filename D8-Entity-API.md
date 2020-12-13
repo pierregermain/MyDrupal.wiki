@@ -14,9 +14,9 @@
  - Directorio: /src/Entity
  - Annotation: @EntityType
 
-## Bundle
+## Bundles
 
-Ejemplo: bundle article de entity Node
+Ejemplo: bundle *article* de entity *Node*
 
 # Operaciones CRUD sobre Entity API
 
@@ -67,6 +67,14 @@ $entity->toUrl();
 // Obtiene el enlace HTML que apunta a la entidad
 $entity->toLink();
 ```
+
+## EntityTypeManager y almacén de entidades
+
+ - Permite gestionar entidades.
+ - Servicio: `entity_type.manager`
+ - Clase: [EntityTypeManager](https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Entity!EntityTypeManager.p
+hp/class/EntityTypeManager/8)
+
 
 
 
