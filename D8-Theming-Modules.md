@@ -414,6 +414,10 @@ Más ejemplos en
  - hook_theme() de los módulos del núcleo (.module), y los archivos de plantilla (/templates). 
  - El módulo Forum es un buen ejemplo de definición y uso de plantillas.
 
+## Funciones de preprocesamiento
+
+Ver [D8 Theming Themes > Preprocesses](https://github.com/pierregermain/MyDrupal/wiki/D8-Theming-Themes#preprocesses)
+
 # Crear extensiones de Twig
 
 
