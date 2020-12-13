@@ -209,4 +209,65 @@ text'), 0, $length) . '.';
 
 
 
-## 7 Probar el plugin creado
+## 7 Probar el plugin creado 
+
+### Fichero routing
+
+```
+mymodule_plugins.fipsum:
+  path: '/mymodule/plugins/fipsum'
+  defaults:
+    _controller: '\Drupal\mymodule_plugins\Controller\mymodulePluginsController::fipsum'
+    _title: 'Fipsum Test Page'
+  requirements:
+    _permission: 'access content'
+```
+
+### Controlador
+
+<?php
+/**
+ * @file
+ * Contains
+ * \Drupal\mymodule_plugins\Controller\mymodulePluginsController.
+ */
+
+namespace Drupal\mymodule_plugins\Controller;
+
+use Drupal\Core\Controller\ControllerBase;
+use Drupal\mymodule_plugins\FipsumPluginManager;
+use Symfony\Component\DependencyInjection\ContainerInterface;
+
+class mymodulePluginsController extends ControllerBase {
+
+  protected $fipsum;
+
+  public function __construct(FipsumPluginManager $fipsum) {
+    $this->fipsum = $fipsum;
+  }
+
+  public static function create(ContainerInterface $container) {
+    return new static(
+      $container->get('plugin.manager.fipsum')
+    );
+  }
+
+  public function fipsum() {
+    $lorem_ipsum = $this->fipsum->createInstance('lorem_ipsum');
+    $build['fipsum_lorem_ipsum_title'] = [
+      '#markup' => '<h2>' . $lorem_ipsum->description() . '</h2>',
+    ];
+    $build['fipsum_lorem_ipsum_text'] = [
+      '#markup' => '<p>' . $lorem_ipsum->generate(300) . '</p>',
+    ];
+    $mymodule_ipsum = $this->fipsum->createInstance('mymodule_ipsum');
+    $build['fipsum_mymodule_ipsum_title'] = [
+      '#markup' => '<h2>' . $mymodule_ipsum->description() . '</h2>',
+    ];
+    $build['fipsum_mymodule_ipsum_text'] = [
+      '#markup' => '<p>' . $mymodule_ipsum->generate(600) . '</p>',
+    ];
+    return $build;
+  }
+
+}
