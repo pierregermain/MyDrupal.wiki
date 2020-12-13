@@ -630,7 +630,7 @@ services:
 ```
 
 2. Have fun:
-`{{ loripsum(20)|spaceReplace }}`
+`{{ loripsum(20)|space_replace }}`
 
 
 
