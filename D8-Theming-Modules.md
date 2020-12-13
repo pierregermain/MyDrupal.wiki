@@ -178,6 +178,9 @@ $build['view'] = [
 ];
 ```
 
+TODO: MOstar https://github.com/pierregermain/MyDrupal/wiki/D8-DB-Database#ejemplo-mostrar-resultados-en-una-tabla-build con ejemplo mas amplio
+
+
 ## inline_template
 
 # Definición de plantillas en módulos
