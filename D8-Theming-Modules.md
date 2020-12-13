@@ -32,10 +32,10 @@
 			- [Uso de la libería en un array renderizable](#uso-de-la-libería-en-un-array-renderizable)
 			- [Uso de la librería en una plantilla twig](#uso-de-la-librería-en-una-plantilla-twig)
 			- [Uso de la librería através de un preprocess](#uso-de-la-librería-através-de-un-preprocess)
-	- [Template suggestions](#template-suggestions)
-	- [Crear nuevos elementos renderizables](#crear-nuevos-elementos-renderizables)
-		- [Creación](#creación)
-		- [Uso del Elemento creado](#uso-del-elemento-creado)
+- [Template suggestions](#template-suggestions)
+- [Crear nuevos elementos renderizables](#crear-nuevos-elementos-renderizables)
+	- [Creación](#creación)
+	- [Uso del Elemento creado](#uso-del-elemento-creado)
 - [Crear extensiones de Twig](#crear-extensiones-de-twig)
 
 
@@ -488,7 +488,7 @@ function mymodule_theming_preprocess_mymodule_theming_dimensions(&$variables) {
 
 Más info en [Drupal.org](https://www.drupal.org/docs/8/creating-custom-modules/adding-stylesheets-css-and-javascript-js-to-a-drupal-8-module)
 
-## Template suggestions
+# Template suggestions
 
 ```
 /**
@@ -515,12 +515,12 @@ $suggestions[] = $new_suggestion;
 Nombre del fichero será: `mymodule-theming-dimensions--logged-in.html.twig`
 
 
-## Crear nuevos elementos renderizables
+# Crear nuevos elementos renderizables
 
 
  - Se corresponden con un nuevo #type del elemento renderizable.
 
- - Para elentos normales extendemos de [RenderElement](https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Render!Element!RenderElement.php/class/RenderElement/8)
+ - Para elemtos normales extendemos de [RenderElement](https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Render!Element!RenderElement.php/class/RenderElement/8)
  - Para elementos de formularios extendemos de [FormElement](https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Render!Element!FormElement.php/class/FormElement/8)
  - La clase se crea dentro de `/src/Element`
 
