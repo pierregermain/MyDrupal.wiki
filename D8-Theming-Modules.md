@@ -335,6 +335,79 @@ $build['inline_template'] = [
 
 # Definición de plantillas en módulos
 
+Pasos:
+
+## 1. Implementar hook_theme
+
+[hook_theme($existing, $type, $theme, $path)](https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Render!theme.api.php/function/hook_theme/8)
+
+donde: 
+ - $existing tiene info de plantillas actuales
+ - $type nos dice si estamos en un módulo, theme, etc.
+ - $theme nombre del módulo o tema procesado ahora mismo
+ - $path representa el path del módulo o tema procesado ahora mismo
+
+Ejemplo:
+
+```
+/**
+ * Implements hook_theme().
+ */
+function mymodule_theme($existing, $type, $theme, $path) {
+  return [
+    'mymodule_dimensions' => [
+      'variables' => [
+        'length' => NULL,
+        'width' => NULL,
+        'height' => NULL,
+        'unit' => 'cm.'
+      ],
+      'template' => 'mymodule-dimensions',
+    ],
+  ];
+}
+```
+
+donde:
+ - variables son las variables usadas en nuestra plantilla tipo #theme
+ - template es el nombre de nuestra plantilla (sin extensión .html.twig). Si no se especifica se usaría automáticamente mymodule_dimensions
+
+
+
+
+
+## 2. Crear .html.twig
+
+{#
+/**
+* @file
+* Default theme implementation for 'mymodule_dimensions'.
+*
+* Available variables:
+* - length.
+* - width.
+* - height
+* - unit (dafault to cm.)
+*/
+#}
+<span class="item-dimensions">
+{% trans %}
+    Dimensions (length x width x height): {{ length }} x {{ width }} x
+    {{ height }} {{ unit }}
+{% endtrans %}
+</span>
+
+## 3. Usar desde un render array el atributo #theme
+
+```
+$build['item_dimensions'] = [
+  '#theme' => 'mymodule_dimensions',
+  '#length' => 12,
+  '#width' => 8,
+  '#height' => 24,
+];
+```
+
 # Crear extensiones de Twig
 
 
