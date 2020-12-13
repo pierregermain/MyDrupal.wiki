@@ -44,7 +44,7 @@ Ejemplo 1: Tabla
 $header = ['Column 1', 'Column 2', 'Column 3'];
 $rows[] = ['A', 'B', 'C'];
 $rows[] = ['D', 'E', 'F'];
-$build['forcontu_theming_table'] = [
+$build['mymodule_theming_table'] = [
   '#type' => 'table',
   '#header' => $header,
   '#rows' => $rows,
@@ -54,7 +54,7 @@ $build['forcontu_theming_table'] = [
 Ejemplo 2: Renderizar usando una plantilla (`item-list.html.twig`)
 ```
 $list = ['Item 1', 'Item 2', 'Item 3'];
-$build['forcontu_theming_list'] = [
+$build['mymodule_theming_list'] = [
   '#theme' => 'item_list',
   '#title' => $this->t('List of items'),
   '#list_type' => 'ol',
@@ -155,13 +155,69 @@ Esto nos devuelve
 
 ## operations
 
+https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Render!Element!Operations.php/class/Operations/8
+
 ## more_link
+
+```
+$build['more_link'] = [
+'#type' => 'more_link',
+'#url' => Url::fromRoute('mymodule_theming.list')
+];
+```
 
 ## toolbar_item
 
+ - Se usa dentro del hook_toolbar
+
+Ejemplo: Módulo masquerade
+
+```
+/**
+* Implements hook_toolbar().
+*
+*/
+function masquerade_toolbar() {
+$items = array();
+if (\Drupal::service('masquerade')->isMasquerading()) {
+$items['masquerade_switch_back'] = array(
+'#type' => 'toolbar_item',
+'tab' => array(
+'#type' => 'link',
+'#title' => t('Unmasquerade'),
+'#url' => Url::fromRoute('masquerade.unmasquerade'),
+),
+'#weight' => 101,
+);
+}
+return $items;
+}
+```
+
+
+
 ## html_tag
 
+```
+$color = '#ffeb3b';
+$build['html_tag'] = [
+'#type' => 'html_tag',
+'#tag' => 'p',
+'#value' => $this->t('The content area color has been changed to
+@code', array('@code' => $color)),
+'#attributes' => [
+'style' => 'background-color: ' . $color,
+],
+];
+```
+
 ## status_messages
+
+```
+$build['status_messages'] = [
+'#type' => 'status_messages',
+];
+```
 
 ## view
 
@@ -180,10 +236,103 @@ $build['view'] = [
 ];
 ```
 
-TODO: MOstar https://github.com/pierregermain/MyDrupal/wiki/D8-DB-Database#ejemplo-mostrar-resultados-en-una-tabla-build con ejemplo mas amplio
+### Ejemplo de mostrar nodos en una tabla
 
+
+```
+public function nodes() {
+
+    $query = $this->connection->select('node', 'n');
+    $query->join('node_field_data', 'd', 'd.nid = n.nid');
+    $query->fields('n', array('nid', 'type'));
+    $query->fields('d', ['title']);
+
+    //dpq($query);
+
+    $result = $query->execute();
+    $rows = [];
+
+    $build['node_table'] = [
+      '#type' => 'table',
+      '#header' => ['nid',$this->t('Title'), $this->t('Type'), $this->t('Operations')],
+    ];
+    foreach ($result as $record){
+      $rows[] = [
+        $record->nid,
+        $record->title,
+        $record->type,
+        $this->createOperation($record->nid),
+      ];
+    }
+
+    $build['node_table']['#rows'] = $rows;
+
+    $build['recent_content'] = [
+      '#prefix' => '<div class="view-content_recent">',
+      '#suffix' => '</div>',
+      '#type' => 'view',
+      '#name' => 'content_recent',
+      '#display_id' => 'block_1',
+      '#embed' => TRUE,
+    ];
+
+   $build_container = $this->renderChildren($build);
+
+    return $build_container;
+}
+
+function renderChildren($son) {
+    $build = [
+      'container' => [
+        '#prefix' => '<div id="mymodule-theming--container">',
+        '#suffix' => '</div>',
+        '#markup' => $this->t('This is a container div'),
+        'son' => [
+          $son
+        ],
+      ],
+    ];
+    return $build;
+}
+
+function createOperation($nid){
+
+    $operations = [
+      '#type' => 'dropbutton',
+      '#links' => [
+        'view' => [
+          'title' => $this->t('View'),
+          'url' => Url::fromRoute('entity.node.canonical', ['node' => $nid], []),
+        ],
+        'edit' => [
+          'title' => $this->t('Edit'),
+          'url' => Url::fromRoute('entity.node.edit_form', ['node' => $nid], []),
+        ],
+        'delete' => [
+          'title' => $this->t('Delete'),
+          'url' => Url::fromRoute('entity.node.delete_form', ['node' => $nid], []),
+        ],
+      ],
+    ];
+    $operations_rendered = $this->renderer->render($operations);
+    return $operations_rendered;
+}
+```
+
+Otro [ejemplo para mostrar resultados en una tabla sin tanto engorro](https://github.com/pierregermain/MyDrupal/wiki/D8-DB-Database#ejemplo-mostrar-resultados-en-una-tabla-build)
 
 ## inline_template
+
+```
+$build['inline_template'] = [
+'#type' => 'inline_template',
+'#template' => '<div class="block-filter-text-source">{{ label
+}}</div>',
+'#context' => [
+'label' => $this->t('Lorem Ipsum'),
+],
+];
+```
 
 # Definición de plantillas en módulos
 
