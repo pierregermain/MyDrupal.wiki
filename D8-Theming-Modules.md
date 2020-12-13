@@ -139,15 +139,15 @@ Esto nos devuelve
       '#links' => [
         'view' => [
           'title' => $this->t('View'),
-          'url' => Url::fromRoute('forcontu_theming.link_view'),
+          'url' => Url::fromRoute('entity.node.canonical', ['node' => $nid], []),
         ],
         'edit' => [
           'title' => $this->t('Edit'),
-          'url' => Url::fromRoute('forcontu_theming.link_edit'),
+          'url' => Url::fromRoute('entity.node.edit_form', ['node' => $nid], []),
         ],
         'delete' => [
           'title' => $this->t('Delete'),
-          'url' => Url::fromRoute('forcontu_theming.link_delete'),
+          'url' => Url::fromRoute('entity.node.delete_form', ['node' => $nid], []),
         ],
       ],
     ];
