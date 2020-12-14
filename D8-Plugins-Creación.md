@@ -211,6 +211,12 @@ text'), 0, $length) . '.';
 
 ## 7 Probar el plugin creado 
 
+### Usar servicio sin POO
+
+```
+ \Drupal::service('plugin.manager.fipsum')->createInstance('loren_ipsum')->generate(600),
+```
+
 ### Fichero routing
 
 ```
