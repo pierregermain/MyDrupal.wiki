@@ -89,8 +89,9 @@ $entity->toLink();
 
  - Permite gestionar entidades.
  - Servicio: `entity_type.manager`
- - Clase: [EntityTypeManager(https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Entity!EntityTypeManager.php/class/EntityTypeManager/8)
+ - Clase: [EntityTypeManager](https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Entity!EntityTypeManager.php/class/EntityTypeManager/8)
 
+Obtener el almacén de entidades:
 ```
 $node_storage = \Drupal::entityTypeManager()->getStorage('node');
 $user_storage = \Drupal::entityTypeManager()->getStorage('user');
