@@ -142,16 +142,26 @@ Forzar que la entidad se creé cómo nueva (por ejemplo al importar datos a la D
 $entity->enforceIsNew(),
 ```
 
-Hook que se ejecuta al crear una entidad:
+Hooks que se ejecuta al crear una entidad:
 
 ```
 /**
  * Implements hook_ENTITY_TYPE_create() for node.
  */
 function mymodule_node_create(\Drupal\Core\Entity\EntityInterface $entity) {
-  dpm($entity);
+  //dpm($entity);
   \Drupal::logger('mymodule')->info('Node created: @label',
     ['@label' => $entity->label()]);
+}
+```
+
+```
+/**
+ * Implements hook_ENTITY_TYPE_create() for user.
+ */
+function mymodule_user_create(EntityInterface $entity) {
+  //dpm($entity);
+  \Drupal::logger('mymodule')->info('User created');
 }
 ```
 
