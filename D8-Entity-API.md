@@ -1,3 +1,19 @@
+- [Introducción](#introducción)
+	- [Tipos de Entidades](#tipos-de-entidades)
+	- [Tipo Entidad (Entity Type)](#tipo-entidad-entity-type)
+	- [Bundles](#bundles)
+- [Operaciones CRUD sobre Entity API](#operaciones-crud-sobre-entity-api)
+	- [Comprobación del Objeto Entity](#comprobación-del-objeto-entity)
+	- [Obtener Información](#obtener-información)
+	- [EntityTypeManager y almacén de entidades](#entitytypemanager-y-almacén-de-entidades)
+		- [Carga de Entidades](#carga-de-entidades)
+		- [Crear y actualizar entidades](#crear-y-actualizar-entidades)
+		- [Eliminar entidades](#eliminar-entidades)
+		- [Control de accesso a entidades](#control-de-accesso-a-entidades)
+		- [Acceso a valores de campos](#acceso-a-valores-de-campos)
+	- [Acceso a entidades con entityQuery](#acceso-a-entidades-con-entityquery)
+- [Entidades de configuración](#entidades-de-configuración)
+
 # Introducción
 
 ## Tipos de Entidades
