@@ -138,10 +138,9 @@ $accounts = $user_storage->loadMultiple($selected_users);
 $accounts = $user_storage->loadByProperties(['name' => $username,
 'status' => 1]);
 ```
+### hook_ENTITY_TYPE_load($entities)
 
-Hook que se puede usar al cargar una entidad en drupal:
- - hook_ENTITY_TYPE_load($entities)
-
+Hook que se puede usar al cargar una entidad en drupal
 
 ## Crear y actualizar entidades
 
