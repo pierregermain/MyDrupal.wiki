@@ -14,6 +14,8 @@
 		- [create(array $values)](#createarray-values)
 		- [save($entity)](#saveentity)
 		- [Hooks al crear entidades (create, presave, insert y update)](#hooks-al-crear-entidades-create-presave-insert-y-update)
+			- [hook_ENTITY_TYPE_create($entity)](#hook_entity_type_createentity)
+			- [Otros hooks al crear una entidad (presave, insert, update)](#otros-hooks-al-crear-una-entidad-presave-insert-update)
 	- [Eliminar entidades](#eliminar-entidades)
 		- [delete(array $entities): Método del almacén de entidades](#deletearray-entities-método-del-almacén-de-entidades)
 		- [delete(): Método de la entidad](#delete-método-de-la-entidad)
