@@ -10,11 +10,11 @@ What you need to learn:
  - [ ] [automated testing](https://drupalize.me/series/automated-testing-drupal-8) 
  - [x] Git for version control.
 - 2.0 Drupal core API:
- - [ ] [Drupal 8 Module Development](https://drupalize.me/series/module-development-guide) and my Book.
+ - [x] Drupal 8 Module Development
  - [x] Routes and Menus
  - [x] Forms
  - [ ] Entity API
- - [ ] Plugin API
+ - [x] Plugin API
  - [ ] Field API
 - 3.0 Debug code and troubleshooting
  - [x] Debug Code
