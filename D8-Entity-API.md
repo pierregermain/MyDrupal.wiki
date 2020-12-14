@@ -23,12 +23,12 @@
     - Usan el sistema de configuración para almacenar los datos (similar a configuracion API)
  - Content Entity
 
-[Diagrama](https://www.drupal.org/files/classDrupal_Entities.png)
+[Diagrama de tipo de Entidades](https://www.drupal.org/files/classDrupal_Entities.png)
 
 ## Tipo Entidad (Entity Type)
 
- - Directorio: /src/Entity
- - Annotation: @EntityType
+ - Directorio: `/src/Entity`
+ - Annotation: `@EntityType`
 
 ## Bundles
 
@@ -53,7 +53,7 @@ if ($entity instanceof \Drupal\node\NodeInterface) {...}
 ```
 
 ```
-// Obtiene el tipo de entidad
+// Obtener el tipo de entidad
 $entity->getEntityTypeId();
 ```
 
@@ -89,8 +89,7 @@ $entity->toLink();
 
  - Permite gestionar entidades.
  - Servicio: `entity_type.manager`
- - Clase: [EntityTypeManager](https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Entity!EntityTypeManager.p
-hp/class/EntityTypeManager/8)
+ - Clase: [EntityTypeManager(https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Entity!EntityTypeManager.php/class/EntityTypeManager/8)
 
 ```
 $node_storage = \Drupal::entityTypeManager()->getStorage('node');
@@ -100,16 +99,19 @@ $user_storage = \Drupal::entityTypeManager()->getStorage('user');
 ### Carga de Entidades
 
 ```
+// Carga por nid
 $node = $node_storage->load(1);
 
+// Carga por varios nids
 $selected_users = [4, 13, 27];
 $accounts = $user_storage->loadMultiple($selected_users);
 
+// Carga de usuario buscando por campos
 $accounts = $user_storage->loadByProperties(['name' => $username,
 'status' => 1]);
-
 ```
 
+Hook que se ejecuta al cargar una entidad en drupal:
 ```
 hook_ENTITY_TYPE_load($entities)
 ```
@@ -117,24 +119,39 @@ hook_ENTITY_TYPE_load($entities)
 ### Crear y actualizar entidades
 
 ```
-$node = $node_storage->create(['type' => 'article',
-'title' => 'Sample node']);
-
-$new_user = $user_storage->create([
-'name' => 'test_user',
-'mail' => 'foo@example.com',
-'pass' => '123456',
+// Creación de un nodo
+$node = $node_storage->create([
+  'type' => 'article',
+  'title' => 'Sample node'
 ]);
+
+// Creación de un usuario
+$new_user = $user_storage->create([
+  'name' => 'test_user',
+  'mail' => 'foo@example.com',
+  'pass' => '123456',
+]);
+
+// Guardar los datos
 $new_user->save();
 ```
 
-Forzar que la entidad se vuelva a crear:
+Forzar que la entidad se creé cómo nueva (por ejemplo al importar datos a la DB):
 ```
-enforceIsNew(),
+$entity->enforceIsNew(),
 ```
 
+Hook que se ejecuta al crear una entidad:
+
 ```
-hook_ENTITY_TYPE_create($entity)
+/**
+ * Implements hook_ENTITY_TYPE_create() for node.
+ */
+function mymodule_node_create(\Drupal\Core\Entity\EntityInterface $entity) {
+  dpm($entity);
+  \Drupal::logger('mymodule')->info('Node created: @label',
+    ['@label' => $entity->label()]);
+}
 ```
 
 Otros hooks:
