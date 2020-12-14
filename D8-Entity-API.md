@@ -40,22 +40,16 @@ Ejemplo: bundle *article* de entity *Node*
 
 ```
 // Comprueba si es una entidad
-if ($entity instanceof \Drupal\Core\Entity\EntityInterface) {
-}
+if ($entity instanceof \Drupal\Core\Entity\EntityInterface) {...}
 
 // Comprueba si es una entidad de contenido
-if ($entity instanceof \Drupal\Core\Entity\ContentEntityInterface)
-{
-}
+if ($entity instanceof \Drupal\Core\Entity\ContentEntityInterface) {...}
 
 // Comprueba si es una entidad de configuración
-if ($entity instanceof
-\Drupal\Core\Config\Entity\ConfigEntityInterface) {
-}
+if ($entity instanceof \Drupal\Core\Config\Entity\ConfigEntityInterface) {...}
 
 // Comprueba si es una entidad de tipo Node
-if ($entity instanceof \Drupal\node\NodeInterface) {
-}
+if ($entity instanceof \Drupal\node\NodeInterface) {...}
 ```
 
 ```
@@ -68,18 +62,25 @@ $entity->getEntityTypeId();
 ```
 // Obtiene el ID de la entidad
 $entity->id();
+
 // Otiene el UUID (identificador único) de la entidad
 $entity->uuid();
+
 // Obtiene el bundle (subtipo) de la entidad
 $entity->bundle();
+
 // Comprueba si la entidad es nueva (se está creando)
 $entity->isNew();
+
 // Obtiene la etiqueta de la entidad.
 $entity->label();
+
 // Obtiene un array con todas las propiedades de la entidad
 $entity->toArray();
+
 // Obtiene el objeto URL que apunta a la entidad
 $entity->toUrl();
+
 // Obtiene el enlace HTML que apunta a la entidad
 $entity->toLink();
 ```
