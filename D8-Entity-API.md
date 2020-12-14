@@ -166,62 +166,60 @@ $new_user->save();
 // Forzar que la entidad se creé cómo nueva (por ejemplo al importar datos a la DB):
 $entity->enforceIsNew(),
 ```
-### Hooks al crear entidades
+### Hooks al crear entidades (create, presave, insert y update)
 
-Hook que se ejecuta al crear una entidad:
+Hook que se ejecuta al crear una entidad. OJO: Este hook se ejecuta al *crear* una entidad, es decir no tendrá ningún dato aún.
 
  - hook_ENTITY_TYPE_create($entity)
 
-**(NO ME FUNCIONA)**
+Ejemplo para node
 
 ```
 /**
  * Implements hook_ENTITY_TYPE_create() for node.
  */
 function mymodule_node_create(\Drupal\Core\Entity\EntityInterface $entity) {
-  //dpm($entity);
-  \Drupal::logger('mymodule')->info('Node created: @label',
-    ['@label' => $entity->label()]);
+  \Drupal::logger('mymodule')->info('Node created');
 }
 ```
+
+Ejemplo para user
 
 ```
 /**
  * Implements hook_ENTITY_TYPE_create() for user.
  */
 function mymodule_user_create(EntityInterface $entity) {
-  //dpm($entity);
   \Drupal::logger('mymodule')->info('User created');
 }
 ```
 
 Otros hooks al crear una entidad
 
- - hook_ENTITY_TYPE_presave($entity)
- - hook_ENTITY_TYPE_insert($entity)
- - hook_ENTITY_TYPE_update($entity)
+ - hook_ENTITY_TYPE_presave($entity): Actúa antes de que la entidad sea creada o actualizada.
+ - hook_ENTITY_TYPE_insert($entity): Actúa cuando la nueva entidad ha sido almacenada.
+ - hook_ENTITY_TYPE_update($entity): Actúa cuando se actualiza una entidad existente
 
 ## Eliminar entidades
 
 2 formas de borrar entidades
 
-### delete(array $entities)
+### delete(array $entities): Método del almacén de entidades
 
-Método del almacen de entidades
 ```
 $node_storage->delete([$id1 => $entity1, $id2 => $entity2]);
 ```
-### delete()
 
-Método de la entidad
+### delete(): Método de la entidad
 
 ```
 $entity->delete();
 ```
-### Hooks
 
- - hook_ENTITY_TYPE_predelete($entity)
- - hook_ENTITY_TYPE_delete($entity)
+### Hooks al eliminar entidades
+
+ - hook_ENTITY_TYPE_predelete($entity): Actúa antes de que se borre la entidad
+ - hook_ENTITY_TYPE_delete($entity): Actúa una vez que se haya borrado la entidad. Se usa para borrar información relacionada con la entidad borrada.
 
 ## Control de accesso a entidades
 
