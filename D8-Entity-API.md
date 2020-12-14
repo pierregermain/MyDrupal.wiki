@@ -13,17 +13,18 @@
 	- [Crear y actualizar entidades](#crear-y-actualizar-entidades)
 		- [create(array $values)](#createarray-values)
 		- [save($entity)](#saveentity)
-		- [Hooks al crear entidades](#hooks-al-crear-entidades)
+		- [Hooks al crear entidades (create, presave, insert y update)](#hooks-al-crear-entidades-create-presave-insert-y-update)
 	- [Eliminar entidades](#eliminar-entidades)
-		- [delete(array $entities)](#deletearray-entities)
-		- [delete()](#delete)
-		- [Hooks](#hooks)
+		- [delete(array $entities): Método del almacén de entidades](#deletearray-entities-método-del-almacén-de-entidades)
+		- [delete(): Método de la entidad](#delete-método-de-la-entidad)
+		- [Hooks al eliminar entidades](#hooks-al-eliminar-entidades)
 	- [Control de accesso a entidades](#control-de-accesso-a-entidades)
 		- [Método access de la entidad.](#método-access-de-la-entidad)
 		- [Otra forma](#otra-forma)
 	- [Acceso a valores de campos de entidades](#acceso-a-valores-de-campos-de-entidades)
 	- [Acceso a entidades con entityQuery](#acceso-a-entidades-con-entityquery)
 - [Entidades de configuración](#entidades-de-configuración)
+
 
 # Introducción
 
