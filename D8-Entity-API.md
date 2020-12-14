@@ -169,11 +169,11 @@ $entity->enforceIsNew(),
 ```
 ### Hooks al crear entidades (create, presave, insert y update)
 
+#### hook_ENTITY_TYPE_create($entity)
+
 Hook que se ejecuta al crear una entidad. OJO: Este hook se ejecuta al *crear* una entidad, es decir no tendrá ningún dato aún.
 
- - hook_ENTITY_TYPE_create($entity)
-
-Ejemplo para node
+Ejemplo para node:
 
 ```
 /**
@@ -184,7 +184,7 @@ function mymodule_node_create(\Drupal\Core\Entity\EntityInterface $entity) {
 }
 ```
 
-Ejemplo para user
+Ejemplo para user:
 
 ```
 /**
@@ -195,7 +195,7 @@ function mymodule_user_create(EntityInterface $entity) {
 }
 ```
 
-Otros hooks al crear una entidad
+#### Otros hooks al crear una entidad (presave, insert, update)
 
  - hook_ENTITY_TYPE_presave($entity): Actúa antes de que la entidad sea creada o actualizada.
  - hook_ENTITY_TYPE_insert($entity): Actúa cuando la nueva entidad ha sido almacenada.
