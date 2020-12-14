@@ -32,11 +32,14 @@
 
 ## Bundles
 
-Ejemplo: bundle *article* de entity *Node*
+ - entidad node tiene bundles article, page.
+ - entidad user no tiene bundles
 
 # Operaciones CRUD sobre Entity API
 
 ## Comprobación del Objeto Entity
+
+Primero averiguamos que tipo de objeto es la entidad:
 
 ```
 // Comprueba si es una entidad
@@ -52,12 +55,16 @@ if ($entity instanceof \Drupal\Core\Config\Entity\ConfigEntityInterface) {...}
 if ($entity instanceof \Drupal\node\NodeInterface) {...}
 ```
 
+Después obtenemos el tipo de entidad:
+
 ```
 // Obtener el tipo de entidad
 $entity->getEntityTypeId();
 ```
 
-## Obtener Información
+## Obtener Información de entidades
+
+En [EntityInterface](https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Entity!EntityInterface.php/interface/EntityInterface/8) se obtiene toda la información de la entidad
 
 ```
 // Obtiene el ID de la entidad
@@ -91,58 +98,70 @@ $entity->toLink();
  - Servicio: `entity_type.manager`
  - Clase: [EntityTypeManager](https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Entity!EntityTypeManager.php/class/EntityTypeManager/8)
 
-Obtener el almacén de entidades:
+Es importante entender que para poder hacer operaciones sobre entidadades necesitamos usar el EntityTypeManager para acceder al almacén que implemente [EntityStorageInterface](https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Entity!EntityStorageInterface.php/interface/EntityStorageInterface/8) que es con el que podemos hacer operaciones CRUD.
+
 ```
 $node_storage = \Drupal::entityTypeManager()->getStorage('node');
 $user_storage = \Drupal::entityTypeManager()->getStorage('user');
 ```
 
-### Carga de Entidades
+## Carga de Entidades
 
+### load($id)
 ```
-// Carga por nid
+// Carga entidad por ID
 $node = $node_storage->load(1);
-
+```
+### loadMultiple(array $ids)
+```
 // Carga por varios nids
 $selected_users = [4, 13, 27];
 $accounts = $user_storage->loadMultiple($selected_users);
-
-// Carga de usuario buscando por campos
+```
+### loadByProperties(array $values)
+```
+// Carga de usuario buscando por propiedades
 $accounts = $user_storage->loadByProperties(['name' => $username,
 'status' => 1]);
 ```
 
-Hook que se ejecuta al cargar una entidad en drupal:
-```
-hook_ENTITY_TYPE_load($entities)
-```
+Hook que se puede usar al cargar una entidad en drupal:
+ - hook_ENTITY_TYPE_load($entities)
 
-### Crear y actualizar entidades
 
+## Crear y actualizar entidades
+
+### create(array $values)
 ```
-// Creación de un nodo
+// Creación de un nodo con propiedades sin guardarlo
 $node = $node_storage->create([
   'type' => 'article',
   'title' => 'Sample node'
 ]);
 
-// Creación de un usuario
+// Creación de un usuario con propiedades sin guardarlo
 $new_user = $user_storage->create([
   'name' => 'test_user',
   'mail' => 'foo@example.com',
   'pass' => '123456',
 ]);
+```
+### save($entity)
 
-// Guardar los datos
+```
+// Guardar una entidad. Si ya existe la sobreescribe
 $new_user->save();
-```
 
-Forzar que la entidad se creé cómo nueva (por ejemplo al importar datos a la DB):
-```
+// Forzar que la entidad se creé cómo nueva (por ejemplo al importar datos a la DB):
 $entity->enforceIsNew(),
 ```
+### Hooks al crear entidades
 
-Hooks que se ejecuta al crear una entidad:
+Hook que se ejecuta al crear una entidad:
+
+ - hook_ENTITY_TYPE_create($entity)
+
+**(NO ME FUNCIONA)**
 
 ```
 /**
@@ -165,53 +184,78 @@ function mymodule_user_create(EntityInterface $entity) {
 }
 ```
 
-Otros hooks:
+Otros hooks al crear una entidad
+
  - hook_ENTITY_TYPE_presave($entity)
  - hook_ENTITY_TYPE_insert($entity)
  - hook_ENTITY_TYPE_update($entity)
 
-### Eliminar entidades
+## Eliminar entidades
 
+2 formas de borrar entidades
+
+### delete(array $entities)
+
+Método del almacen de entidades
 ```
 $node_storage->delete([$id1 => $entity1, $id2 => $entity2]);
 ```
+### delete()
+
+Método de la entidad
 
 ```
 $entity->delete();
 ```
+### Hooks
 
-Hooks:
  - hook_ENTITY_TYPE_predelete($entity)
  - hook_ENTITY_TYPE_delete($entity)
 
-### Control de accesso a entidades
+## Control de accesso a entidades
 
-[Entity::access($operation, AccountInterface $account = NULL, $return_as_object = FALSE)](https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Entity!Entity.php/function/Entity::access/8)
+### Método access de la entidad.
+
+Entity::access($operation, AccountInterface $account = NULL, $return_as_object = FALSE)
 
  - $operation. Indicamos la operación a evaluar: 'create', 'view', 'edit', 'delete'.
  - $account. Si no se indica una cuenta de usuario, se evaluará sobre el usuario actual.
 
+Más info [aquí](https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Entity!Entity.php/function/Entity::access/8)
 
 ```
 if ($entity->access('view')) {
 }
 ```
+### Otra forma
+
+Cuando no hay una entidad disponible podemos usar entityTypeManager:
 
 ```
 $access_control_handler = \Drupal::entityTypeManager()->getAccessControlHandler('node');
+
 if (($account->hasPermission('add content to books') &&
   $access_control_handler->createAccess('book'){
 }
 ```
 
-### Acceso a valores de campos
+## Acceso a valores de campos de entidades
 
+ - Podemos usar el siguiente método para acceder a los valores de una entidad.
+ - El valor devuelvto es siempre un array
 
 ```
 $entity->get("FIELD")->getValue();
 ```
 
- - Siempre devuelve un array
+Ejemplo:
+
+```
+$body = $node->get('body')->getValue();
+dpm($body);
+```
+
+Para acceder a los valores devueltos en el array usaremos:
 
 ```
 // valor del campo
@@ -222,11 +266,12 @@ $body[0]['summary'];
 $body[0]['format'];
 ```
 
-Acceder a taxonomía de nodo:
+Para acceder a taxonomía de un nodo usamos lo siguiente
 
 ```
 $terms = $node->get('field_tags')->getValue();
 $term_storage = \Drupal::entityTypeManager()->getStorage('taxonomy_term');
+
 foreach($terms as $term_id) {
   $term = $term_storage->load($term_id['target_id']);
   dpm($term->label());
@@ -239,10 +284,10 @@ foreach($terms as $term_id) {
 
 ```
 $query = \Drupal::entityQuery('node')
-->condition('status', 1)
-->condition('type', 'article')
-->range(0,5)
-->sort('changed', 'DESC');
+  ->condition('status', 1)
+  ->condition('type', 'article')
+  ->range(0,5)
+  ->sort('changed', 'DESC');
 $entity_ids = $query->execute();
 ```
 
