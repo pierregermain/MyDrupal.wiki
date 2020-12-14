@@ -202,6 +202,26 @@ function mymodule_user_create(EntityInterface $entity) {
  - hook_ENTITY_TYPE_insert($entity): Actúa cuando la nueva entidad ha sido almacenada.
  - hook_ENTITY_TYPE_update($entity): Actúa cuando se actualiza una entidad existente
 
+```
+/**
+ * Implements hook_ENTITY_TYPE_insert() for user.
+ */
+function mymodule_user_insert(EntityInterface $entity) {
+  if($entity instanceof User){
+    createPage($entity->id(), $entity->getUsername());
+  }
+}
+function createPage($uid, $name) {
+  $node_storage = \Drupal::entityTypeManager()->getStorage('node');
+  $node = $node_storage->create([
+    'type' => 'page',
+    'title' => t('Presentation of') . ' ' . $name,
+    'uid' => $uid,
+  ]);
+  $node->save();
+}
+```
+
 ## Eliminar entidades
 
 2 formas de borrar entidades
