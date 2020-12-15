@@ -324,8 +324,13 @@ $entity_ids = $query->execute();
 
 # Entidades de configuración
 
+Se recomienda usar Drupal Console para generar el esqueleto de la entidad.
 
+Partes que hay que implementar:
 
+1. Clase del tipo de entidad
+
+ 
 
 
 
