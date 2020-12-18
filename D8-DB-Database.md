@@ -757,7 +757,7 @@ $default_db = Database::getConnection()->getKey();
 Database::setActiveConnection('extradb');
 
 // Operaciones sobre la BD extradb
-// ...
+// $records = Database::getConnection()->select('mytable1', 'm')...
 
 // Recupera la conexión a la base de datos anterior
 Database::setActiveConnection($default_db);
