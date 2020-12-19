@@ -328,13 +328,21 @@ Se recomienda usar Drupal Console para generar el esqueleto de la entidad.
 
 Partes que hay que implementar:
 
-1. Clase del tipo de entidad
+1. Clases del tipo de entidad
+ - src/Entity/SectionInterface.php
+ - src/Entity/Section.php (Annotation)
+ - src/Entity/Section.php (class)
 
- 
+2. Definición de rutas y enlaces de menú
+ - Enlaces:
+    - mymodule.links.menu.yml
+    - mymodule.links.action.yml
+ - Menús:
+   - Método 1 (rutas estáticas)
+   - Método 2 (rutas dinámicas): Método usado por drupal console
+     - src/SectionHtmlRouteProvider.php
 
-
-
-
+3. Esquema de configuración
 
 
 
