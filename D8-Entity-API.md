@@ -324,6 +324,7 @@ $entity_ids = $query->execute();
 
 # Entidades de configuración
 
+[Más info](https://www.drupal.org/docs/8/api/configuration-api/creating-a-configuration-entity-type-in-drupal-8)
 Se recomienda usar Drupal Console para generar el esqueleto de la entidad.
 
 Partes que hay que implementar:
@@ -345,6 +346,25 @@ Partes que hay que implementar:
 3. Esquema de configuración
 
 
+3. Esquema de configuración
+ - config/schema/mymodule_section.schema.yml
+
+4. Clases controladoras de la entidad
+ - src/SectionListBuilder.php
+ - src/Form/SectionForm.php
+ - src/Form/SectionDeleteForm.php
+
+## Acceder a las entidades creadas
+
+```
+$query = \Drupal::entityQuery('forcontu_entities_section');
+$sections = $query->execute();
+
+$section_storage = \Drupal::entityTypeManager()->getStorage('mymodule_section');
+foreach($sections as $section_id) {
+  $section = $section_storage->load($section_id);
+};
+```
 
 
 
