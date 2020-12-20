@@ -338,7 +338,7 @@ Se recomienda usar Drupal Console para generar el esqueleto de la entidad.
  > SectionEntity
 
  Enter the name of your new config entity [section_entity]:
- > mymodule_section_entity
+ > mymodule_section
 
  Enter the label of your new config entity [Section entity]:
  > 
@@ -348,7 +348,7 @@ Se recomienda usar Drupal Console para generar el esqueleto de la entidad.
 
 Generated or updated files
  Generation path: /home/pierbert/public_html/be/be1/web
- 1 - modules/custom/mymodule/config/schema/mymodule_section_entity.schema.yml
+ 1 - modules/custom/mymodule/config/schema/mymodule_section.schema.yml
  2 - modules/custom/mymodule/mymodule.links.menu.yml
  3 - modules/custom/mymodule/mymodule.links.action.yml
  4 - modules/custom/mymodule/src/Entity/SectionEntityInterface.php
@@ -364,6 +364,7 @@ Partes que hay que implementar:
 
 1. Clases del tipo de entidad
  - src/Entity/SectionInterface.php
+    - Añadir setters y getters de propiedades que vamos a añadir en nuestra entidad.
  - src/Entity/Section.php (Annotation)
  - src/Entity/Section.php (class)
 
