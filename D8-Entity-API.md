@@ -329,6 +329,8 @@ $entity_ids = $query->execute();
 Se recomienda usar Drupal Console para generar el esqueleto de la entidad.
 
 ```
+drupal generate:entity:config
+
  // Welcome to the Drupal Config Entity generator
  Enter the module name [admin_toolbar]:
  > mymodule_entities 
@@ -348,6 +350,9 @@ Se recomienda usar Drupal Console para generar el esqueleto de la entidad.
 
 ```
 
+Esto nos crea un enlace en /admin/structure/mymodule_section
+En dicha ruta se pueden visualizar las entidades creadas. Al añádir una nos pide rellenar el campo "label" de tipo machine_name. Una vez añadido nos regresa al listado de entidades.
+
 Partes que hay que implementar:
 
 1. Clases del tipo de entidad
@@ -355,6 +360,7 @@ Partes que hay que implementar:
     - Añadir setters y getters de propiedades que vamos a añadir en nuestra entidad.
  - src/Entity/SectionEntity.php (Annotation)
     - Aquí vienen las clases y rutas relacionadas con la entidad creada.
+    - También se añaden getters y setters necesarios. 
  - src/Entity/SectionEntity.php (class)
 
 2. Definición de rutas y enlaces de menú
