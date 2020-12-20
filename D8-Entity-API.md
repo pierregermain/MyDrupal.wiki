@@ -325,7 +325,40 @@ $entity_ids = $query->execute();
 # Entidades de configuración
 
 [Más info](https://www.drupal.org/docs/8/api/configuration-api/creating-a-configuration-entity-type-in-drupal-8)
+
 Se recomienda usar Drupal Console para generar el esqueleto de la entidad.
+
+```
+ // Welcome to the Drupal Config Entity generator
+ Enter the module name [admin_toolbar]:
+ > mymodule_entities 
+
+
+ Enter the class of your new config entity [DefaultEntity]:
+ > SectionEntity
+
+ Enter the name of your new config entity [section_entity]:
+ > mymodule_section_entity
+
+ Enter the label of your new config entity [Section entity]:
+ > 
+
+ Enter the base-path for the config entity routes [/admin/structure]:
+ > 
+
+Generated or updated files
+ Generation path: /home/pierbert/public_html/be/be1/web
+ 1 - modules/custom/mymodule/config/schema/mymodule_section_entity.schema.yml
+ 2 - modules/custom/mymodule/mymodule.links.menu.yml
+ 3 - modules/custom/mymodule/mymodule.links.action.yml
+ 4 - modules/custom/mymodule/src/Entity/SectionEntityInterface.php
+ 5 - modules/custom/mymodule/src/Entity/SectionEntity.php
+ 6 - modules/custom/mymodule/src/SectionEntityHtmlRouteProvider.php
+ 7 - modules/custom/mymodule/src/Form/SectionEntityForm.php
+ 8 - modules/custom/mymodule/src/Form/SectionEntityDeleteForm.php
+ 9 - modules/custom/mymodule/src/SectionEntityListBuilder.php
+
+```
 
 Partes que hay que implementar:
 
