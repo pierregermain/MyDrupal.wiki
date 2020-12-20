@@ -346,27 +346,16 @@ Se recomienda usar Drupal Console para generar el esqueleto de la entidad.
  Enter the base-path for the config entity routes [/admin/structure]:
  > 
 
-Generated or updated files
- Generation path: /home/pierbert/public_html/be/be1/web
- 1 - modules/custom/mymodule/config/schema/mymodule_section.schema.yml
- 2 - modules/custom/mymodule/mymodule.links.menu.yml
- 3 - modules/custom/mymodule/mymodule.links.action.yml
- 4 - modules/custom/mymodule/src/Entity/SectionEntityInterface.php
- 5 - modules/custom/mymodule/src/Entity/SectionEntity.php
- 6 - modules/custom/mymodule/src/SectionEntityHtmlRouteProvider.php
- 7 - modules/custom/mymodule/src/Form/SectionEntityForm.php
- 8 - modules/custom/mymodule/src/Form/SectionEntityDeleteForm.php
- 9 - modules/custom/mymodule/src/SectionEntityListBuilder.php
-
 ```
 
 Partes que hay que implementar:
 
 1. Clases del tipo de entidad
- - src/Entity/SectionInterface.php
+ - src/Entity/SectionEntityInterface.php
     - Añadir setters y getters de propiedades que vamos a añadir en nuestra entidad.
- - src/Entity/Section.php (Annotation)
- - src/Entity/Section.php (class)
+ - src/Entity/SectionEntity.php (Annotation)
+    - Aquí vienen las clases y rutas relacionadas con la entidad creada.
+ - src/Entity/SectionEntity.php (class)
 
 2. Definición de rutas y enlaces de menú
  - Enlaces:
@@ -378,15 +367,18 @@ Partes que hay que implementar:
      - src/SectionHtmlRouteProvider.php
 
 3. Esquema de configuración
-
+  - config/schema/mymodule_section.schema.yml
+    - Añadir las propiedades adicionales de la entidad creada.
 
 3. Esquema de configuración
  - config/schema/mymodule_section.schema.yml
 
 4. Clases controladoras de la entidad
  - src/SectionListBuilder.php
- - src/Form/SectionForm.php
- - src/Form/SectionDeleteForm.php
+    - Hay que modificar los campos a ser mostrados en el Header y las filas
+ - src/Form/SectionEntityForm.php
+    - Añadir propiedades adicionales.
+ - src/Form/SectionEntityDeleteForm.php
 
 ## Acceder a las entidades creadas
 
