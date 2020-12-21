@@ -1,3 +1,17 @@
+- [Obtener el usuario actual](#obtener-el-usuario-actual)
+- [Control de Acceso y cachear acceeso por usuario](#control-de-acceso-y-cachear-acceeso-por-usuario)
+- [La Entidad User](#la-entidad-user)
+	- [Cargar usuario by uid](#cargar-usuario-by-uid)
+- [Operaciones CRUD y hooks de Entity API](#operaciones-crud-y-hooks-de-entity-api)
+	- [Entity Type Manager](#entity-type-manager)
+		- [Métodos más usados](#métodos-más-usados)
+	- [Hooks](#hooks)
+		- [hook_user_format_name_alter(&$name,$account)](#hook_user_format_name_alternameaccount)
+		- [hook_user_login($account).](#hook_user_loginaccount)
+- [UserData](#userdata)
+- [Otras clases y servicios de usuarios](#otras-clases-y-servicios-de-usuarios)
+	- [Role](#role)
+
 # Obtener el usuario actual
 
  - Servicio: `current_user`
