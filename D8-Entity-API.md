@@ -326,7 +326,7 @@ $entity_ids = $query->execute();
 
 [Más info](https://www.drupal.org/docs/8/api/configuration-api/creating-a-configuration-entity-type-in-drupal-8)
 
-Se recomienda usar Drupal Console para generar el esqueleto de la entidad.
+Se recomienda usar **Drupal Console** para generar el esqueleto de la entidad.
 
 ```
 drupal generate:entity:config
@@ -351,17 +351,51 @@ drupal generate:entity:config
 ```
 
 Esto nos crea un enlace en /admin/structure/mymodule_section
-En dicha ruta se pueden visualizar las entidades creadas. Al añádir una nos pide rellenar el campo "label" de tipo machine_name. Una vez añadido nos regresa al listado de entidades.
+ - En dicha ruta se podrán visualizar las entidades creadas. 
+ - Al añádir una nos pide rellenar el campo "label" de tipo machine_name. 
+ - Una vez añadido nos regresa al listado de entidades.
 
-Partes que hay que implementar:
+Cómo ejemplo vamos a ver cómo se modificaría una entidad de configuración que tendrá cómo propiedad adicional "color".
+
+Partes que hay que implementar para crear una entidad:
 
 1. Clases del tipo de entidad
  - src/Entity/SectionEntityInterface.php
     - Añadir setters y getters de propiedades que vamos a añadir en nuestra entidad.
- - src/Entity/SectionEntity.php (Annotation)
-    - Aquí vienen las clases y rutas relacionadas con la entidad creada.
-    - También se añaden getters y setters necesarios. 
- - src/Entity/SectionEntity.php (class)
+    - Por defecto drupal console no deja ningún getter ni setter en esta interfaz.
+
+```
+  /**
+   * Returns the color of the section.
+   *
+   * @return string
+   *
+   * Color in HEX format
+   */
+  public function getColor();
+
+  /**
+   * Sets the section Color.
+   *
+   * @param string $color
+   *
+   * Color in HEX format
+   *
+   * @return $this
+   */
+  public function setColor($color);
+
+```
+
+ - src/Entity/SectionEntity.php 
+    - Parte de Annotation:
+      - Aquí vienen las clases y rutas relacionadas con la entidad creada.
+    - Parte de la class:
+      - Por defecto drupal console sólo nos deja preconfigurado las propiedades ID y Label.
+      - También se añaden getters y setters necesarios. 
+      - En el mismo archivo añadimos sus propiedades y los métodos exigidos por la interfaz.
+
+
 
 2. Definición de rutas y enlaces de menú
  - Enlaces:
