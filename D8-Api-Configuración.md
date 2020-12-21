@@ -1,3 +1,18 @@
+- [Variables de estado (State API)](#variables-de-estado-state-api)
+	- [Obtener variables de estado](#obtener-variables-de-estado)
+	- [Guardar variables de estado](#guardar-variables-de-estado)
+	- [Borrado de variables de estado](#borrado-de-variables-de-estado)
+- [Configuración simple](#configuración-simple)
+	- [Nomenclatura](#nomenclatura)
+	- [Cargar configuración (sólo lectura)](#cargar-configuración-sólo-lectura)
+	- [Cargar configuración (para escritura y lectura)](#cargar-configuración-para-escritura-y-lectura)
+	- [Cargar configuración de variable anidada](#cargar-configuración-de-variable-anidada)
+	- [Carga variable con hijos](#carga-variable-con-hijos)
+	- [Escritura de variable de configuración](#escritura-de-variable-de-configuración)
+	- [Eliminar configuraciónes individuales](#eliminar-configuraciónes-individuales)
+	- [Eliminar configuraciones enteras](#eliminar-configuraciones-enteras)
+- [Esquema de configuración (Schema)](#esquema-de-configuración-schema)
+
 # Variables de estado (State API)
 
 Son cambiantes en el tiempo, no pueden resetear y no afectan al funcionamiento de drupal.
