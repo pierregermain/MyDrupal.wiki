@@ -355,7 +355,8 @@ Esto nos crea un enlace en /admin/structure/mymodule_section
  - Al añádir una nos pide rellenar el campo "label" de tipo machine_name. 
  - Una vez añadido nos regresa al listado de entidades.
 
-Cómo ejemplo vamos a ver cómo se modificaría una entidad de configuración que tendrá cómo propiedad adicional "color".
+Ejemplo: 
+ - Cómo ejemplo vamos a ver cómo se modificaría una entidad de configuración que tendrá cómo propiedad adicional **"color"**.
 
 Partes que hay que implementar para crear una entidad:
 
@@ -396,6 +397,35 @@ Partes que hay que implementar para crear una entidad:
       - En el mismo archivo añadimos sus propiedades y los métodos exigidos por la interfaz.
 
 
+4. Clases controladoras de la entidad
+ - src/Form/SectionEntityForm.php
+    - Añadir propiedades adicionales. 
+    - En nuestro caso añadimos el elemento color en el método form().
+    - OJO: Las nombres de los elementos del formulario deben coincidr con el nombre de las propiedades.
+
+```
+    $form['color'] = [
+      '#type' => 'color',
+      '#title' => $this->t('Color'),
+      '#default_value' => $forcontu_entities_section->getColor(),
+      '#description' => $this->t("Color for the Section."),
+      '#required' => TRUE,
+    ];
+```
+
+ - src/Form/SectionEntityDeleteForm.php
+   - No hay nada que hacer en nuestro caso
+ - src/SectionListBuilder.php
+    - Hay que modificar los campos a ser mostrados en el Header y las filas
+
+
+```
+    //...
+    $header['color'] = $this->t('Color');
+    //...
+    $row['color'] = $entity->getColor();
+    //...
+```
 
 2. Definición de rutas y enlaces de menú
  - Enlaces:
@@ -407,18 +437,16 @@ Partes que hay que implementar para crear una entidad:
      - src/SectionHtmlRouteProvider.php
 
 3. Esquema de configuración
-  - config/schema/mymodule_section.schema.yml
-    - Añadir las propiedades adicionales de la entidad creada.
-
-3. Esquema de configuración
  - config/schema/mymodule_section.schema.yml
+ - Añadimos las propiedades adicionales.
+ - En nuestro caso:
 
-4. Clases controladoras de la entidad
- - src/SectionListBuilder.php
-    - Hay que modificar los campos a ser mostrados en el Header y las filas
- - src/Form/SectionEntityForm.php
-    - Añadir propiedades adicionales.
- - src/Form/SectionEntityDeleteForm.php
+```
+    color:
+      type: string
+      label: 'Color'
+```
+
 
 ## Acceder a las entidades creadas
 
