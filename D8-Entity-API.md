@@ -397,7 +397,7 @@ Partes que hay que implementar para crear una entidad:
       - En el mismo archivo añadimos sus propiedades y los métodos exigidos por la interfaz.
 
 
-4. Clases controladoras de la entidad
+2. Clases controladoras de la entidad
  - src/Form/SectionEntityForm.php
     - Añadir propiedades adicionales. 
     - En nuestro caso añadimos el elemento color en el método form().
@@ -427,15 +427,6 @@ Partes que hay que implementar para crear una entidad:
     //...
 ```
 
-2. Definición de rutas y enlaces de menú
- - Enlaces:
-    - mymodule.links.menu.yml
-    - mymodule.links.action.yml
- - Menús:
-   - Método 1 (rutas estáticas)
-   - Método 2 (rutas dinámicas): Método usado por drupal console
-     - src/SectionHtmlRouteProvider.php
-
 3. Esquema de configuración
  - config/schema/mymodule_section.schema.yml
  - Añadimos las propiedades adicionales.
@@ -446,6 +437,15 @@ Partes que hay que implementar para crear una entidad:
       type: string
       label: 'Color'
 ```
+
+4. Definición de rutas y enlaces de menú
+ - Enlaces:
+    - mymodule.links.menu.yml
+    - mymodule.links.action.yml
+ - Menús:
+   - Método 1 (rutas estáticas)
+   - Método 2 (rutas dinámicas): Método usado por drupal console
+     - src/SectionHtmlRouteProvider.php
 
 
 ## Acceder a las entidades creadas
