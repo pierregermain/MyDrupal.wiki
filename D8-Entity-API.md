@@ -407,7 +407,7 @@ Partes que hay que implementar para crear una entidad:
     $form['color'] = [
       '#type' => 'color',
       '#title' => $this->t('Color'),
-      '#default_value' => $forcontu_entities_section->getColor(),
+      '#default_value' => $mymodule_section->getColor(),
       '#description' => $this->t("Color for the Section."),
       '#required' => TRUE,
     ];
@@ -451,7 +451,7 @@ Partes que hay que implementar para crear una entidad:
 ## Acceder a las entidades creadas
 
 ```
-$query = \Drupal::entityQuery('forcontu_entities_section');
+$query = \Drupal::entityQuery('mymodule_section');
 $sections = $query->execute();
 
 $section_storage = \Drupal::entityTypeManager()->getStorage('mymodule_section');
