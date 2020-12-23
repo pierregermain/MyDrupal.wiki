@@ -10,6 +10,7 @@
 		- [load($id)](#loadid)
 		- [loadMultiple(array $ids)](#loadmultiplearray-ids)
 		- [loadByProperties(array $values)](#loadbypropertiesarray-values)
+		- [hook_ENTITY_TYPE_load($entities)](#hook_entity_type_loadentities)
 	- [Crear y actualizar entidades](#crear-y-actualizar-entidades)
 		- [create(array $values)](#createarray-values)
 		- [save($entity)](#saveentity)
@@ -26,6 +27,7 @@
 	- [Acceso a valores de campos de entidades](#acceso-a-valores-de-campos-de-entidades)
 	- [Acceso a entidades con entityQuery](#acceso-a-entidades-con-entityquery)
 - [Entidades de configuración](#entidades-de-configuración)
+	- [Acceder a las entidades creadas](#acceder-a-las-entidades-creadas)
 
 
 # Introducción
