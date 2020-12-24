@@ -2,7 +2,7 @@
 
 ## Creación
 
-Para generar una entidad de contenido lo más fácil es hacerlo con la drupal console
+Para generar una entidad de contenido lo más fácil es hacerlo con la **drupal console**
 
 ```
 drupal generate:entity:content
