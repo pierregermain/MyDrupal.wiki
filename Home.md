@@ -13,7 +13,7 @@
  - [Users and Roles](https://github.com/pierregermain/MyDrupal/wiki/D8-Usuarios-(Users)-y-Roles)
  - [Theming Themes](https://github.com/pierregermain/MyDrupal/wiki/D8-Theming-Themes)
  - [Theming Modules](https://github.com/pierregermain/MyDrupal/wiki/D8-Theming-Modules)
- - [Entity API](https://github.com/pierregermain/MyDrupal/wiki/D8-Entity-API)
+ - [Entity API - Operaciones CRUD - Entidades de configuración](https://github.com/pierregermain/MyDrupal/wiki/D8-Entity-API)
  - [Entity API - Entidades de contenido]()
 
 ## Backup drupal db
