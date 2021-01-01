@@ -2,7 +2,7 @@
 	- [Creación de Entidades de contenido](#creación-de-entidades-de-contenido)
 	- [Ejemplo](#ejemplo)
 	- [Probar cambios en entidades](#probar-cambios-en-entidades)
-	- [Creación de bundles](#creación-de-bundles)
+- [Creación de bundles](#creación-de-bundles)
 
 # Entidades de contenido
 
@@ -115,12 +115,9 @@ drush updatedb --entity-updates
 
 
 
-
-
-
 ---
 
-## Creación de bundles
+# Creación de bundles
 
 
 Para generar un bundle podemos hacerlo asi
