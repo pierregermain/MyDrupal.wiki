@@ -20,8 +20,20 @@ Ficheros que hay que implementar:
 
  - Fichero: /src/Entity/MessageEntityInterface.php
  - Características:
-    - extiende de ContentEntityInterface, EntityChangedInterface y EntityOwnerInterface
+    - Extiende de ContentEntityInterface, EntityChangedInterface y EntityOwnerInterface
     - Por defecto drupal console nos deja el get y set de los campos name y created date
+    - Tenemos que  añadir nuestros getters y setters aqui de los campos que vayamos a crear
+
+2. Entidad Message
+ - Fichero: src/Entity/MessageEntity.php
+ - Extiende ContentEntityBase
+ - Implementa nuestra interfaz creada
+ - Contiene Annotations con la siguiente información
+    - base_table: Tabla donde se guardan las entidades creadas
+ - Cambios a ser realizadas:
+    - Cambiar `'label' = 'name'.` por `'label' = 'subject'`
+ - OJO: Los fields NO se añaden aqui!
+
 
 
 
