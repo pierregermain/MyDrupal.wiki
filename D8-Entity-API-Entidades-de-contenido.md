@@ -97,7 +97,13 @@ Ficheros involucrados (no hace falta modificarlos)
 
 
 
+## Probar cambios en entidades
 
+cuando hagamos cambios en entidades, para tomar los cambios sin tener que volver a instalar el módulo podemos ejecutar
+
+```
+drush updatedb --entity-updates
+```
 
 
 
