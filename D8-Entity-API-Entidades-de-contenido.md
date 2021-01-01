@@ -82,7 +82,7 @@ Ficheros involucrados (no hace falta modificarlos)
  - `src/MessageEntityTypeHtmlRouteProvider.php` Proveedor de rutas.
  - `src/MessageEntityTypeListBuilder.php` Genera la página de administración de tipos de mensajes.
  - `config/schema/mymodule_message_type.schema` Esquema de configuración.
-```
+
 
 6. Permisos
 
