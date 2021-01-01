@@ -36,6 +36,7 @@ Ficheros que hay que implementar:
    - Serán campos de base que no se pueden modificar desde la UI
    - Hacemos ajustes también al field "name"
    - Ejemplo: Añadir campo booleano
+   - Agregamos los setters y getters de los fields que vayamos a implementar.
 
 ```
     $fields['is_read'] = BaseFieldDefinition::create('boolean')
