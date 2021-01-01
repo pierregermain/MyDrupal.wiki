@@ -1,6 +1,6 @@
 # Entidades de contenido
 
-## Creación
+## Creación de Entidades de contenido
 
 Para generar una entidad de contenido lo más fácil es hacerlo con la **drupal console**
 
@@ -8,14 +8,22 @@ Para generar una entidad de contenido lo más fácil es hacerlo con la **drupal 
 drupal generate:entity:content
 ```
 
-Para generar un bundle podemos hacerlo asi
+Esto nos crea una entidad con su listado que admite operaciones CRUD. La entidad por defecto tiene las siguientes propiedades:
 
-```
-drupal generate:entity:bundle
-```
+ - 
+ - 
+
 
 ## Ejemplo
 
 
 
 
+## Creación de bundles
+
+
+Para generar un bundle podemos hacerlo asi
+
+```
+drupal generate:entity:bundle
+```
