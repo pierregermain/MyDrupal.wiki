@@ -10,14 +10,18 @@ drupal generate:entity:content
 
 Esto nos crea una entidad con su listado que admite operaciones CRUD. La entidad por defecto tiene las siguientes propiedades:
 
- - 
- - 
+## Ejemplo, creación de Entidad Message
+
+### Interfaz /src/Entity/MessageEntityInterface.php
+
+ - extiende de ContentEntityInterface, EntityChangedInterface y EntityOwnerInterface
 
 
-## Ejemplo
 
 
 
+
+---
 
 ## Creación de bundles
 
