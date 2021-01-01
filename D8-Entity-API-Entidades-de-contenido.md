@@ -66,6 +66,7 @@ Desde la Annotation de la Entidad creada podemos ver la parte de "handlers".
     - Fichero: src/MessageEntityListBuilder.php
       - Dicho fichero define los headers y rows
       - Aqui se añaden los campos que queramos mostrar
+      - OJO: Si vas a usar DI, no olvides implementar el constructor y la createInstance().
   - "MessageEntityForm": Podemos añadir validaciones necesarias.
   - "MessageEntityDeleteForm": No hace falta hacer nada. 
   - "MessageEntityViewsData": No hace falta hacer nada.
