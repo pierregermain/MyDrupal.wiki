@@ -33,6 +33,70 @@ Ficheros que hay que implementar:
  - Cambios a ser realizadas:
     - Cambiar `'label' = 'name'.` por `'label' = 'subject'`
  - OJO: Los fields se añaden en el método baseFieldDefinitions()
+   - Serán campos de base que no se pueden modificar desde la UI
+   - Hacemos ajustes también al field "name"
+   - Ejemplo: Añadir campo booleano
+
+```
+    $fields['is_read'] = BaseFieldDefinition::create('boolean')
+      ->setLabel(t('Read'))
+      ->setDescription(t('A boolean indicating whether the Message is read.'))
+      ->setDefaultValue(FALSE);
+```
+ - Ojo con usar nombres de fields reservados: https://dev.mysql.com/doc/refman/5.7/en/keywords.html
+ - Más información sobre creación de fields: https://www.drupal.org/docs/8/api/entity-api/defining-and-using-content-entity-field-definitions
+
+3. Definición de rutas y enlaces de menú
+
+ - Desde el Annotation de la entidad creada ( en el punto 2.) Drupal Console nos define:
+   - Links para hacer CRUD contra la Entidad
+   - Se define el "route_provider", dicho fichero en principio no hace falta modificarlo
+ - Además Drupal Console también nos habrá creado los links y menús en los siguientes ficheros
+```
+mymodule.links.menu.yml
+mymodule.links.task.yml
+mymodule.links.action.yml
+```
+
+4. Clase controladora de la entidad
+
+Desde la Annotation de la Entidad creada podemos ver la parte de "handlers".
+  - "list_builder" es el controlador que lista las entidades creadas
+    - Fichero: src/MessageEntityListBuilder.php
+      - Dicho fichero define los headers y rows
+      - Aqui se añaden los campos que queramos mostrar
+  - "MessageEntityForm": Podemos añadir validaciones necesarias.
+  - "MessageEntityDeleteForm": No hace falta hacer nada. 
+  - "MessageEntityViewsData": No hace falta hacer nada.
+
+5. Bundles
+
+En nuestro ejemplo usamos MessageEntityType. Esto define el tipo de mensaje. Es igual que la entidad de configuración (Ver: https://github.com/pierregermain/MyDrupal/wiki/D8-Entity-API#entidades-de-configuraci%C3%B3n)
+
+Ficheros involucrados (no hace falta modificarlos)
+
+ - `src/Entity/MessageEntityType.php` Clase principal de la entidad MessageType.
+ - `src/Entity/MessageEntityTypeInterface.php` Interfaz de la entidad.
+ - `src/Form/MessageEntityTypeForm.php` Formulario de creación/edición de tipos de mensajes.
+ - `src/Form/MessageEntityTypeDeleteForm.php` Formulario de eliminación de tipos de mensajes.
+ - `src/MessageEntityTypeHtmlRouteProvider.php` Proveedor de rutas.
+ - `src/MessageEntityTypeListBuilder.php` Genera la página de administración de tipos de mensajes.
+ - `config/schema/mymodule_message_type.schema` Esquema de configuración.
+```
+
+6. Permisos
+
+ - Fichero: mymodule.permissions.yml define los permisos, no hace falta modificarlo
+ - Fichero: src/MessageEntityAccessControlHandler.php usa los permisos, en principio no hace falta modificarlo
+
+7. Theming
+
+
+
+
+
+
+
 
 
 
