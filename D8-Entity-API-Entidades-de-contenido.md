@@ -32,7 +32,7 @@ Ficheros que hay que implementar:
     - base_table: Tabla donde se guardan las entidades creadas
  - Cambios a ser realizadas:
     - Cambiar `'label' = 'name'.` por `'label' = 'subject'`
- - OJO: Los fields NO se añaden aqui!
+ - OJO: Los fields se añaden en el método baseFieldDefinitions()
 
 
 
