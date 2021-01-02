@@ -125,3 +125,11 @@ Para generar un bundle podemos hacerlo asi
 ```
 drupal generate:entity:bundle
 ```
+
+La implementación de un nuevo bundle se realiza a través de archivos de configuración.
+
+ - Fichero: mymodule.schema.yml
+
+
+
+
