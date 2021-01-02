@@ -174,7 +174,7 @@ Por defecto Drupal console nos habrá creado el display para el formulario y las
 
 ### Creación de nodos
 
-Ya con esos ficheritos de configuración y volviendo a instalar el módulo seremos capaces de crear nodos del tipo bundle que hayamos elegido.
+Ya con esos ficheritos de configuración y volviendo a instalar el módulo seremos capaces de crear nodos del tipo bundle que hayamos elegido. OJO: Estamos creando NODOS, no tiene nada que ver con nuestra entidad creada anteriormnete (Es decir que no tiene las propiedades ni los fields que habíamos creado).
 
 ### Más información de interés
 
