@@ -99,11 +99,11 @@ Ficheros involucrados (no hace falta modificarlos)
 
 7. Theming
 
-
-
-(...)
-
-
+Ficheros:
+ - `templates/mymodule-message-content-add-list.html.twig` para listado de mensajes.
+ - `templates/mymodule-message.html.twig` para mostar un mensaje.
+    - `mymodule_message.page.inc` incluye preprocess para el template mymodule-message.html.twig
+ - `mymodule.module` incluye hook_theme y hook_theme_suggestions_HOOK() para hacer funcionar el theming
 
 ## Probar cambios en entidades
 
@@ -113,9 +113,13 @@ cuando hagamos cambios en entidades, para tomar los cambios sin tener que volver
 drush updatedb --entity-updates
 ```
 
+## Tabla base
 
+(...)
 
----
+## Integración con vistas
+
+(...)
 
 # Creación de bundles
 
@@ -125,3 +129,4 @@ Para generar un bundle podemos hacerlo asi
 ```
 drupal generate:entity:bundle
 ```
+
