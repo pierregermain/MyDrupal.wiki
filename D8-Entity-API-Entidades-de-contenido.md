@@ -99,11 +99,11 @@ Ficheros involucrados (no hace falta modificarlos)
 
 7. Theming
 
-
-
-(...)
-
-
+Ficheros:
+ - `templates/mymodule-message-content-add-list.html.twig` para listado de mensajes.
+ - `templates/mymodule-message.html.twig` para mostar un mensaje.
+    - `mymodule_message.page.inc` incluye preprocess para el template mymodule-message.html.twig
+ - `mymodule.module` incluye hook_theme y hook_theme_suggestions_HOOK() para hacer funcionar el theming
 
 ## Probar cambios en entidades
 
@@ -113,9 +113,13 @@ cuando hagamos cambios en entidades, para tomar los cambios sin tener que volver
 drush updatedb --entity-updates
 ```
 
+## Tabla base
 
+(...)
 
----
+## Integración con vistas
+
+(...)
 
 # Creación de bundles
 
@@ -129,7 +133,52 @@ drupal generate:entity:bundle
 La implementación de un nuevo bundle se realiza a través de archivos de configuración.
 
  - Fichero: mymodule.schema.yml
+ - Ubicación: /config/schema o /config/install
+
+Con drupal console podemos crear el bundle principal y nos lo dejará en la ubicación /config/install
+
+Recomendamos una vez generado ver si está bien "langcode" y "description"
+
+Los parámetros definidos en este archivo de configuración provienen del archivo /core/modules/node/config/schema/node.schema.yml:
+
+TODO: Menus
+
+### Desinstalación del CT
 
 
+Si quieres que se desinstale el CT creado al desinstalar el módulo nada mas tienens que añadir al yml file lo siguiente:
 
+```
+dependencies:
+  module:
+    - menu_ui
+  enforced:
+    module:
+      - mymodule
+```
+
+### Campos adicionales
+
+Por defecto drupal console nos instalar el campo "body". Dichos campos no son campos base por lo que se pueden modificar y quitar desde la UI.
+
+```
+/config/install/field.field.node.news.body.yml
+```
+
+TODO: Explicar de donde viene eso
+
+
+### Displays
+
+Por defecto Drupal console nos habrá creado el display para el formulario y las vistas default y display.
+
+### Creación de nodos
+
+Ya con esos ficheritos de configuración y volviendo a instalar el módulo seremos capaces de crear nodos del tipo bundle que hayamos elegido.
+
+### Más información de interés
+
+en el code base /core/profiles/standard/config/install
+
+y en https://www.drupal.org/docs/8/api/entity-api/programming-custom-fields-into-your-content-type
 
