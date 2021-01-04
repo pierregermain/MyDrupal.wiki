@@ -182,3 +182,26 @@ en el code base /core/profiles/standard/config/install
 
 y en https://www.drupal.org/docs/8/api/entity-api/programming-custom-fields-into-your-content-type
 
+# Modificar una entidad vista por el usuario
+
+Para ver todas las entidades existentes en nuestra instancia de drupal podemos correr el siguiente comando:
+
+```
+drush eval "print_r(array_keys(\Drupal::entityManager()->getDefinitions()));"
+```
+Una vez que sepamos el nombre de la entidad tenemos hooks para acceder a las entidades cuando sean cargadas o vistas.
+
+Por ejemplo para cuando un usuario de la web mire una entidad podemos usar el siguiente hook:
+
+```
+/**
+ * Implements hook_ENTITY_TYPE_view().
+ */
+function mymodule_myentity_view(array &$build,
+                                EntityInterface $entity,
+                                EntityViewDisplayInterface $display,
+                                $view_mode) {
+  dpm('Hola');
+  dpm($entity);
+}
+```
