@@ -213,3 +213,50 @@ function mymodule_myentity_view(array &$build,
   dpm($entity);
 }
 ```
+
+# Tipos de campos personalizados
+
+https://www.drupal.org/docs/8/api/entity-api/fieldtypes-fieldwidgets-and-fieldformatters
+
+Para definir un campo personalizado hay que realizar lo siguiente:
+
+1. Definir el *@FieldType* que extiende a FieldItemBase
+
+Carpeta: /src/Plugin/Field/FieldType
+
+En dicha carpeta metemos cada FieldType necesario cómo fichero independiente.
+
+Cada FieldType contiene:
+
+ - El annotation se define los siguientes parámetros:
+   - id
+   - label
+   - module
+   - description
+   - default_widget
+   - default_formatter
+ - FieldItemInterface::schema() que devuelve la estructura de la tabla en DB que necesita el FieldType. Puede devolver un array vacío para los casos en los que no necesitemos guardar datos en DB
+ - FieldItemInterface::propertyDefinitions() que hay que implementar si o si para devolver las propiedades del FieldType
+ - TypedData::getConstraints () Más info en (Validación de Entidades y campos)[#Validación-de-Entidades-y-campos]
+
+2. Definir el fichero de configuración mymodule.schema.yml dentro de /config/schema
+
+3. Definir @FieldWidget
+
+Carpeta: /src/Plugin/Field/FieldWidget
+
+El annotations tiene los siguientes parámetros:
+ - id
+ - label
+ - module
+ - field_types: Define los id's de los FieldTypes de los campos que aceptan dicho control
+
+
+
+
+
+
+# Validación de Entidades y campos
+
+
+
