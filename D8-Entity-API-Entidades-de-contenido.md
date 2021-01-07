@@ -220,7 +220,7 @@ https://www.drupal.org/docs/8/api/entity-api/fieldtypes-fieldwidgets-and-fieldfo
 
 Para definir un campo personalizado hay que realizar lo siguiente:
 
-1. Definir el *@FieldType* que extiende a FieldItemBase
+## 1. Definir el *@FieldType* que extiende a FieldItemBase
 
 Carpeta: /src/Plugin/Field/FieldType
 
@@ -239,9 +239,9 @@ Cada FieldType contiene:
  - FieldItemInterface::propertyDefinitions() que hay que implementar si o si para devolver las propiedades del FieldType
  - TypedData::getConstraints () Más info en (Validación de Entidades y campos)[#Validación-de-Entidades-y-campos]
 
-2. Definir el fichero de configuración mymodule.schema.yml dentro de /config/schema
+## 2. Definir el fichero de configuración mymodule.schema.yml dentro de /config/schema
 
-3. Definir @FieldWidget
+## 3. Definir @FieldWidget
 
 Carpeta: /src/Plugin/Field/FieldWidget
 
@@ -251,6 +251,9 @@ El annotations tiene los siguientes parámetros:
  - module
  - field_types: Define los id's de los FieldTypes de los campos que aceptan dicho control
 
+## 4. Definir @FieldFormatter
+
+Carpeta: /src/Plugin/Field/FieldFormatter
 
 
 
