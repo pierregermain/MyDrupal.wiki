@@ -2,7 +2,15 @@
 	- [Creación de Entidades de contenido](#creación-de-entidades-de-contenido)
 	- [Ejemplo](#ejemplo)
 	- [Probar cambios en entidades](#probar-cambios-en-entidades)
+	- [Tabla base](#tabla-base)
+	- [Integración con vistas](#integración-con-vistas)
 - [Creación de bundles](#creación-de-bundles)
+	- [Desinstalación del CT](#desinstalación-del-ct)
+	- [Campos adicionales](#campos-adicionales)
+	- [Displays](#displays)
+	- [Creación de nodos](#creación-de-nodos)
+	- [Más información de interés](#más-información-de-interés)
+- [Modificar una entidad vista por el usuario](#modificar-una-entidad-vista-por-el-usuario)
 
 # Entidades de contenido
 
