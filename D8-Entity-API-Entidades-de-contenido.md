@@ -223,32 +223,37 @@ function mymodule_myentity_view(array &$build,
 
 # Tipos de campos personalizados
 
-https://www.drupal.org/docs/8/api/entity-api/fieldtypes-fieldwidgets-and-fieldformatters
+Mas info en: https://www.drupal.org/docs/8/api/entity-api/fieldtypes-fieldwidgets-and-fieldformatters
 
 Para definir un campo personalizado hay que realizar lo siguiente:
 
 ## 1. Definir el *@FieldType* que extiende a FieldItemBase
 
-Carpeta: /src/Plugin/Field/FieldType
+Carpeta: `/src/Plugin/Field/FieldType`
 
-En dicha carpeta metemos cada FieldType necesario cómo fichero independiente.
+En dicha carpeta metemos cada FieldType necesario cómo fichero independiente. Por ejemplo: ColorItem.php
 
 Cada FieldType contiene:
 
- - El annotation se define los siguientes parámetros:
+ - El annotation que define los siguientes parámetros:
    - id
    - label
    - module
    - description
    - default_widget
    - default_formatter
- - FieldItemInterface::schema() que devuelve la estructura de la tabla en DB que necesita el FieldType. Puede devolver un array vacío para los casos en los que no necesitemos guardar datos en DB
- - FieldItemInterface::propertyDefinitions() que hay que implementar si o si para devolver las propiedades del FieldType
- - TypedData::getConstraints () Más info en [Validación de Entidades y campos](#validación-de-entidades-y-campos)
+ - *FieldItemInterface::schema()* que devuelve la estructura de la tabla en DB que necesita el FieldType. Puede devolver un array vacío para los casos en los que no necesitemos guardar datos en DB
+ - *FieldItemInterface::propertyDefinitions()* que hay que implementar si o si para devolver las propiedades del FieldType
+ - *TypedData::getConstraints()* Ver en [Validación de Entidades y campos](#validación-de-entidades-y-campos)
 
-## 2. Definir el fichero de configuración mymodule.schema.yml dentro de /config/schema
+## 2. Definir el fichero de configuración `mymodule.schema.yml` dentro de `/config/schema`
+Sirve para definir la configuración de cada campo
 
 ## 3. Definir @FieldWidget
+
+Sirve para por ejemplo desde la UI en *Structure > Content Types > Article > Manage form display > Tags* definir el Widget usado; En ese caso tiene entre otras opciones las posibilidades de usar "Autocomplete" y "Select List" cómo Widget.
+
+En nuestro ejemplo definimos un nuevo widget para poder añadir un código hexadecimal de color.  
 
 Carpeta: /src/Plugin/Field/FieldWidget
 
@@ -261,6 +266,9 @@ El annotations tiene los siguientes parámetros:
 ## 4. Definir @FieldFormatter
 
 Carpeta: /src/Plugin/Field/FieldFormatter
+
+Un ejemplo sería en *Structure > Content Types > Article > Manage display > Image* poder usar "Image" o "URL to Image"
+
 
 
 
