@@ -246,8 +246,11 @@ Cada FieldType contiene:
  - *FieldItemInterface::propertyDefinitions()* que hay que implementar si o si para devolver las propiedades del FieldType
  - *TypedData::getConstraints()* Ver en [Validación de Entidades y campos](#validación-de-entidades-y-campos)
 
-## 2. Definir el fichero de configuración `mymodule.schema.yml` dentro de `/config/schema`
-Sirve para definir la configuración de cada campo
+## 2. Definir el fichero de configuración 
+
+ - Carpeta: `/config/schema`
+ - Fichero: `mymodule.schema.yml`
+ - Sirve para definir la configuración de cada campo
 
 ## 3. Definir @FieldWidget
 
@@ -268,6 +271,24 @@ El annotations tiene los siguientes parámetros:
 Carpeta: /src/Plugin/Field/FieldFormatter
 
 Un ejemplo sería en *Structure > Content Types > Article > Manage display > Image* poder usar "Image" o "URL to Image"
+
+## 5. Configuraciones adicionales
+
+Tanto los campos en *Manage display* cómo en *Manage form display* pueden aceptar configuraciones adicionales.
+
+Métodos relacionados:
+ - `settingsForm()` Formulario para solicitar los valores de configuración.
+ - `defaultSettings()` Devuelve un array asociativo con los valores de configuración por defecto.
+ - `settingsSummary()` Muestra un resumen con información de los valores de configuración actuales.
+ - `getSetting(), getSettings(), setSetting(), setSettings()` Métodos get y set para obtener y almacenar valores de configuración.
+
+Estos métodos simplemente los usamos dentro de nuestra clase FieldWidget o FieldFormatter.
+
+
+
+```
+
+```
 
 
 
