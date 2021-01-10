@@ -11,6 +11,13 @@
 	- [Creación de nodos](#creación-de-nodos)
 	- [Más información de interés](#más-información-de-interés)
 - [Modificar una entidad vista por el usuario](#modificar-una-entidad-vista-por-el-usuario)
+- [Tipos de campos personalizados](#tipos-de-campos-personalizados)
+	- [1. Definir el *@FieldType* que extiende a FieldItemBase](#1-definir-el-fieldtype-que-extiende-a-fielditembase)
+	- [2. Definir el fichero de configuración mymodule.schema.yml dentro de /config/schema](#2-definir-el-fichero-de-configuración-mymoduleschemayml-dentro-de-configschema)
+	- [3. Definir @FieldWidget](#3-definir-fieldwidget)
+	- [4. Definir @FieldFormatter](#4-definir-fieldformatter)
+- [Validación de Entidades y campos](#validación-de-entidades-y-campos)
+
 
 # Entidades de contenido
 
