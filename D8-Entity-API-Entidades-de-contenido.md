@@ -244,7 +244,7 @@ Cada FieldType contiene:
    - default_formatter
  - FieldItemInterface::schema() que devuelve la estructura de la tabla en DB que necesita el FieldType. Puede devolver un array vacío para los casos en los que no necesitemos guardar datos en DB
  - FieldItemInterface::propertyDefinitions() que hay que implementar si o si para devolver las propiedades del FieldType
- - TypedData::getConstraints () Más info en (Validación de Entidades y campos)[#Validación-de-Entidades-y-campos]
+ - TypedData::getConstraints () Más info en [Validación de Entidades y campos](#validación-de-entidades-y-campos)
 
 ## 2. Definir el fichero de configuración mymodule.schema.yml dentro de /config/schema
 
