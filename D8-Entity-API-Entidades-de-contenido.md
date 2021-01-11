@@ -285,13 +285,18 @@ Métodos relacionados:
 Estos métodos simplemente los usamos dentro de nuestra clase FieldWidget o FieldFormatter.
 
 
+# Theming en Entidades
 
-```
+ - hook_entity_view(&$build, $entity, $display, $view_mode)
+ - hook_ENTITY_TYPE_view(&$build, $entity, $display, $view_mode)
+ - hook_entity_view_alter(&$build, $entity, $display)
+  - es posterior a hook_entity_view()
+  - alternativamente puedes usar hook_ENTITY_TYPE_view_alter(&$build, $entity, $display)
 
-```
 
+# Programación de taxonomías
 
-
+(...)
 
 
 
