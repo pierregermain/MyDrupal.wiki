@@ -13,10 +13,26 @@
 - [Modificar una entidad vista por el usuario](#modificar-una-entidad-vista-por-el-usuario)
 - [Tipos de campos personalizados](#tipos-de-campos-personalizados)
 	- [1. Definir el *@FieldType* que extiende a FieldItemBase](#1-definir-el-fieldtype-que-extiende-a-fielditembase)
-	- [2. Definir el fichero de configuración mymodule.schema.yml dentro de /config/schema](#2-definir-el-fichero-de-configuración-mymoduleschemayml-dentro-de-configschema)
+	- [2. Definir el fichero de configuración](#2-definir-el-fichero-de-configuración)
 	- [3. Definir @FieldWidget](#3-definir-fieldwidget)
 	- [4. Definir @FieldFormatter](#4-definir-fieldformatter)
+	- [5. Configuraciones adicionales](#5-configuraciones-adicionales)
+- [Theming en Entidades](#theming-en-entidades)
+- [Programación de taxonomías](#programación-de-taxonomías)
 - [Validación de Entidades y campos](#validación-de-entidades-y-campos)
+	- [Contstraints de base](#contstraints-de-base)
+	- [Ejemplo: LengthConstraint.php](#ejemplo-lengthconstraintphp)
+	- [Aplicación de constraints](#aplicación-de-constraints)
+		- [Validación a nivel de entidad](#validación-a-nivel-de-entidad)
+			- [A) En nuestro propio módulo](#a-en-nuestro-propio-módulo)
+				- [Relación de nuestra clase con una constraints](#relación-de-nuestra-clase-con-una-constraints)
+			- [B) Aplicación de constraints a entidades de otros módulos](#b-aplicación-de-constraints-a-entidades-de-otros-módulos)
+			- [Método Validate a nivel de entidad](#método-validate-a-nivel-de-entidad)
+		- [Validación a nivel de campo](#validación-a-nivel-de-campo)
+			- [A) Campo dentro de nuestro módulo](#a-campo-dentro-de-nuestro-módulo)
+			- [B) Entidad en nuestro módulo](#b-entidad-en-nuestro-módulo)
+			- [C) Campo fuera de nuestro módulo](#c-campo-fuera-de-nuestro-módulo)
+			- [Método Validate a nivel de campo](#método-validate-a-nivel-de-campo)
 
 
 # Entidades de contenido
@@ -323,6 +339,8 @@ Par encontrar constraints:
 
 ### Validación a nivel de entidad
 
+#### A) En nuestro propio módulo
+
   - Se usa cuando hay que hacer validaciones complejas donde suelen intervenir valores de varios campos.
   - Ejemplo: *modules/comment/src/Plugin/Validation/Constraint* donde tenemos la clase Validator y Constraint.
   - Con *coversFields()* le decimos que campos queremos validar
@@ -335,7 +353,7 @@ $this->context->buildViolation($constraint->messageNameTaken, ['%name' => $autho
   ->addViolation();
 ```
 
-#### Relación de nuestra clase con una constraints
+##### Relación de nuestra clase con una constraints
 
 Lo hacemo usando Annotations.
 
@@ -348,11 +366,45 @@ Ejemplo: */core/modules/comment/src/Entity/Comment.php*
 *  }
 *   ...
 ```
+ - Las llaves vacías indican que la constraint no requiere parámetros.
 
+#### B) Aplicación de constraints a entidades de otros módulos
+
+ - `hook_entity_type_alter(array &$entity_types)`
+
+```
+/**
+* Implements hook_entity_type_alter().
+*/
+function mymodule_entity_type_alter(array &$entity_types) {
+  $node_definition = $entity_types['node'];
+  $node_definition->addConstraint('ConstraintName', ['options']);
+}
+```
+
+#### Método Validate a nivel de entidad
+
+TODO: Mejorar ejemplo
+
+```
+$violations = $entity->validate();
+```
 
 ### Validación a nivel de campo
 
+#### A) Campo dentro de nuestro módulo
 
+#### B) Entidad en nuestro módulo
+
+#### C) Campo fuera de nuestro módulo
+
+#### Método Validate a nivel de campo
+
+TODO: Mejorar ejemplo
+
+```
+$violations = $entity->field_text->validate();
+```
 
 
 
