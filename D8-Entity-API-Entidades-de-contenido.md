@@ -19,7 +19,7 @@
 	- [5. Configuraciones adicionales](#5-configuraciones-adicionales)
 - [Theming en Entidades](#theming-en-entidades)
 - [Programación de taxonomías](#programación-de-taxonomías)
-- [Validación de Entidades y campos](#validación-de-entidades-y-campos)
+- [Constraints: Validación de Entidades y campos](#constraints-validación-de-entidades-y-campos)
 	- [Contstraints de base](#contstraints-de-base)
 	- [Ejemplo: LengthConstraint.php](#ejemplo-lengthconstraintphp)
 	- [Aplicación de constraints](#aplicación-de-constraints)
@@ -316,7 +316,7 @@ Estos métodos simplemente los usamos dentro de nuestra clase FieldWidget o Fiel
 
 
 
-# Validación de Entidades y campos
+# Constraints: Validación de Entidades y campos
  - Más info en: [Entity Validation API](https://www.drupal.org/node/2015613)
  - Se pueden en D8 validar entidades antes de ser guardadas independientemente del formulario usado.
  - Se usan las constraints de Symfony
