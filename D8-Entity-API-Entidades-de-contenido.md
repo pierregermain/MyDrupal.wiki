@@ -312,7 +312,77 @@ Estos métodos simplemente los usamos dentro de nuestra clase FieldWidget o Fiel
 
 # Programación de taxonomías
 
-(...)
+## Crear vocabularios desde yml files
+
+ - se hace desde /config/install
+ - Ejemplo: /config/install/taxonomy.vocabulary.tags.yml crea el vocabulario tags de article
+
+## Crear vocabulario desde código
+
+```
+use Drupal\taxonomy\Entity\Vocabulary;
+// ...
+Vocabulary::create([
+  'vid' => 'tags',
+  'name' => 'Tags',
+])->save();
+```
+
+## Crear terms
+
+```
+$term = Term::create(array(
+  'name' => t('General discussion'),
+  'description' => '',
+  'parent' => array(0),
+  'vid' => 'forums',
+  'forum_container' => 0,
+));
+$term->save();
+```
+
+## Crear campos de referencia a taxonomía
+
+Ejemplo: tags en artículo
+1. Habilitar campo para nodos: core/profiles/standard/config/install/field.storage.node.field_tags.yml
+2. Instanciar campo en bundle: core/profiles/standard/config/install/field.field.node.article.field_tags.yml
+
+## Acceso a taxonomías
+
+### Método 1: Usando tid
+
+```
+$term_storage = \Drupal::entityManager->getStorage('taxonomy_term');
+$term = $term_storage->load($tid);
+```
+
+### Método 2: Usando vid
+
+```
+$query = \Drupal::entityQuery('taxonomy_term');
+$query->condition('vid', "tags");
+$tids = $query->execute();
+$term_storage = \Drupal::entityManager->getStorage('taxonomy_term');
+$terms = $term_storage->loadMultiple($tids);
+```
+
+### Método 3: campos de referencia
+
+```
+foreach ($node->field_tags as $item) {
+  $term = $item->entity;
+  // $term->id()
+  // $term->label()
+}
+```
+
+### Método 4: Obtener árbol de jerarquía de términos
+
+```
+$term_storage = \Drupal::entityManager()->getStorage('taxonomy_term');
+$tree = $term_storage->loadTree('tags');
+```
+
 
 
 
