@@ -392,15 +392,12 @@ $term_storage = \Drupal::entityManager()->getStorage('taxonomy_term');
 $tree = $term_storage->loadTree('tags');
 ```
 
-
-
-
 # Constraints: Validación de Entidades y campos
  - Más info en: [Entity Validation API](https://www.drupal.org/node/2015613)
  - Se pueden en D8 validar entidades antes de ser guardadas independientemente del formulario usado.
  - Se usan las constraints de Symfony
 
-## Contstraints de base
+## Contstraints 
 
 Par encontrar constraints:
 
@@ -421,7 +418,7 @@ Par encontrar constraints:
 #### A) En nuestro propio módulo
 
   - Se usa cuando hay que hacer validaciones complejas donde suelen intervenir valores de varios campos.
-  - Ejemplo: *modules/comment/src/Plugin/Validation/Constraint* donde tenemos la clase Validator y Constraint.
+  - Ejemplo: *modules/comment/src/Plugin/Validation/Constraint* donde tenemos las clases Validator y Constraint.
   - Con *coversFields()* le decimos que campos queremos validar
  
 Las violaciones se generan con código de este tipo:
@@ -449,6 +446,8 @@ Ejemplo: */core/modules/comment/src/Entity/Comment.php*
 
 #### B) Aplicación de constraints a entidades de otros módulos
 
+Se hace usando el siguiente hook:
+
  - `hook_entity_type_alter(array &$entity_types)`
 
 ```
@@ -463,7 +462,7 @@ function mymodule_entity_type_alter(array &$entity_types) {
 
 #### Método Validate a nivel de entidad
 
-TODO: Mejorar ejemplo
+El validate se ejecuta de forma automática al guardar una entidad. Si queremos que se ejecute de forma manual se puede hacer de la siguiente forma. Esto nos devuelve las violaciones detectadas.
 
 ```
 $violations = $entity->validate();
@@ -471,15 +470,36 @@ $violations = $entity->validate();
 
 ### Validación a nivel de campo
 
+Se ejecutan cuando se guarda una entidad.
+
 #### A) Campo dentro de nuestro módulo
+
+Cuando creas un plugin tipo campo en un módulo puedes añadir directamente en el Annotation la constraint.
+
+Ejemplo: /core/modules/file/src/Plugin/Field/FieldType/FileItem.php usa la contraint en /core/modules/file/src/Plugin/Validation/Constraint/
+
+Otras formas de añadir una constraint:
+ - usando propertyDefinitions()
+ - usando getConstraints(): Este método nos devulve las constraints, pero podemos añadir nuevas.
+
 
 #### B) Entidad en nuestro módulo
 
+ - se añade desde baseFieldDefinitions()
+
+En este caso:
+
+ - El método addConstraint() se utiliza para añadir constraints que no tienen
+parámetros (UserMailUnique, UserMailRequiered, etc.).
+ - El método addPropertyConstraints() se utiliza para añadir constraints con
+parámetros, como es el caso de Range o Length.
+
 #### C) Campo fuera de nuestro módulo
 
-#### Método Validate a nivel de campo
+ - hook_entity_base_field_info_alter()
 
-TODO: Mejorar ejemplo
+
+#### Método Validate a nivel de campo
 
 ```
 $violations = $entity->field_text->validate();
