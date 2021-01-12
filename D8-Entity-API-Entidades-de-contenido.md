@@ -301,6 +301,59 @@ Estos métodos simplemente los usamos dentro de nuestra clase FieldWidget o Fiel
 
 
 # Validación de Entidades y campos
+ - Más info en: [Entity Validation API](https://www.drupal.org/node/2015613)
+ - Se pueden en D8 validar entidades antes de ser guardadas independientemente del formulario usado.
+ - Se usan las constraints de Symfony
+
+## Contstraints de base
+
+Par encontrar constraints:
+
+- Drupal: `core/lib/Drupal/Core/Validation/Plugin/Validation/Constraint`
+- Symfony: `vendor/symfony/validator/Constraints/`
+- buscando `@Constraint` en el código
+
+## Ejemplo: LengthConstraint.php
+
+ - Fichero: `lib/Drupal/Core/Validation/Plugin/Validation/Constraint/LengthConstraint.php`
+ - sobrescribe a la clase Length de Symfony
+ - usando *validatedBy()* le decimos a la la clase que realice la validación desde Symfony.
+
+## Aplicación de constraints
+
+### Validación a nivel de entidad
+
+  - Se usa cuando hay que hacer validaciones complejas donde suelen intervenir valores de varios campos.
+  - Ejemplo: *modules/comment/src/Plugin/Validation/Constraint* donde tenemos la clase Validator y Constraint.
+  - Con *coversFields()* le decimos que campos queremos validar
+ 
+Las violaciones se generan con código de este tipo:
+
+```
+$this->context->buildViolation($constraint->messageNameTaken, ['%name' => $author_name])
+  ->atPath('name')
+  ->addViolation();
+```
+
+#### Relación de nuestra clase con una constraints
+
+Lo hacemo usando Annotations.
+
+Ejemplo: */core/modules/comment/src/Entity/Comment.php*
+
+```
+*  ...
+*  constraints = {
+*    "CommentName" = {}
+*  }
+*   ...
+```
+
+
+### Validación a nivel de campo
+
+
+
 
 
 
