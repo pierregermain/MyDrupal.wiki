@@ -476,7 +476,8 @@ También se ejecutan cuando se guarda una entidad.
 
 Cuando creas un plugin tipo campo en un módulo puedes añadir directamente en el Annotation la constraint.
 
-Ejemplo: 
+Ejemplo:  
+
 /core/modules/file/src/Plugin/Field/FieldType/FileItem.php usa la constraint en  
 /core/modules/file/src/Plugin/Validation/Constraint/
 
