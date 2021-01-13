@@ -518,12 +518,13 @@ Ejemplo:
 entity.comment.edit_form:
   path: '/comment/{comment}/edit'
   defaults:
-  _title: 'Edit'
-  _entity_form: 'comment.default'
+    _title: 'Edit'
+    _entity_form: 'comment.default'
   requirements:
-  _entity_access: 'comment.update'
+    _entity_access: 'comment.update'
   comment: \d+
 ```
+donde _entity_access denota que al hacer update desde comment se tiene acceso a dicha ruta y el \d+ es un regex que dice que el parámetro debe incluir al menos un digito.
 
 
 
