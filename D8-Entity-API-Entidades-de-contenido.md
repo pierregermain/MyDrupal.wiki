@@ -478,11 +478,11 @@ Cuando creas un plugin tipo campo en un módulo puedes añadir directamente en e
 
 Ejemplo:  
 
-/core/modules/file/src/Plugin/Field/FieldType/FileItem.php usa la constraint en  
-/core/modules/file/src/Plugin/Validation/Constraint/
+`/core/modules/file/src/Plugin/Field/FieldType/FileItem.php` usa la constraint en  
+`/core/modules/file/src/Plugin/Validation/Constraint/`
 
 Otras formas de añadir una constraint:
- - usando propertyDefinitions()
+ - usando la función propertyDefinitions(): POdemos añadir a un campo `->addConstraint('Length', array('max' => 255))` por ejemplo
  - usando getConstraints(): Este método nos devulve las constraints, pero podemos añadir nuevas.
 
 
