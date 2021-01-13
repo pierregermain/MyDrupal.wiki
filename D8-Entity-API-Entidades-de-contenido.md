@@ -470,13 +470,13 @@ $violations = $entity->validate();
 
 ### Validación a nivel de campo
 
-Se ejecutan cuando se guarda una entidad.
+También se ejecutan cuando se guarda una entidad.
 
 #### A) Campo dentro de nuestro módulo
 
 Cuando creas un plugin tipo campo en un módulo puedes añadir directamente en el Annotation la constraint.
 
-Ejemplo: /core/modules/file/src/Plugin/Field/FieldType/FileItem.php usa la contraint en /core/modules/file/src/Plugin/Validation/Constraint/
+Ejemplo: /core/modules/file/src/Plugin/Field/FieldType/FileItem.php usa la constraint en /core/modules/file/src/Plugin/Validation/Constraint/
 
 Otras formas de añadir una constraint:
  - usando propertyDefinitions()
