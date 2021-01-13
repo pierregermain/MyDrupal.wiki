@@ -393,7 +393,9 @@ $tree = $term_storage->loadTree('tags');
 ```
 
 # Constraints: Validación de Entidades y campos
- - Más info en: [Entity Validation API](https://www.drupal.org/node/2015613)
+ - Más info en: 
+   - [Entity Validation API](https://www.drupal.org/node/2015613)
+   - https://www.drupal.org/docs/drupal-apis/entity-api/entity-validation-api/providing-a-custom-validation-constraint
  - Se pueden en D8 validar entidades antes de ser guardadas independientemente del formulario usado.
  - Se usan las constraints de Symfony
 
