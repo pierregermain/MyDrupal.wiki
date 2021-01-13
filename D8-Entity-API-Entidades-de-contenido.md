@@ -510,6 +510,21 @@ parámetros, como es el caso de Range o Length.
 $violations = $entity->field_text->validate();
 ```
 
+# Acceso a Entidades y Rutas
+
+Ejemplo:
+
+```
+entity.comment.edit_form:
+  path: '/comment/{comment}/edit'
+  defaults:
+  _title: 'Edit'
+  _entity_form: 'comment.default'
+  requirements:
+  _entity_access: 'comment.update'
+  comment: \d+
+```
+
 
 
 
