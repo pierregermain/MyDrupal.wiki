@@ -1,3 +1,4 @@
+- [Creación](#creación)
 - [Conectarse a la DB](#conectarse-a-la-db)
 - [Creación Schema](#creación-schema)
 - [Tipos de campos muy usados](#tipos-de-campos-muy-usados)
@@ -52,6 +53,11 @@
 - [Añadir DB al Settings](#añadir-db-al-settings)
 	- [Añadir DB en código](#añadir-db-en-código)
 
+# Creación
+
+ - utf8_spanish_ci
+ - utf8_general_ci
+ - utf8_unicode_ci
 
 # Conectarse a la DB
 
