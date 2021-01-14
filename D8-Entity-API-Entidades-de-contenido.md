@@ -68,7 +68,7 @@ Ficheros que hay que implementar:
  - Características:
     - Extiende de ContentEntityInterface, EntityChangedInterface y EntityOwnerInterface
     - Por defecto drupal console nos deja el get y set de los campos name y created date
-    - ~~??? Tenemos que  añadir nuestros getters y setters aqui de los campos que vayamos a crear ???~~
+    - Deberíamos añadir nuestros getters y setters aqui de los campos que vayamos a crear, y luego en la Entidad resultante ya los implementamos heredando dichos métodos. Pero esto no es obligatorio hacerlo, nada mas es más limpio.
 
 2. Entidad Message
  - Fichero: src/Entity/MessageEntity.php
