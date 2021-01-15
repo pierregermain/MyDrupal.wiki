@@ -1,1 +1,104 @@
-...
+# Configuration Management
+
+Use [Config Split](https://www.drupal.org/project/config_split) module to handle configurations.
+
+More info:
+
+ - [Configuration API overview](https://www.drupal.org/node/1667894)
+ - [Advanced Drupal 8 Configuration Management (CMI) Workflows](https://blog.liip.ch/archive/2017/04/07/advanced-drupal-8-cmi-workflows.html)
+ - [Drupal Con Vienna 2017 Advanced Configuration Management with Config Split](https://events.drupal.org/sites/default/files/slides/advanced_CM-config_split-DCvienna2017.pdf)
+
+## Folder Configurations Structure
+
+```
+config
+├── environments (Folder for environments split)
+│   └── base (Folder for base configurations shared between all sites)
+│   └── local (Specific configurations for local environment shared between all sites.)
+└── sync
+    ├── mysite.es (Specific configurations for mysite.es site)
+    ├── mysite.valencia (Specific configurations for mysite.valencia site)
+    └── base (Base configurations shared between all sites)
+```
+
+## Base Configurations
+
+This is where lives the main configurations.
+
+It corresponds to:
+
+ * the base configurations shared between all sites
+ * the "common" `sync` directory of a Drupal site (see variable `$config_directories['sync']`)
+
+## Site Specific Configurations
+
+ - Specific configurations per site are handle with [Config Split](https://www.drupal.org/project/config_split) module.
+
+ - Each site has its own "split" if necessary. To activate it, on the `settings.php` check that the split is active:
+
+    ```
+    $config['config_split.config_split.mysplit']['status'] = TRUE;
+    ```
+
+## Environment Specific Configurations
+
+ - Specific configurations per environment are handle with [Config Split](https://www.drupal.org/project/config_split) module.
+ - Each environment has its own "split" if necessary. To activate it, on the `settings.php` check that the split is active:
+
+   ```
+   $config['config_split.config_split.mysplit']['status'] = TRUE;
+   ```
+
+## Ignored Configurations
+
+ - To allow the client to contribute some specific part, the concerned configurations are ignored using the [Config Ignore](https://www.drupal.org/project/config_ignore) module.
+
+ - If you need default values to be installed you need to have the configuration yml file placed in the synchronization directory and you need to commit it.
+
+ - If this file is ignored by [Config Ignore](https://www.drupal.org/project/config_ignore) module it will be installed only during the module installation with `drush cim`.
+
+ - During the module installation process, the files under `mymodule/config` are ignored, only the files under the `sync` directory are taken into account.
+
+## Examples
+
+### I Added a field shared by all sites
+
+Just do as you usually do!
+
+ * Add your field on a site
+ * Export the config `drush --uri=mysite config:export`
+ * The configuration files should be on the base configurations folder `config/sync/base`
+
+### Added a field shared by all sites with different default values according to the site
+
+If you want to add a field shared by all sites with different default values
+according to the site.
+We talk about default values without translation.
+
+This will be a little bit more complicated:
+
+ * Add your field on a site: do not set the default value for the moment or set a default value that could be shared between all sites.
+ * Export the config `drush --uri=mysite config:export`
+ * The configuration files should be on the base configurations folder `config/sync/base`
+ * For the site that needs a specific default value:
+   * Update the config split configuration for the concerned site: add the concerned configurations files to the black list.
+   * Update the default value of your field
+   * Export the config `drush --uri=mysite config:export`
+   * The configuration files should be on the site specific configurations folder `config/sync/mysite`.
+     The config split configuration should be on the base configurations folder `config/sync/base` 
+
+### Enabled a module for all sites
+
+ * Enable the module on a site
+ * Export the config `drush --uri=mysite config:export`
+ * The configuration files should be on the base configurations folder `config/sync/base`
+ * Import the config for the others sites
+ * For each site run:
+   ```bash
+   $ drush --uri=mysite locale-check
+   $ drush --uri=mysite locale-update
+   $ drush --uri=mysite config:export
+   ```
+ * If you have finished just import the config for each site to be sure all sites are correctly synchronized.
+
+
