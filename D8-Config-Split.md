@@ -21,6 +21,37 @@ config
     └── base (Base configurations shared between all sites)
 ```
 
+## Crear una nueva configuración
+
+Imaginemos que tenemos las siguientes carpetas creadas:
+
+```
+├── sync
+    └── base
+    └── admin
+```
+
+Imaginemos que queremos crear una nueva configuración para "admin".
+Desde la UI de config Split le damos a "+Add Configuration Split Setting". Valores a ser rellenados antes de guardar:
+
+```
+Label: admin
+Active: Debe estar desactivado
+Folder: ../config/sync/admin
+```
+
+Una vez guardado, nos vamos al `settings.php` y activamos la configuración agregando:
+
+```
+$config['config_split.config_split.admin']['status'] = TRUE;
+
+```
+
+Ahora, si borras las cachés tendrás que ver en la UI de config split para admin el valor "active (overriden)"
+
+
+
+
 ## Base Configurations
 
 This is where lives the main configurations.
