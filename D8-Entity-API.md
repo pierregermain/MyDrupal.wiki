@@ -1,3 +1,5 @@
+Ir a [Entidades de contenido](https://github.com/pierregermain/MyDrupal/wiki/D8-Entity-API-Entidades-de-contenido)
+
 - [Introducción](#introducción)
 	- [Tipos de Entidades](#tipos-de-entidades)
 	- [Tipo Entidad (Entity Type)](#tipo-entidad-entity-type)
