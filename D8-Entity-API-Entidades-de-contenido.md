@@ -1,3 +1,5 @@
+Ir a [Entity Api](https://github.com/pierregermain/MyDrupal/wiki/D8-Entity-API)
+
 - [Entidades de contenido](#entidades-de-contenido)
 	- [Creación de Entidades de contenido](#creación-de-entidades-de-contenido)
 	- [Ejemplo](#ejemplo)
