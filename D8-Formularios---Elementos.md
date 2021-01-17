@@ -79,6 +79,8 @@ Características:
 
 ### #type
 
+Toma los valores textfield, select, email, submit, etc.
+
 ### #title, #title_display
 
 ```
