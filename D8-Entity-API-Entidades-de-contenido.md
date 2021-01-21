@@ -58,6 +58,13 @@ drupal generate:entity:content
 
 Esto nos crea una entidad con su listado que admite operaciones CRUD. La entidad por defecto tiene las siguientes propiedades:
 
+## Super Resumen para saber qué hacer para añadir un campo a una Entidad
+
+Para añadir un campo a una entidad se debe de realizar los siguiente:
+1. Añadir el campo a la interfaz
+2. Implementar el campo en la Entidad en baseFieldDefinitions()
+3. Añadir el campo en ListBuilder en el caso de que queramos que se muestre en el listado.
+
 ## Ejemplo
 
 Cómo ejemplo vamos a crear una Entidad llamada Message
