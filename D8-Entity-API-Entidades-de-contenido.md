@@ -94,6 +94,11 @@ Ficheros que hay que implementar:
    - Hacemos ajustes también al field "name"
    - Ejemplo: Añadir campo booleano
    - Agregamos los setters y getters de los fields que vayamos a implementar.
+   - Añadimos la definición del campo con BaseFieldDefinition
+
+Ejemplo de algunos campos:
+
+**Booleano**
 
 ```
     $fields['is_read'] = BaseFieldDefinition::create('boolean')
@@ -101,6 +106,27 @@ Ficheros que hay que implementar:
       ->setDescription(t('A boolean indicating whether the Message is read.'))
       ->setDefaultValue(FALSE);
 ```
+
+**text_long**
+
+```
+    $fields['content'] = BaseFieldDefinition::create('text_long')
+      ->setLabel(t('Content'))
+      ->setDescription(t('The content of the Message'))
+      ->setTranslatable(TRUE)
+      ->setDisplayOptions('view', array(
+        'label' => 'hidden',
+        'type' => 'text_default',
+        'weight' => 0,
+      ))
+      ->setDisplayConfigurable('view', TRUE)
+      ->setDisplayOptions('form', array(
+        'type' => 'text_textfield',
+        'weight' => 0,
+      ))
+      ->setDisplayConfigurable('form', TRUE);
+```
+
  - Ojo con usar nombres de fields reservados: https://dev.mysql.com/doc/refman/5.7/en/keywords.html
  - Más información sobre creación de fields: https://www.drupal.org/docs/8/api/entity-api/defining-and-using-content-entity-field-definitions
 
