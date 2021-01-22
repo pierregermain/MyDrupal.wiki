@@ -158,10 +158,20 @@ Ficheros:
 
 ## Probar cambios en entidades
 
-cuando hagamos cambios en entidades, para tomar los cambios sin tener que volver a instalar el módulo podemos ejecutar
+~~cuando hagamos cambios en entidades, para tomar los cambios sin tener que volver a instalar el módulo podemos ejecutar~~ Ya no se puede hacer.
 
 ```
 drush updatedb --entity-updates
+```
+
+
+
+alternativamente:
+
+```
+drupal entity:delete myentity --all
+drupal mou mymodule
+drupal moi mymodule
 ```
 
 ## Tabla base
