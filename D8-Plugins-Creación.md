@@ -1,3 +1,16 @@
+- [Plugins basados en Annotations](#plugins-basados-en-annotations)
+	- [1. Definir el gestor (Plugin Manager)](#1-definir-el-gestor-plugin-manager)
+	- [2. Registrar el servicio](#2-registrar-el-servicio)
+	- [3. Annotations](#3-annotations)
+	- [4. Definir el Interfaz del tipo de plugin](#4-definir-el-interfaz-del-tipo-de-plugin)
+	- [5. Definir la clase base](#5-definir-la-clase-base)
+	- [6 Crear plugins que extiendan la clase base](#6-crear-plugins-que-extiendan-la-clase-base)
+	- [7 Probar el plugin creado](#7-probar-el-plugin-creado)
+		- [Usar servicio sin POO](#usar-servicio-sin-poo)
+		- [Fichero routing](#fichero-routing)
+		- [Controlador](#controlador)
+
+
 Hay muchas formas de crear plugins, vamos a ver cómo crear plugins basados en Annotations.
 
 # Plugins basados en Annotations
