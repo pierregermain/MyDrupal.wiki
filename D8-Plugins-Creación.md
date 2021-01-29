@@ -15,6 +15,13 @@ Hay muchas formas de crear plugins, vamos a ver cómo crear plugins basados en A
 
 # Plugins basados en Annotations
 
+
+Podemos usar la consola para generar un plugin basado en annotations
+
+```
+drupal generate:plugin:type:annotation
+```
+
 Pasos:
 
 ## 1. Definir el gestor (Plugin Manager)
