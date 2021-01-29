@@ -118,6 +118,7 @@ class Fipsum extends Plugin {
 
  - Fichero: /src/Plugin/MypluginInterface.php
  - Definimos los métodos necesarios que debe usar cada plugin
+ - Drupal console nos crea este fichero
 
 ```
 <?php
