@@ -43,6 +43,12 @@ Ir a [Entidades de contenido](https://github.com/pierregermain/MyDrupal/wiki/D8-
 
 [Diagrama de tipo de Entidades](https://www.drupal.org/files/classDrupal_Entities.png)
 
+Listar entidades con drupal console
+
+```
+drupal de
+```
+
 ## Tipo Entidad (Entity Type)
 
  - Directorio: `/src/Entity`
