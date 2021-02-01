@@ -21,8 +21,6 @@ Podemos usar la consola para generar un plugin basado en annotations
 ```
 $ drupal generate:plugin:type:annotation
 
-$ drupal generate:plugin:type:annotation
-
  // Welcome to the Drupal Plugin Type Annotation generator
  Enter the module name [admin_toolbar]:
  > mymodule
