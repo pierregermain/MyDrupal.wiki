@@ -50,9 +50,9 @@ Pasos:
 
 ## 1. Definir el gestor (Plugin Manager)
 
+ - **Drupal console crea automáticamente este fichero**
  - Esta clase le dice a Drupal cómo se va a descubir el plugin. Por defecto sera por Annotations.  
  - Fichero: `modules/custom/mymodule_plugins/src/FipsumPluginManager.php`
- - Drupal console la crea automáticamente
 
 ```
 <?php
@@ -85,8 +85,8 @@ class FipsumPluginManager extends DefaultPluginManager {
 
 ## 2. Registrar el servicio
 
+ - **Drupal console crea automáticamente este fichero**
  - Fichero: `mymodule.services.yml`
- - Drupal console nos crea o actualiza el fichero
 
 ```
 services:
@@ -97,9 +97,9 @@ services:
 
 ## 3. Annotations
 
+ - **Drupal console la crea automáticamente**
  - Fichero: src/Annotation/Fipsum.php
  - Definimos propiedad @Annotation con sus atributos necesarios
- - Drupal console nos crea el fichero
 
 ```
 <?php
@@ -140,9 +140,9 @@ class Fipsum extends Plugin {
 
 ## 4. Definir el Interfaz del tipo de plugin
 
+ - **Drupal console crea automáticamente este fichero**
  - Fichero: /src/Plugin/MypluginInterface.php
  - Definimos los métodos necesarios que debe usar cada plugin
- - Drupal console nos crea este fichero
 
 ```
 <?php
@@ -164,9 +164,9 @@ interface FipsumInterface {
 
 ## 5. Definir la clase base
 
+ - **Drupal console crea automáticamente este fichero**
  - extiende PluginBase e implementa la interfaz definida anteriormente
  - Fichero: /src/FipsumBase.php
- - Drupal console nos crea este fichero
 
 ```
 <?php
@@ -189,8 +189,8 @@ abstract class FipsumBase extends PluginBase implements
 
 ## 6 Crear plugins que extiendan la clase base
 
+ - Drupal console **no** crea automáticamente estos ficheros.
  - Directorio contenedor: src/Plugin/Fipsum/
- - Esto no es creado por Drupal console
 
 Plugin 1:
 
