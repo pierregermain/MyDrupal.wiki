@@ -140,7 +140,7 @@ class Fipsum extends Plugin {
 
 ## 4. Definir el Interfaz del tipo de plugin
 
- - Drupal console crea automáticamente este fichero **sin** setters ni getters.
+ - **Drupal console** crea automáticamente este fichero **sin** setters ni getters.
  - Fichero: /src/Plugin/MypluginInterface.php
  - Definimos los métodos necesarios que debe usar cada plugin
 
@@ -164,7 +164,7 @@ interface FipsumInterface {
 
 ## 5. Definir la clase base
 
- - **Drupal console crea automáticamente este fichero**
+ - **Drupal console** crea automáticamente este fichero **sin** métodos.
  - extiende PluginBase e implementa la interfaz definida anteriormente
  - Fichero: /src/FipsumBase.php
 
