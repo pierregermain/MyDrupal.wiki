@@ -97,7 +97,7 @@ services:
 
 ## 3. Annotations
 
- - **Drupal console la crea automáticamente**
+ - **Drupal console crea automáticamente este fichero**
  - Fichero: src/Annotation/Fipsum.php
  - Definimos propiedad @Annotation con sus atributos necesarios
 
