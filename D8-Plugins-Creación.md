@@ -192,7 +192,7 @@ abstract class FipsumBase extends PluginBase implements
  - Drupal console **no** crea automáticamente estos ficheros.
  - Directorio contenedor: src/Plugin/Fipsum/
 
-Plugin 1:
+Plugin 1: `MymoduleIpsum.php`
 
 ```
 <?php
@@ -226,7 +226,8 @@ class mymoduleIpsum extends FipsumBase {
 ```
 
 
-Plugin 2:
+Plugin 2: `LoremIpsum.php`
+
 ```
 <?php
 
