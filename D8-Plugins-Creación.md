@@ -205,10 +205,8 @@ use Drupal\mymodule_plugins\FipsumBase;
  * Provides an mymoduleIpsum text.
  *
  * @Fipsum(
- *
-id = "mymodule_ipsum",
- *
-description = @Translation("mymodule Ipsum text")
+ * id = "mymodule_ipsum",
+ * description = @Translation("mymodule Ipsum text")
  * )
  */
 class mymoduleIpsum extends FipsumBase {
@@ -240,10 +238,8 @@ use Drupal\mymodule_plugins\FipsumBase;
  * Provides a LoremIpsum text.
  *
  * @Fipsum(
- *
-id = "lorem_ipsum",
- *
-description = @Translation("Lorem Ipsum text")
+ * id = "lorem_ipsum",
+ * description = @Translation("Lorem Ipsum text")
  * )
  */
 class LoremIpsum extends FipsumBase {
