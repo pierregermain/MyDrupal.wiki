@@ -19,7 +19,33 @@ Hay muchas formas de crear plugins, vamos a ver cómo crear plugins basados en A
 Podemos usar la consola para generar un plugin basado en annotations
 
 ```
-drupal generate:plugin:type:annotation
+$ drupal generate:plugin:type:annotation
+
+$ drupal generate:plugin:type:annotation
+
+ // Welcome to the Drupal Plugin Type Annotation generator
+ Enter the module name [admin_toolbar]:
+ > mymodule
+
+
+ Plugin type class name [ExamplePlugin]:
+ > MyPlugin
+
+ Plugin type machine name [my_plugin]:
+ > 
+
+ Plugin type label [My plugin]:
+ > 
+
+Generated or updated files
+ Generation path: /home/pierbert/public_html/be/be3/web
+ 1 - modules/custom/mymodule/src/Annotation/MyPlugin.php
+ 2 - modules/custom/mymodule/src/Plugin/MyPluginBase.php
+ 3 - modules/custom/mymodule/src/Plugin/MyPluginInterface.php
+ 4 - modules/custom/mymodule/src/Plugin/MyPluginManager.php
+ 5 - modules/custom/mymodule/mymodule.services.yml
+
+
 ```
 
 Pasos:
