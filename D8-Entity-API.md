@@ -248,6 +248,15 @@ $node_storage->delete([$id1 => $entity1, $id2 => $entity2]);
 $entity->delete();
 ```
 
+### Borrado con Entity Query
+
+```
+$query = \Drupal::entityQuery('my_custom_table')->condition('custom_field', $entity->id());
+$entity_ids = $query->execute();
+$storage = \Drupal::entityTypeManager()->getStorage('my_custom_table');
+$storage->delete($storage->loadMultiple($entity_ids));
+```
+
 ### Hooks al eliminar entidades
 
  - hook_ENTITY_TYPE_predelete($entity): Actúa antes de que se borre la entidad
