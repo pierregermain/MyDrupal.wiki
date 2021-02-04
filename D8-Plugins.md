@@ -67,6 +67,8 @@ class SimpleBlock extends BlockBase {
     - submit
     - default configuration
  - La info se guarda en el objeto de configuración `block.block.simpleblock`
+ - Este código se añade directamente al bloque que estaría en la ruta `src/Plugin/Block`
+
 
 ```
   public function blockForm($form, FormStateInterface $form_state) {
@@ -109,6 +111,7 @@ class SimpleBlock extends BlockBase {
 # Inyección de servicios en plugins
 
  - La clase plugin debe implementar [ContainerFactoryPluginInterface](https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Plugin!ContainerFactoryPluginInterface.php/interface/ContainerFactoryPluginInterface/8)
+ - Este ejemplo es un bloque que estaría en la ruta `src/Plugin/Block`
 
 
 Ejemplo:
