@@ -109,6 +109,48 @@ class SimpleBlock extends BlockBase {
 
 ```
 
+para usar la configuración desde el build:
+
+```
+  public function build() {
+    $node_number = $this->configuration['node_number'];
+    $block_message = $this->configuration['block_message'];
+    // 1
+    $build[] = [
+      '#markup' => '<h3>' . $this->t($block_message) . '</h3>',
+    ];
+    // 2a
+    $result = $this->database->select('forcontu_node_highlighted', 'f')
+      ->fields('f', ['nid'])
+      ->condition('highlighted', 1)
+      ->orderBy('nid', 'DESC')
+      ->range(0, $node_number)
+      ->execute();
+    // 2b
+    $list = [];
+    $node_storage = $this->entityTypeManager->getStorage('node');
+    // 2c
+    foreach($result as $record) {
+      $node = $node_storage->load($record->nid);
+      $list[] = $node->toLink($node->getTitle())->toRenderable();
+    }
+    if (empty($list)) {
+      $build[] = [
+        '#markup' => '<h3>' . $this->t('No results found') . '</h3>',
+      ];
+    } else {
+      // 2d
+      $build[] = [
+        '#theme' => 'item_list',
+        '#items' => $list,
+        '#cache' => ['max-age' => 0],
+      ];
+    }
+    return $build;
+  }
+
+```
+
 # Inyección de servicios en plugins
 
  - La clase plugin debe implementar [ContainerFactoryPluginInterface](https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Plugin!ContainerFactoryPluginInterface.php/interface/ContainerFactoryPluginInterface/8)
