@@ -1,24 +1,73 @@
 # Configuration Management
 
-Use [Config Split](https://www.drupal.org/project/config_split) module to handle configurations.
+Use the [Config Split](https://www.drupal.org/project/config_split) module to handle configurations.
 
 More info:
 
  - [Advanced Drupal 8 Configuration Management (CMI) Workflows](https://blog.liip.ch/archive/2017/04/07/advanced-drupal-8-cmi-workflows.html)
  - [Drupal Con Vienna 2017 Advanced Configuration Management with Config Split](https://events.drupal.org/sites/default/files/slides/advanced_CM-config_split-DCvienna2017.pdf)
 
-## Folder Configurations Structure
+# Estructura de las carpetas de configuración
+
+Primero creamos la estructura de las carpetas
 
 ```
 config
 ├── environments (Folder for environments split)
-│   └── base (Folder for base configurations shared between all sites)
+│   └── (???) base (Folder for base configurations shared between all sites)
 │   └── local (Specific configurations for local environment shared between all sites.)
-└── sync
+└── sites
     ├── mysite.es (Specific configurations for mysite.es site)
     ├── mysite.valencia (Specific configurations for mysite.valencia site)
     └── base (Base configurations shared between all sites)
 ```
+
+**Importante:** Cuando vayas a `/admin/config/development/configuration/config-split` todos los splits deben estar "Inactive".
+
+Lo que hacemos es activar cada configuración desde el settings.php
+
+## Activar una configuración pragmáticamente
+
+Cada sites o entorno tiene su propio settings.php donde poder activar / desactivar configuraciones (splits) al antojo:
+
+Por ejemplo para activar el split de dev en el settings.php debemos tener la siguiente línea:
+
+```
+$config['config_split.config_split.dev']['status'] = TRUE;
+```
+
+Cuando limpies las cachés verás en la pantalla de administración del config split "active (overriden)" para la configuración que hayas activado desde el settings.php
+
+## Ejemplo: Configuraciones para Live
+
+En Live solemos tener webforms y formularios custom. Estos no los queremos exportar en configuraciones.
+
+Para que ciertas configuraciones se excluyan podemos crear un split llamada "excluded".
+
+Desde la UI le decimos:
+ - que "files to exclude / greylist" sea webform.webform.* y contact.form.*
+ - no checkamos "Include dependent configuration for graylist"
+ - si checkamos " Split graylist only when different"
+
+Para activar el split llamado "excluded" metemos en el settings la siguiente línea:
+```
+$config['config_split.config_split.excluded']['status'] = TRUE;
+```
+
+En Live, ahora para hacer import de las configs se haría así:
+
+```
+drush cex #debería ignorar los excluded y meterlos al folder "excluded"
+drush cim #debería ignorar los excluded al importar
+```
+
+Si en local creas nuevos webforms y tienes el split "exluded" no activado podrás importar dichos webforms en Live.
+
+
+
+
+
+
 
 ## Crear una nueva configuración
 
