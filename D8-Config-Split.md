@@ -4,7 +4,6 @@ Use [Config Split](https://www.drupal.org/project/config_split) module to handle
 
 More info:
 
- - [Configuration API overview](https://www.drupal.org/node/1667894)
  - [Advanced Drupal 8 Configuration Management (CMI) Workflows](https://blog.liip.ch/archive/2017/04/07/advanced-drupal-8-cmi-workflows.html)
  - [Drupal Con Vienna 2017 Advanced Configuration Management with Config Split](https://events.drupal.org/sites/default/files/slides/advanced_CM-config_split-DCvienna2017.pdf)
 
