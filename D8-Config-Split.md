@@ -11,17 +11,60 @@ Más info:
 
 # Primeros pasos
 
-1. Exportar todo hacia "default" con drush cex (sin tener ningún split activado)
-2. Instalar config split
-3. Crear un split (desactivado)
-4. Configurar el split:
-  - Complete Split: Exporta a mi split las configuraciones seleccionadas. Usado por ejemplo para el módulo devel. Si en mi split devel esta activado => va estar activado si el split está activado.
-  - Conditional Split: Sólo exporta a mi split si he cambiado la configuración que está seleccionada. Usado por ejemplo para system.site.yml
-5. El split está desactivado
-6. Creamos las carpetas de los splits en nuestro sistema de ficheros
+## 1. Exportar default
+
+Exportar todo hacia "default" con drush cex (sin tener ningún split activado). Sólo debemos tener activado las cosas que van a estar activas en TODOS los sites.
+
+## 2. Instalar config split
+
+Instalar config split
+
+## 3. Crear un split
+
+Crear un split en modo desactivado.
+
+Dicho split al hacer drush cex va quedar exportado cómo `config_split.config_split.misplit.yml`
+
+## 4. Configurar el split:
+
+### Complete Split
+
+Exporta a mi split las configuraciones seleccionadas. Usado por ejemplo para el módulo devel. Si en mi split devel esta activado => va estar activado si el split está activado.
+
+En el yml file se queda tal que así para el caso de módulos:
+
+```
+module: {  }
+```
+
+Para el caso de configuraciones individuales se queda en el siguiente registro:
+
+```
+blacklist: { }
+```
 
 
+### Conditional Split
 
+Sólo exporta a mi split si he cambiado la configuración que está seleccionada. Usado por ejemplo para system.site.yml
+
+Esto en el yml file se queda registrado en el siguiente registro:
+
+```
+graylist: {  }
+```
+
+
+## 5. Crear carpetas
+
+El split está desactivado. Lo activaremos por el settings.php
+
+Creamos las carpetas de los splits en nuestro sistema de ficheros
+
+
+### 6. Weight
+
+Podemos asignar un peso a cada split para que se ejecuten en orden. Así el que mas peso tenga se ejecutará más tarde y será el que más tenga
 
 
 # Estructura de las carpetas de configuración
