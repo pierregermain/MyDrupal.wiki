@@ -12,14 +12,15 @@
 	- [Activar una configuración pragmáticamente](#activar-una-configuración-pragmáticamente)
 	- [Ejemplo: Configuraciones para Live](#ejemplo-configuraciones-para-live)
 	- [Crear una nueva configuración](#crear-una-nueva-configuración)
-	- [Base Configurations](#base-configurations)
+- [Base Configurations](#base-configurations)
 	- [Site Specific Configurations](#site-specific-configurations)
-	- [Environment Specific Configurations](#environment-specific-configurations)
-	- [Ignored Configurations](#ignored-configurations)
-	- [Examples](#examples)
-		- [I Added a field shared by all sites](#i-added-a-field-shared-by-all-sites)
+- [Environment Specific Configurations](#environment-specific-configurations)
+- [Ignored Configurations](#ignored-configurations)
+- [Examples](#examples)
+	- [I Added a field shared by all sites](#i-added-a-field-shared-by-all-sites)
 		- [Added a field shared by all sites with different default values according to the site](#added-a-field-shared-by-all-sites-with-different-default-values-according-to-the-site)
-		- [Enabled a module for all sites](#enabled-a-module-for-all-sites)
+	- [Enabled a module for all sites](#enabled-a-module-for-all-sites)
+
 
 # Config Split
 
@@ -183,7 +184,7 @@ Ahora, si borras las cachés tendrás que ver en la UI de config split para admi
 
 
 
-## Base Configurations
+# Base Configurations
 
 This is where lives the main configurations.
 
@@ -202,7 +203,7 @@ It corresponds to:
     $config['config_split.config_split.mysplit']['status'] = TRUE;
     ```
 
-## Environment Specific Configurations
+# Environment Specific Configurations
 
  - Specific configurations per environment are handle with [Config Split](https://www.drupal.org/project/config_split) module.
  - Each environment has its own "split" if necessary. To activate it, on the `settings.php` check that the split is active:
@@ -211,7 +212,7 @@ It corresponds to:
    $config['config_split.config_split.mysplit']['status'] = TRUE;
    ```
 
-## Ignored Configurations
+# Ignored Configurations
 
  - To allow the client to contribute some specific part, the concerned configurations are ignored using the [Config Ignore](https://www.drupal.org/project/config_ignore) module.
 
@@ -221,9 +222,9 @@ It corresponds to:
 
  - During the module installation process, the files under `mymodule/config` are ignored, only the files under the `sync` directory are taken into account.
 
-## Examples
+# Examples
 
-### I Added a field shared by all sites
+## I Added a field shared by all sites
 
 Just do as you usually do!
 
@@ -249,7 +250,7 @@ This will be a little bit more complicated:
    * The configuration files should be on the site specific configurations folder `config/sync/mysite`.
      The config split configuration should be on the base configurations folder `config/sync/base` 
 
-### Enabled a module for all sites
+## Enabled a module for all sites
 
  * Enable the module on a site
  * Export the config `drush --uri=mysite config:export`
