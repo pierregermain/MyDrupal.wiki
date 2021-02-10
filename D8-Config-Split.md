@@ -1,8 +1,8 @@
-# Configuration Management
+# Config Split
 
-Use the [Config Split](https://www.drupal.org/project/config_split) module to handle configurations.
+Usa [Config Split](https://www.drupal.org/project/config_split) para manejar configuraciones entre sites y entornos.
 
-More info:
+Más info:
 
  - [Advanced Drupal 8 Configuration Management (CMI) Workflows](https://blog.liip.ch/archive/2017/04/07/advanced-drupal-8-cmi-workflows.html)
  - [Drupal Con Vienna 2017 Advanced Configuration Management with Config Split](https://events.drupal.org/sites/default/files/slides/advanced_CM-config_split-DCvienna2017.pdf)
