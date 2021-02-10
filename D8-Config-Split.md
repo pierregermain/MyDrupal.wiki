@@ -15,7 +15,7 @@ Más info:
 2. Instalar config split
 3. Crear un split (desactivado)
 4. Configurar el split:
-  - Complete Split: Exporta a mi split las configuraciones seleccionadas. Usado por ejemplo para el módulo devel
+  - Complete Split: Exporta a mi split las configuraciones seleccionadas. Usado por ejemplo para el módulo devel. Si en mi split devel esta activado => va estar activado si el split está activado.
   - Conditional Split: Sólo exporta a mi split si he cambiado la configuración que está seleccionada. Usado por ejemplo para system.site.yml
 5. El split está desactivado
 6. Creamos las carpetas de los splits en nuestro sistema de ficheros
