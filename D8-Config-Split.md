@@ -1,3 +1,26 @@
+- [Config Split](#config-split)
+- [Primeros pasos](#primeros-pasos)
+	- [1. Exportar default](#1-exportar-default)
+	- [2. Instalar config split](#2-instalar-config-split)
+	- [3. Crear un split](#3-crear-un-split)
+	- [4. Configurar el split:](#4-configurar-el-split)
+		- [Complete Split](#complete-split)
+		- [Conditional Split](#conditional-split)
+	- [5. Crear carpetas](#5-crear-carpetas)
+		- [6. Weight](#6-weight)
+- [Estructura de las carpetas de configuración](#estructura-de-las-carpetas-de-configuración)
+	- [Activar una configuración pragmáticamente](#activar-una-configuración-pragmáticamente)
+	- [Ejemplo: Configuraciones para Live](#ejemplo-configuraciones-para-live)
+	- [Crear una nueva configuración](#crear-una-nueva-configuración)
+	- [Base Configurations](#base-configurations)
+	- [Site Specific Configurations](#site-specific-configurations)
+	- [Environment Specific Configurations](#environment-specific-configurations)
+	- [Ignored Configurations](#ignored-configurations)
+	- [Examples](#examples)
+		- [I Added a field shared by all sites](#i-added-a-field-shared-by-all-sites)
+		- [Added a field shared by all sites with different default values according to the site](#added-a-field-shared-by-all-sites-with-different-default-values-according-to-the-site)
+		- [Enabled a module for all sites](#enabled-a-module-for-all-sites)
+
 # Config Split
 
 Usa [Config Split](https://www.drupal.org/project/config_split) para manejar configuraciones entre sites y entornos.
