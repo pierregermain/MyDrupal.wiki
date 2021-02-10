@@ -6,6 +6,22 @@ Más info:
 
  - [Advanced Drupal 8 Configuration Management (CMI) Workflows](https://blog.liip.ch/archive/2017/04/07/advanced-drupal-8-cmi-workflows.html)
  - [Drupal Con Vienna 2017 Advanced Configuration Management with Config Split](https://events.drupal.org/sites/default/files/slides/advanced_CM-config_split-DCvienna2017.pdf)
+ - [La configuration dans Drupal et le module config_split](https://www.youtube.com/watch?v=qy_nq3_sbyM)
+
+# Primeros pasos
+
+1. Exportar todo hacia "default" con drush cex (sin tener ningún split activado)
+2. Instalar config split
+3. Crear un split (desactivado)
+4. Configurar el split:
+  - Complete Split: Exporta a mi split las configuraciones seleccionadas. Usado por ejemplo para el módulo devel
+  - Conditional Split: Sólo exporta a mi split si he cambiado la configuración que está seleccionada. Usado por ejemplo para system.site.yml
+5. El split está desactivado
+6. Creamos las carpetas de los splits en nuestro sistema de ficheros
+
+
+
+
 
 # Estructura de las carpetas de configuración
 
