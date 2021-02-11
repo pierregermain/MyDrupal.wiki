@@ -17,4 +17,3 @@ Formatos de texto por defecto en drupal:
  - Full HTML
  - Plain text
 
-p.259
