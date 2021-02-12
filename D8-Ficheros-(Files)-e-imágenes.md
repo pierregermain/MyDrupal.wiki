@@ -67,6 +67,19 @@ $filename = $file_system->basename($uri);
 
 ```
 
+```
+$file_system = \Drupal::service('file_system');
+
+// crea el directorio foo
+$file_system->mkdir('public://foo');
+
+// crea los directorios /bar/baz con permisos 755
+$file_system->mkdir('public://bar/baz', 0755, TRUE);
+
+// elimina el directorio foo
+$file_system->rmdir('public://foo');
+```
+
 ## Clases para trabajar con Ficheros
   - Ficheros no gestionados (Unmanaged):
     - file.inc
