@@ -73,7 +73,35 @@ class FilterBlackList extends FilterBase {
 }
 ```
 
+## Añadir un formulario de configuración del filtro
 
+Para añadir un formulario de configuración hay que añadir lo siguiente:
+ - En el annotation añadimos los valores por defecto
+```
+*settings = {
+*  "black_list" = "foo bar",
+*}
+```
+
+ - Añadimos el siguiente método
+
+```
+  public function settingsForm(array $form,
+                               FormStateInterface $form_state) {
+    $form['black_list'] = [
+      '#type' => 'textfield',
+      '#title' => $this->t('Black list'),
+      '#default_value' => $this->settings['black_list'],
+      '#description' => $this->t('A list of words to be banned
+(separated by space)'),
+    ];
+    return $form;
+  }
+```
+ - Para leer la configuración:
+```
+$black_list = explode(' ', $this->settings['black_list']);
+```
 
 
 
