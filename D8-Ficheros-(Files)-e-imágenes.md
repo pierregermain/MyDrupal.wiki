@@ -27,6 +27,7 @@ A saber:
  - Para activar la descarga privada se hace desde el settings.php con `$settings['file_private_path'] = '/home/username/private';`.
  - La idea es que la ruta privada esté fuera del alcance de drupal.
  - El acceso privado es menos eficiente que el público.
+ - para cambiar la ubicación de los ficheros públicos lo hacemos desde el settings.php descomentando `$settings['file_public_path'] = 'sites/default/files';`
 
 ## URIs
 
