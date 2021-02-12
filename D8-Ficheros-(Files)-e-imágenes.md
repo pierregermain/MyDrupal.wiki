@@ -27,7 +27,7 @@ A saber:
  - Para activar la descarga privada se hace desde el settings.php con `$settings['file_private_path'] = '/home/username/private';`.
  - La idea es que la ruta privada esté fuera del alcance de drupal.
  - El acceso privado es menos eficiente que el público.
- - para cambiar la ubicación de los ficheros públicos lo hacemos desde el settings.php descomentando `$settings['file_public_path'] = 'sites/default/files';`
+ - para cambiar la ubicación de los ficheros públicos lo hacemos desde el settings.php descomentando `$settings['file_public_path'] = 'sites/default/files';` donde la ruta no lleva barra al principio y es relativa a la instalación de drupal y debe ser accesible desde la web.
 
 ## URIs
 
@@ -40,14 +40,32 @@ Ejemplo:
 |---|---|
 | public://foo/bar/example.txt  | /sites/default/files/foo/bar/example.txt  |
 
-
 ## Tipos de ficheros en Drupal
- - Managed (Gestionados): Representados por Entidades
- - Unmanaged (No gestionados): No son entidades
+
+ - Managed (Gestionados): Representados por Entidades y gestionados con Entity API y los hooks de Drupal.
+ - Unmanaged (No gestionados): No son entidades y sólo se pueden gestionar con funciones nativas de PHP.
 
 ## Clase para trabajar con Ficheros 
 
-FileSystem
+Servicio: file_system ([FileSystem](https://api.drupal.org/api/drupal/core!lib!Drupal!Core!File!FileSystem.php/class/FileSystem/8))
+
+Ejemplo:
+
+```
+$file_system = \Drupal::service('file_system');
+
+$uri = 'private://foo/bar/example.txt';
+
+$directory = $file_system->dirname($uri);
+//devuelve: 'private://foo/bar'
+
+$scheme = $file_system->uriScheme($uri);
+//devuelve: 'private'
+
+$filename = $file_system->basename($uri);
+//devuelve: 'example.txt
+
+```
 
 ## Clases para trabajar con Ficheros
   - Ficheros no gestionados (Unmanaged):
