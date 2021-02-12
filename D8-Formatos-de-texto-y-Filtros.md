@@ -39,6 +39,40 @@
    - FilterInterface::TYPE_TRANSFORM_REVERSIBLE
    - FilterInterface::TYPE_TRANSFORM_IRREVERSIBLE
 
+ - Sólo hay que implementar el método process() para hacerlo funcionar.
+
+```
+<?php
+
+namespace Drupal\mymodule\Plugin\Filter;
+
+use Drupal\filter\FilterProcessResult;
+use Drupal\filter\Plugin\FilterBase;
+
+/**
+ * Provides a filter to replace words from a black list.
+ *
+ * @Filter(
+ * id = "filter_black_list",
+ * title = @Translation("Black list filter"),
+ * description = @Translation("Replaces all words from a black list"),
+ * type = Drupal\filter\Plugin\FilterInterface::TYPE_TRANSFORM_IRREVERSIBLE
+ * )
+ */
+class FilterBlackList extends FilterBase {
+
+  /**
+   * {@inheritdoc}
+   */
+  public function process($text, $langcode) {
+    $black_list = ['foo', 'bar'];
+    $filtered_text = str_replace($black_list, '*****', $text);
+    return new FilterProcessResult($filtered_text);
+  }
+
+}
+```
+
 
 
 
