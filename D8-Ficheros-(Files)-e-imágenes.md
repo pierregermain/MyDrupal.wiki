@@ -9,6 +9,20 @@
 
 # Trabajando con Ficheros en Drupal 8
 
+
+## Ficheros públicos y privados
+
+ - públicos: tiene una ruta que equivale a la carpeta real donde está almacenado 
+   (Ej. http://example.com/sites/default/files/fichero.txt)
+
+ - privados: No accesible directamente desde la web. Ruta se genera dinámicamente. 
+   (Ej. http://example.com/system/files/informes/informe2015.pdf)
+
+
+
+
+
+
 ## Tipos de ficheros en Drupal
  - Managed (Gestionados): Representados por Entidades
  - Unmanaged (No gestionados): No son entidades
