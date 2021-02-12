@@ -26,7 +26,7 @@
 
 ## Características de los filtros
 
- - Son plugins tipo @Filter
+ - Son plugins con el Annotation tipo @Filter
  - Extienden a [FilterBase](https://api.drupal.org/api/drupal/core!modules!filter!src!Plugin!FilterBase.php/class/FilterBase/8) que a su vez implemente [FilterInterface](https://api.drupal.org/api/drupal/core!modules!filter!src!Plugin!FilterInterface.php/interface/FilterInterface/8)
 
 ## Ejemplo: Crear un filtro que sustituya palabras de una lista con asteriscos
