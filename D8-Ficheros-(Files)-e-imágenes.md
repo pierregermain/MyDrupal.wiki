@@ -80,18 +80,22 @@ $file_system->mkdir('public://bar/baz', 0755, TRUE);
 $file_system->rmdir('public://foo');
 ```
 
-# (pagina 277)
 
-## Clases para trabajar con Ficheros
-  - Ficheros no gestionados (Unmanaged):
-    - file.inc
-  - Ficheros gestionados (Managed):
-    - File.php
+## Métodos para trabajar con ficheros
+
+  - Ficheros no gestionados (Unmanaged): (Libro III p. 277)
+    - [file.inc](https://api.drupal.org/api/drupal/core!includes!file.inc/group/file/8)
+
+  - Ficheros gestionados (Managed): (Libro III p. 280)
+    - [File.php](https://api.drupal.org/api/drupal/core!modules!file!src!Entity!File.php/class/File/8)
+    - tablas: 
+        - file_managed
+        - file.usage
 
 ## Hooks 
  - sólo para ficheros gestionados
 
-## Formularios: 
+## Formularios con ficheros: 
 
 ### Elementos
  - file:
@@ -99,7 +103,7 @@ $file_system->rmdir('public://foo');
     - unmanaged: file_save_upload()
  - managed_file
 
-### Pasos para formulario Unmanged: 
+### Pasos para crear formulario con ficheros no gestionados (unmanaged): 
  1. Crear ruta
  2. Crear/scr/Form/Unmanaged.php
  2. 
