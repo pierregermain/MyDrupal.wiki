@@ -103,7 +103,18 @@ Para añadir un formulario de configuración hay que añadir lo siguiente:
 $black_list = explode(' ', $this->settings['black_list']);
 ```
 
+# Enlaces de Interés 
 
+(no leído)
+
+Filter API overview
+https://www.drupal.org/docs/8/api/filter-api/overview
+Creating a custom filter in Drupal 8
+https://www.lullabot.com/articles/creating-a-custom-filter-in-drupal-8
+
+# Crear un formato de texto
+
+(no realizado)
 
 
 
