@@ -12,12 +12,21 @@
 
 ## Ficheros públicos y privados
 
+Tipos:
+
  - públicos: tiene una ruta que equivale a la carpeta real donde está almacenado 
    (Ej. http://example.com/sites/default/files/fichero.txt)
 
  - privados: No accesible directamente desde la web. Ruta se genera dinámicamente. 
    (Ej. http://example.com/system/files/informes/informe2015.pdf)
 
+A saber:
+
+ - Las rutas se configuran desde el settings.php y se pueden ver desde /admin/config/media/file-system.
+ - Por defecto sólo está activado la descarga pública de ficheros.
+ - Para activar la descarga privada se hace desde el settings.php con `$settings['file_private_path'] = '/home/username/private';`.
+ - La idea es que la ruta privada esté fuera del alcance de drupal.
+ - El acceso privado es menos eficiente que el público.
 
 ## URIs
 
