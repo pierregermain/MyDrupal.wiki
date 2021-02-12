@@ -47,7 +47,7 @@ Ejemplo:
 
 ## Clase para trabajar con Ficheros 
 
-Servicio: file_system ([FileSystem](https://api.drupal.org/api/drupal/core!lib!Drupal!Core!File!FileSystem.php/class/FileSystem/8))
+Servicio: file_system (clase [FileSystem](https://api.drupal.org/api/drupal/core!lib!Drupal!Core!File!FileSystem.php/class/FileSystem/8))
 
 Ejemplo:
 
