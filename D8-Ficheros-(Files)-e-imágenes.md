@@ -28,7 +28,7 @@ Ejemplo:
 
 | uri  | ruta  |
 |---|---|
-| public://foo/example.txt  | /sites/default/files/foo/bar/example.txt  |
+| public://foo/bar/example.txt  | /sites/default/files/foo/bar/example.txt  |
 
 
 ## Tipos de ficheros en Drupal
