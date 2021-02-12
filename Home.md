@@ -15,7 +15,7 @@
  - [Theming Modules](https://github.com/pierregermain/MyDrupal/wiki/D8-Theming-Modules)
  - [Entity API - Operaciones CRUD - Entidades de configuración](https://github.com/pierregermain/MyDrupal/wiki/D8-Entity-API)
  - [Entity API - Entidades de contenido](https://github.com/pierregermain/MyDrupal/wiki/D8-Entity-API-Entidades-de-contenido)
- - [Formatos de texto](https://github.com/pierregermain/MyDrupal/wiki/D8-Formatos-de-texto)
+ - [Formatos de texto y filtros](https://github.com/pierregermain/MyDrupal/wiki/D8-Formatos-de-texto-y-Filtros)
  - [Ficheros](https://github.com/pierregermain/MyDrupal/wiki/D8-Files)
 
 ## Backup drupal db
