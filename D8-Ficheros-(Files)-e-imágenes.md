@@ -80,7 +80,7 @@ $file_system->mkdir('public://bar/baz', 0755, TRUE);
 $file_system->rmdir('public://foo');
 ```
 
-#(pagina 277)
+# (pagina 277)
 
 ## Clases para trabajar con Ficheros
   - Ficheros no gestionados (Unmanaged):
