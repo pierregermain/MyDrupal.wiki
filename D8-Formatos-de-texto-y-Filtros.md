@@ -31,6 +31,16 @@
 
 ## Ejemplo: Crear un filtro que sustituya palabras de una lista con asteriscos
 
+ - Ubicación: /mymodule/src/Plugin/Filter/FilterBlackList.php
+
+ - Dentro del Annotation le decimos a @Filter de que tipo de filtro se trata. Podemos usar varios valores:
+   - FilterInterface::TYPE_HTML_RESTRICTOR
+   - FilterInterface::TYPE_MARKUP_LANGUAGE
+   - FilterInterface::TYPE_TRANSFORM_REVERSIBLE
+   - FilterInterface::TYPE_TRANSFORM_IRREVERSIBLE
+
+
+
 
 
 
