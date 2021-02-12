@@ -19,8 +19,16 @@
    (Ej. http://example.com/system/files/informes/informe2015.pdf)
 
 
+## URIs
 
+Al trabajar con ficheros expresamos las rutas en formato **scheme://target** donde:
+ - scheme puede ser public o private
 
+Ejemplo:
+
+| uri  | ruta  |
+|---|---|
+| public://foo/example.txt  | /sites/default/files/foo/bar/example.txt  |
 
 
 ## Tipos de ficheros en Drupal
