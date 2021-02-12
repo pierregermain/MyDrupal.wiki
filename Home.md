@@ -16,7 +16,7 @@
  - [Entity API - Operaciones CRUD - Entidades de configuración](https://github.com/pierregermain/MyDrupal/wiki/D8-Entity-API)
  - [Entity API - Entidades de contenido](https://github.com/pierregermain/MyDrupal/wiki/D8-Entity-API-Entidades-de-contenido)
  - [Formatos de texto y filtros](https://github.com/pierregermain/MyDrupal/wiki/D8-Formatos-de-texto-y-Filtros)
- - [Ficheros](https://github.com/pierregermain/MyDrupal/wiki/D8-Files)
+ - [Ficheros e imágenes](https://github.com/pierregermain/MyDrupal/wiki/D8-Ficheros-e-Im%C3%A1genes)
 
 ## Backup drupal db
 
