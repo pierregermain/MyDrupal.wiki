@@ -98,7 +98,7 @@ Para añadir un formulario de configuración hay que añadir lo siguiente:
     return $form;
   }
 ```
- - Para leer la configuración:
+ - Para leer la configuración desde el process:
 ```
 $black_list = explode(' ', $this->settings['black_list']);
 ```
