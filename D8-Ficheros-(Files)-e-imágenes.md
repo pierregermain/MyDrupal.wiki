@@ -1,11 +1,16 @@
 - [Trabajando con Ficheros en Drupal 8](#trabajando-con-ficheros-en-drupal-8)
+	- [Ficheros públicos y privados](#ficheros-públicos-y-privados)
+	- [URIs](#uris)
 	- [Tipos de ficheros en Drupal](#tipos-de-ficheros-en-drupal)
 	- [Clase para trabajar con Ficheros](#clase-para-trabajar-con-ficheros)
-	- [Clases para trabajar con Ficheros](#clases-para-trabajar-con-ficheros)
+	- [Métodos para trabajar con ficheros](#métodos-para-trabajar-con-ficheros)
 	- [Hooks](#hooks)
-	- [Formularios:](#formularios)
+	- [Formularios con ficheros:](#formularios-con-ficheros)
 		- [Elementos](#elementos)
-		- [Pasos para formulario Unmanged:](#pasos-para-formulario-unmanged)
+		- [Pasos para crear formulario con ficheros no gestionados (unmanaged):](#pasos-para-crear-formulario-con-ficheros-no-gestionados-unmanaged)
+			- [1. Crear ruta *.routing.yml](#1-crear-ruta-routingyml)
+			- [2. Crear/scr/Form/Unmanaged.php](#2-crearscrformunmanagedphp)
+
 
 # Trabajando con Ficheros en Drupal 8
 
