@@ -224,3 +224,11 @@ class Unmanaged extends FormBase {
 
 }
 ``` 
+
+### Pasos para crear Formulario con archivos gestionados
+
+#### 1. Crear el fichero routing
+
+#### 2. Crear el Formulario
+
+
