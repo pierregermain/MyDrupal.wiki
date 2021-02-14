@@ -170,9 +170,54 @@ mymodule.unmanaged:
 
 #### 2. Crear/scr/Form/Unmanaged.php
 
-(TODO)
+```
+<?php
 
+namespace Drupal\mymodule\Form;
 
+use Drupal\Core\File\FileSystemInterface;
+use Drupal\Core\Form\FormBase;
+use Drupal\Core\Form\FormStateInterface;
 
+class Unmanaged extends FormBase {
 
- 2. 
+  public function buildForm(array $form, FormStateInterface $form_state) {
+    $form['upload'] = [
+      '#type' => 'file',
+      '#title' => $this->t('PDF File'),
+      '#description' => $this->t('Upload a PDF File.'),
+    ];
+    $form['actions'] = ['#type' => 'actions'];
+    $form['actions']['submit'] = [
+      '#type' => 'submit',
+      '#value' => $this->t('Upload file'),
+    ];
+    return $form;
+  }
+
+  public function getFormId() {
+    return 'mymodule_unmanaged';
+  }
+
+  public function submitForm(array &$form,
+                             FormStateInterface $form_state) {
+    $directory = 'private://unmanaged';
+    $destination = $directory . '/unmanaged.pdf';
+
+    $file_system = \Drupal::service('file_system');
+    $file_system->prepareDirectory($directory, FileSystemInterface::CREATE_DIRECTORY);
+
+    // Get the file from the request
+    $all_files = \Drupal::request()->files->get('files', array());
+    $file = file_get_contents($all_files['upload']);
+
+    if ($file_system->saveData($file, $destination, FileSystemInterface::EXISTS_REPLACE)) {
+      \Drupal::messenger()->addStatus(t('File uploaded'));
+    }
+    else {
+      \Drupal::messenger()->addError(t('Error writing file.'));
+    }
+  }
+
+}
+``` 
