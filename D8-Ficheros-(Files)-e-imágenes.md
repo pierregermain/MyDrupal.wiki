@@ -8,9 +8,8 @@
 	- [Formularios con ficheros:](#formularios-con-ficheros)
 		- [Elementos](#elementos)
 		- [Pasos para crear formulario con ficheros no gestionados (unmanaged):](#pasos-para-crear-formulario-con-ficheros-no-gestionados-unmanaged)
-			- [1. Crear ruta *.routing.yml](#1-crear-ruta-routingyml)
-			- [2. Crear/scr/Form/Unmanaged.php](#2-crearscrformunmanagedphp)
-
+			- [1. Crear el route](#1-crear-el-route)
+			- [2. Crear el Formulario](#2-crear-el-formulario)
 
 # Trabajando con Ficheros en Drupal 8
 
@@ -156,7 +155,9 @@ hook_file_validate(Drupal\file\FileInterface $file);
 
 ### Pasos para crear formulario con ficheros no gestionados (unmanaged): 
 
-#### 1. Crear ruta *.routing.yml
+#### 1. Crear el route
+
+fichero:  mymodule.routing.yml
 
 ```
 mymodule.unmanaged:
@@ -168,7 +169,9 @@ mymodule.unmanaged:
     _permission: 'access content'
 ```
 
-#### 2. Crear/scr/Form/Unmanaged.php
+#### 2. Crear el Formulario
+
+Fichero: /scr/Form/Unmanaged.php
 
 ```
 <?php
