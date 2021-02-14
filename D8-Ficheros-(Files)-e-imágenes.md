@@ -84,26 +84,90 @@ $file_system->rmdir('public://foo');
 ## Métodos para trabajar con ficheros
 
   - Ficheros no gestionados (Unmanaged): (Libro III p. 277)
-    - [file.inc](https://api.drupal.org/api/drupal/core!includes!file.inc/group/file/8)
+    - [file.inc](https://api.drupal.org/api/drupal/core!includes!file.inc/group/file/8) Ahí vienen todos los métodos que se pueden usar. Muchos están deprecated por lo que hay que usar el servicio correspondiente.
+
+    Ejemplo:
+    ```
+    //localiza todas las plantillas en el módulo forum
+    $directory = \Drupal::root() . "/core/modules/forum";
+    $files = file_scan_directory($directory, '/\.twig$/');
+    ```
 
   - Ficheros gestionados (Managed): (Libro III p. 280)
     - [File.php](https://api.drupal.org/api/drupal/core!modules!file!src!Entity!File.php/class/File/8)
+    - Los métodos de `file.inc` se pueden aplicar a Ficheros Gestionados usando `$file_storage = \Drupal::entityTypeManager()->getStorage('file');`
+    - Podemos usar la interfaz [FileInterface](https://api.drupal.org/api/drupal/core!modules!file!src!FileInterface.php/interface/FileInterface/8)
     - tablas: 
-        - file_managed
+        - file_managed: Guarda información cómo fid, uuid, langcode, uid, filename, etc.
         - file.usage
+
+Ejemplo: Acceder al user_picture de un usuario
+
+```
+$currentUser = \Drupal::currentUser();
+$user_storage = \Drupal::entityTypeManager()->getStorage('user');
+$user = $user_storage->load($currentUser->id());
+
+$image_id = $user->get('user_picture')->first()->getValue()['target_id'];
+
+$file_storage = \Drupal::entityTypeManager()->getStorage('file');
+$image = $file_storage->load($image_id);
+$image_uri = $image->getFileUri();
+```
 
 ## Hooks 
  - sólo para ficheros gestionados
 
+Podemos usar los hooks genéricos de entidades (poniendo cómo type "file")
+
+```
+hook_ENTITY_TYPE_load($entities);
+hook_ENTITY_TYPE_create($entity);;
+hook_ENTITY_TYPE_presave($entity);
+hook_ENTITY_TYPE_insert($entity);
+hook_ENTITY_TYPE_update($entity);
+hook_ENTITY_TYPE_predelete($entity);
+hook_ENTITY_TYPE_delete($entity);
+```
+
+Además tenemos los siguientes hooks específicos:
+
+```
+hook_file_download($uri);
+hook_file_mimetype_mapping_alter(&$mapping);
+hook_file_copy(Drupal\file\FileInterface $file, Drupal\file\FileInterface $source);
+hook_file_move(Drupal\file\FileInterface $file, Drupal\file\FileInterface $source);
+hook_file_url_alter(&$uri);
+hook_file_validate(Drupal\file\FileInterface $file);
+```
+
 ## Formularios con ficheros: 
 
 ### Elementos
- - file:
+ - file: Según la función que usemos podremos elegir que "file" sea managed o no managed.
     - managed: file_managed_save_data()
     - unmanaged: file_save_upload()
- - managed_file
+ - managed_file: no necesitamos usar la función file_save_upload()
 
 ### Pasos para crear formulario con ficheros no gestionados (unmanaged): 
- 1. Crear ruta
- 2. Crear/scr/Form/Unmanaged.php
+
+#### 1. Crear ruta *.routing.yml
+
+```
+mymodule.unmanaged:
+  path: '/mymodule/files/unmanaged'
+  defaults:
+    _form: '\Drupal\mymodule\Form\Unmanaged'
+    _title: 'Unmanaged file upload'
+  requirements:
+    _permission: 'access content'
+```
+
+#### 2. Crear/scr/Form/Unmanaged.php
+
+(TODO)
+
+
+
+
  2. 
