@@ -336,6 +336,26 @@ Pasos:
    - Devolvemos el fichero con nombre private.pdf
    - Le decimos al navegador que no guarde el fichero en la caché
 ```
-
+/**
+ * Implements hook_file_download().
+ */
+function mymodule_file_download($uri) {
+  $file_system = \Drupal::service('file_system');
+  $directory = $file_system->dirname($uri);
+  if(strpos($directory, 'private://managed') !== FALSE) {
+    if (\Drupal::currentUser()->hasPermission('download private file')) {
+      // tiene acceso al archivo
+      return [
+        'Content-type' => 'application/pdf',
+        'Content-disposition' => 'attachment; filename="private.pdf"',
+        'Cache-Control' => 'private',
+      ];
+    } else {
+      return -1; // no tiene acceso
+    }
+  } else {
+    return NULL; //no gestionado por nuestro módulo
+  }
+}
 ```
 
