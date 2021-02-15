@@ -360,3 +360,5 @@ function mymodule_file_download($uri) {
 }
 ```
 
+# Presentación de imágenes con estilos
+
