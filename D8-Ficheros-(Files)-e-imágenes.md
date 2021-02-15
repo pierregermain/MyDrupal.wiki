@@ -314,3 +314,5 @@ class Managed extends FormBase {
 }
 ```
 
+# Control de permisos sobre archivos
+
