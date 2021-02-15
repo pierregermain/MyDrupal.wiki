@@ -230,10 +230,10 @@ class Unmanaged extends FormBase {
 #### 1. Crear el fichero routing
 
 ```
-forcontu_files.managed:
-  path: '/forcontu/files/managed'
+mymodule.managed:
+  path: '/mymodule/files/managed'
   defaults:
-    _form: '\Drupal\forcontu_files\Form\Managed'
+    _form: '\Drupal\mymodule\Form\Managed'
     _title: 'Managed file upload'
   requirements:
     _permission: 'access content'
@@ -241,6 +241,72 @@ forcontu_files.managed:
 
 #### 2. Crear el Formulario
 
+- Se crea campo tipo 'managed_file'.
+- Al subir el fichero por 'managed_file' el fichero queda guardado en la tabla 'file_managed' cómo temporal en estado status = 0.
+- Para que el fichero se quede guardado cómo status = 1 hay que añadirlo a la tabla 'file_usage'
+- Si queremos subir varios ficheros de golpe podemos usar la propiedad `'#multiple' => TRUE`
 
+```
+<?php
 
+namespace Drupal\mymodule\Form;
+
+use Drupal\Core\Form\FormBase;
+use Drupal\Core\Form\FormStateInterface;
+use Drupal\Core\Session\AccountInterface;
+use Drupal\file\FileUsage\DatabaseFileUsageBackend;
+use Symfony\Component\DependencyInjection\ContainerInterface;
+
+class Managed extends FormBase {
+
+  protected $currentUser;
+
+  protected $fileUsage;
+
+  public function __construct(AccountInterface $current_user,
+                              DatabaseFileUsageBackend $file_usage) {
+    $this->currentUser = $current_user;
+    $this->fileUsage = $file_usage;
+  }
+
+  public static function create(ContainerInterface $container) {
+    return new static(
+      $container->get('current_user'),
+      $container->get('file.usage')
+    );
+  }
+
+  public function buildForm(array $form, FormStateInterface $form_state) {
+    $form['upload'] = [
+      '#title' => $this->t('Upload file'),
+      '#type' => 'managed_file',
+      '#upload_location' => 'public://managed',
+      '#upload_validators' => [
+        'file_validate_extensions' => ['pdf'],
+      ],
+      '#required' => TRUE,
+    ];
+    $form['actions'] = ['#type' => 'actions'];
+    $form['actions']['submit'] = [
+      '#type' => 'submit',
+      '#value' => $this->t('Upload file'),
+    ];
+    return $form;
+  }
+
+  public function getFormId() {
+    return 'mymodule_managed';
+  }
+
+  public function submitForm(array &$form, FormStateInterface $form_state) {
+    $file_storage =
+      \Drupal::entityTypeManager()->getStorage('file');
+    foreach ($form_state->getValue('upload') as $fid) {
+      $file = $file_storage->load($fid);
+      $this->fileUsage->add($file, 'mymodule', 'user', $this->currentUser->id(), 1);
+    }
+  }
+
+}
+```
 
