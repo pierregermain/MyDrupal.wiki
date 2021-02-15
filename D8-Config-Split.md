@@ -71,8 +71,8 @@ blacklist: { }
 
 Pasos:
 1. Instala el módulo
-2. Haz el complete split para dicho módulo desde la UI
-3. Haz drush cex. El módulo sólo debe estar activo para el split que seleccionaste.
+2. Haz el complete split para dicho módulo desde la UI. Mira que esté bien configurado cada split.
+3. Haz drush cex. El módulo sólo debe estar activo para el split que seleccionaste. Cool!
 
 ### Conditional Split
 
