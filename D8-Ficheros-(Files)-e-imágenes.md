@@ -416,7 +416,10 @@ Alternativamente usar https://www.drupal.org/project/twig_tweak:
 
 # Efecto de Imágen personalizado
 
-Libro III p. 290
+Más info en Libro III p. 290
+
+Ejemplo:
+https://api.drupal.org/api/drupal/core!modules!image!src!Plugin!ImageEffect!DesaturateImageEffect.php/class/DesaturateImageEffect/8
 
 
 
