@@ -18,6 +18,7 @@
  - [Entity API - Entidades de contenido](https://github.com/pierregermain/MyDrupal/wiki/D8-Entity-API-Entidades-de-contenido)
  - [Formatos de texto y filtros](https://github.com/pierregermain/MyDrupal/wiki/D8-Formatos-de-texto-y-Filtros)
  - [Ficheros e imágenes](https://github.com/pierregermain/MyDrupal/wiki/D8-Ficheros-(Files)-e-im%C3%A1genes)
+ - [Sistema de Búsqueda (Search)](https://github.com/pierregermain/MyDrupal/wiki/D8-Sistema-de-B%C3%BAsqueda-(Search))
 
 ## Backup drupal db
 
