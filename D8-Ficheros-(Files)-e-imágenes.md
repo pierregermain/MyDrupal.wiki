@@ -316,3 +316,19 @@ class Managed extends FormBase {
 
 # Control de permisos sobre archivos
 
+Pasos:
+
+1. Crear el fichero de permisos
+
+```
+'download private file':
+  title: Download private file
+  description: Allow users to download private files
+```
+
+2. Usar hook_file_download($uri)
+
+```
+...
+```
+
