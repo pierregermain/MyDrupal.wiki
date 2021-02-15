@@ -229,6 +229,18 @@ class Unmanaged extends FormBase {
 
 #### 1. Crear el fichero routing
 
+```
+forcontu_files.managed:
+  path: '/forcontu/files/managed'
+  defaults:
+    _form: '\Drupal\forcontu_files\Form\Managed'
+    _title: 'Managed file upload'
+  requirements:
+    _permission: 'access content'
+```
+
 #### 2. Crear el Formulario
+
+
 
 
