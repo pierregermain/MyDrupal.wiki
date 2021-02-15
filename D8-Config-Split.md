@@ -67,6 +67,12 @@ Para el caso de configuraciones individuales se queda en el siguiente registro:
 blacklist: { }
 ```
 
+#### Ejemplo: Quiero activar un módulo en un split
+
+Pasos:
+1. Instala el módulo
+2. Haz el complete split para dicho módulo desde la UI
+3. Haz drush cex. El módulo sólo debe estar activo para el split que seleccionaste.
 
 ### Conditional Split
 
