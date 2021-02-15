@@ -13,6 +13,7 @@
 		- [Pasos para crear Formulario con archivos gestionados](#pasos-para-crear-formulario-con-archivos-gestionados)
 			- [1. Crear el fichero routing](#1-crear-el-fichero-routing)
 			- [2. Crear el Formulario](#2-crear-el-formulario-1)
+- [Control de permisos sobre archivos](#control-de-permisos-sobre-archivos)
 
 
 # Trabajando con Ficheros en Drupal 8
