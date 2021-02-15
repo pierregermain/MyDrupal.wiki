@@ -14,6 +14,11 @@
 			- [1. Crear el fichero routing](#1-crear-el-fichero-routing)
 			- [2. Crear el Formulario](#2-crear-el-formulario-1)
 - [Control de permisos sobre archivos](#control-de-permisos-sobre-archivos)
+- [Presentación de imágenes con estilos](#presentación-de-imágenes-con-estilos)
+	- [En render array](#en-render-array)
+	- [En enlaces](#en-enlaces)
+	- [En Twig](#en-twig)
+- [Efecto de Imágen personalizado](#efecto-de-imágen-personalizado)
 
 
 # Trabajando con Ficheros en Drupal 8
@@ -361,4 +366,57 @@ function mymodule_file_download($uri) {
 ```
 
 # Presentación de imágenes con estilos
+
+## En render array
+
+```
+$build['image'] = [
+  '#theme' => 'image_style',
+  '#style_name' => 'thumbnail',
+  '#uri' => $image_uri,
+];
+```
+donde:
+ - #theme es la plantilla
+ - #style_name es el nombre del estilo a ser usado
+
+Atributos disponibles:
+ - #width y #height
+ - #title
+ - #alt
+
+
+
+## En enlaces
+
+```
+$style = \Drupal::entityTypeManager()->getStorage('image_style')->load('thumbnail');
+$url = $style->buildUrl('public://image.png');
+```
+
+## En Twig
+
+```
+{% set test_image = {
+  '#theme':'image_style',
+  '#style_name': 'thumbnail',
+  '#uri':'public://images/foo.jpg,
+  '#alt':'Some text',
+  '#attributes': { class: 'foo bar' },
+} %}
+
+{{ test_image }}
+```
+
+Alternativamente usar https://www.drupal.org/project/twig_tweak:
+
+```
+{{ 'public://images/foo.jpg' | image_style('thumbnail') }}
+```
+
+# Efecto de Imágen personalizado
+
+Libro III p. 290
+
+
 
