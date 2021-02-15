@@ -10,6 +10,10 @@
 		- [Pasos para crear formulario con ficheros no gestionados (unmanaged):](#pasos-para-crear-formulario-con-ficheros-no-gestionados-unmanaged)
 			- [1. Crear el route](#1-crear-el-route)
 			- [2. Crear el Formulario](#2-crear-el-formulario)
+		- [Pasos para crear Formulario con archivos gestionados](#pasos-para-crear-formulario-con-archivos-gestionados)
+			- [1. Crear el fichero routing](#1-crear-el-fichero-routing)
+			- [2. Crear el Formulario](#2-crear-el-formulario-1)
+
 
 # Trabajando con Ficheros en Drupal 8
 
