@@ -328,7 +328,14 @@ Pasos:
 
 2. Usar hook_file_download($uri)
 
+ - Con hook_file_download($uri) también se pueden añadir cabeceras adicionales al archivo (nombre de archivo, tipo MIME, forzar descarga, etc.)
+ - En este ejemplo comprobamos:
+   - Que el fichero esté en la carpeta managed 
+   - Que el usuario tenga permiso "download private file"
+ - En este ejemplo:
+   - Devolvemos el fichero con nombre private.pdf
+   - Le decimos al navegador que no guarde el fichero en la caché
 ```
-...
+
 ```
 
