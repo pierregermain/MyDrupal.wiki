@@ -46,7 +46,7 @@ function mymodule_node_update_index(\Drupal\node\NodeInterface $node) {
  - Actúa cuando el nodo está siendo mostrado como resultado de una búsqueda.
  - API: https://api.drupal.org/api/drupal/core!modules!node!node.api.php/function/hook_node_search_result/8
 
-Ejemplo:
+Ejemplo: Añadir un texto a los resultados de búsqueda
 
 ```
 /**
