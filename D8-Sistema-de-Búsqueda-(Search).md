@@ -86,3 +86,21 @@ function mymodule_node_search_result(\Drupal\node\NodeInterface $node) {
 
 
 ## 2. Páginas de búsquedas personalizadas
+
+ - Tipo de Plugin: @SearchPlugin
+
+Se puede extender una de las siguientes dos clases:
+ - 1. [SearchPluginBase](https://api.drupal.org/api/drupal/core!modules!search!src!Plugin!SearchPluginBase.php/class/SearchPluginBase/8) para búsquedas simples
+ - 2. [ConfigurableSearchPluginBase](https://api.drupal.org/api/drupal/core!modules!search!src!Plugin!ConfigurableSearchPluginBase.php/class/ConfigurableSearchPluginBase/8) para poder hacer configuraciones en la UI de la búsqueda
+
+### Búsqueda simple con SearchPluginBase
+
+ - Sólo necesitamos implementar el execute
+
+```
+
+```
+
+
+
+
