@@ -6,10 +6,8 @@
 		- [B) hook_node_search_result()](#b-hook_node_search_result)
 			- [Modificación del twig](#modificación-del-twig)
 	- [2. Páginas de búsquedas personalizadas](#2-páginas-de-búsquedas-personalizadas)
+		- [Búsqueda simple con SearchPluginBase](#búsqueda-simple-con-searchpluginbase)
 
-# Introducción
- - Para activar búsquedas en Drupal hay que activar el módulo **Search**.
- - Cron realiza la indexación de nuestro sitio.
 
 # Módulo Search
 
