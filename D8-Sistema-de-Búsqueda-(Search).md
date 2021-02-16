@@ -25,8 +25,20 @@ Hooks asociados a la búsqueda de nodos:
  - Actúa cuando el nodo está siendo indexado
 
 
-[API](https://api.drupal.org/api/drupal/core!modules!node!node.api.php/function/hook_node_update_index/8)): hook_node_update_index(\Drupal\node\NodeInterface $node)
+Link API: [hook_node_update_index](https://api.drupal.org/api/drupal/core!modules!node!node.api.php/function/hook_node_update_index/8): 
+Definición Hook: hook_node_update_index(\Drupal\node\NodeInterface $node)
 
+Ejemplo:
+```
+/**
+ * Implements hook_node_update_index().
+ */
+function forcontu_search_node_update_index(\Drupal\node\NodeInterface $node) {
+  if($node->isPromoted()) {
+    return 'promocionado';
+  }
+}
+```
 
 
 ### hook_node_search_result()
