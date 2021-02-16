@@ -20,12 +20,12 @@ Hooks asociados a la búsqueda de nodos:
 
 - tendremos que implementar estos hooks cuando se desea indexar información no visible.
 
-### hook_node_update_index()
+### hook_node_update_index
 
  - Actúa cuando el nodo está siendo indexado
 
 
-API: [hook_node_update_index](https://api.drupal.org/api/drupal/core!modules!node!node.api.php/function/hook_node_update_index/8)(\Drupal\node\NodeInterface $node)
+[API](https://api.drupal.org/api/drupal/core!modules!node!node.api.php/function/hook_node_update_index/8)): hook_node_update_index(\Drupal\node\NodeInterface $node)
 
 
 
