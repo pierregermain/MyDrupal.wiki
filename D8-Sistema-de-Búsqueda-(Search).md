@@ -25,7 +25,7 @@ Hooks asociados a la búsqueda de nodos:
  - Actúa cuando el nodo está siendo indexado
 
 
-API: [hook_node_update_index(\Drupal\node\NodeInterface $node)](https://api.drupal.org/api/drupal/core!modules!node!node.api.php/function/hook_node_update_index/8)
+API: [hook_node_update_index](https://api.drupal.org/api/drupal/core!modules!node!node.api.php/function/hook_node_update_index/8)(\Drupal\node\NodeInterface $node)
 
 
 
@@ -36,4 +36,4 @@ API: [hook_node_update_index(\Drupal\node\NodeInterface $node)](https://api.drup
 
 
 
-## 2. [Páginas de búsqueda personalizadas](#Paginas-de-busqueda-personalizadas)
+## 2. Páginas de búsquedas personalizadas
