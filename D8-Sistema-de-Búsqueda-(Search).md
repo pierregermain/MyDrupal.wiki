@@ -23,10 +23,8 @@ Hooks asociados a la búsqueda de nodos:
 ### hook_node_update_index
 
  - Actúa cuando el nodo está siendo indexado
-
-
-Link API: [hook_node_update_index](https://api.drupal.org/api/drupal/core!modules!node!node.api.php/function/hook_node_update_index/8): 
-Definición Hook: hook_node_update_index(\Drupal\node\NodeInterface $node)
+ - Link API: [hook_node_update_index](https://api.drupal.org/api/drupal/core!modules!node!node.api.php/function/hook_node_update_index/8): 
+ - Definición Hook: hook_node_update_index(\Drupal\node\NodeInterface $node)
 
 Ejemplo:
 ```
