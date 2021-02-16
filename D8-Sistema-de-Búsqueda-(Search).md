@@ -14,7 +14,22 @@ Tablas:
 
 ## 1. Usando hooks para búsqueda de nodos
 
-Implementando **hook_node_update_index()** y **hook_node_search_result()** se puede alterar la búsqueda e indexación de nodos.
+Hooks asociados a la búsqueda de nodos:
+ - hook_node_update_index()
+ - hook_node_search_result()
+
+- tendremos que implementar estos hooks cuando se desea indexar información no visible.
+
+### hook_node_update_index()
+
+ - Actúa cuando el nodo está siendo indexado
+
+
+API: [hook_node_update_index(\Drupal\node\NodeInterface $node)](https://api.drupal.org/api/drupal/core!modules!node!node.api.php/function/hook_node_update_index/8)
+
+
+
+### hook_node_search_result()
 
 
 
