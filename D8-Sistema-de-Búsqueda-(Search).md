@@ -60,9 +60,9 @@ function mymodule_node_search_result(\Drupal\node\NodeInterface $node) {
 ```
 #### Modificación del twig
 
-Directorio origin: `/core/modules/search/templates`
-
-Podemos por ejemplo modificar el twig `search-result.html.twig` añadiendo la variable `{{ info_split.promoted_content }}`
+ - Fichero origin: `/core/modules/search/templates/search-result.html.twig`
+ - Podemos acceder ahora a `{{ info_split.promoted_content }}`
+ - Se copiaría a nuestro tema activo
 
 ```
 ...
