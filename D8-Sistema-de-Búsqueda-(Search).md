@@ -94,9 +94,111 @@ Se puede extender una de las siguientes dos clases:
 ### Búsqueda simple con SearchPluginBase
 
  - Sólo necesitamos implementar el execute
+ - Ubicación: /src/Plugin/Search
+ - con PagerSelectExtender paginamos los resultados en la select
+
+Definimos el routing en /config/install/search.page.mymodule_clients_search.yml
 
 ```
+langcode: en
+status: true
+dependencies:
+  module:
+    - mymodule
+id: mymodule_clients_search
+label: Clients
+path: clients
+weight: 1
+plugin: mymodule_clients_search
+configuration: { }
+```
 
+Definimos el Plugin
+
+```
+<?php
+
+namespace Drupal\mymodule\Plugin\Search;
+
+use Drupal\Core\Database\Connection;
+use Drupal\Core\Entity\EntityTypeManagerInterface;
+use Drupal\search\Plugin\SearchPluginBase;
+use Symfony\Component\DependencyInjection\ContainerInterface;
+
+/**
+ * Executes a seach on users with role 'client'.
+ *
+ * @SearchPlugin(
+ *
+id = "mymodule_clients_search",
+ *
+title = @Translation("Clients search")
+ * )
+ */
+class MymoduleClientsSearch extends SearchPluginBase {
+
+  protected $database;
+
+  protected $entityManager;
+
+  public function __construct(Connection $database,
+                              EntityTypeManagerInterface $entity_manager, array $configuration,
+                              $plugin_id, $plugin_definition) {
+    $this->database = $database;
+    $this->entityManager = $entity_manager;
+    parent::__construct($configuration, $plugin_id, $plugin_definition);
+  }
+
+  static public function create(ContainerInterface $container,
+                                array $configuration, $plugin_id, $plugin_definition) {
+    return new static(
+      $container->get('database'),
+      $container->get('entity.manager'),
+      $configuration,
+      $plugin_id,
+      $plugin_definition
+    );
+  }
+
+  /**
+   * Execute the search.
+   *
+   * @return array
+   *
+   * A structured list of search results
+   */
+  public function execute() {
+    $results = [];
+    if (!$this->isSearchExecutable()) {
+      return $results;
+    }
+    $keys = $this->keywords;
+    $query = $this->database
+      ->select('users_field_data', 'ufd')
+      ->extend('Drupal\Core\Database\Query\PagerSelectExtender');
+    $query->fields('ufd', ['uid']);
+    $query->condition('default_langcode', 1);
+    $query->condition('name', '%' . $keys . '%', 'LIKE')
+      ->condition('status', 1);
+    $query->join('user__roles', 'ur', 'ufd.uid = ur.entity_id');
+    $query->condition('ur.roles_target_id', 'client');
+    $uids = $query
+      ->limit(3)
+      ->execute()
+      ->fetchCol();
+    $accounts = $this->entityManager->getStorage('user')->loadMultiple($uids);
+    foreach ($accounts as $account) {
+      $result = [
+        'title' => $account->getDisplayName() . ' ('
+          . $account->getEmail() . ')',
+        'link' => $account->url('canonical', ['absolute' => TRUE]),
+      ];
+      $results[] = $result;
+    }
+    return $results;
+  }
+
+}
 ```
 
 
