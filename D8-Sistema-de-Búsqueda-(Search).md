@@ -40,6 +40,7 @@ function forcontu_search_node_update_index(\Drupal\node\NodeInterface $node) {
 }
 ```
 
+**OJO**: Para que tome los cambios hay que reindexar y ejecutar el cron!
 
 ### hook_node_search_result()
 
