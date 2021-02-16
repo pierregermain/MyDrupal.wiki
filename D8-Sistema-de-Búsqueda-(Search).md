@@ -1,3 +1,16 @@
 # Introducción
- - Para activar búsquedas en Drupal hay que activar el módulo Search.
+ - Para activar búsquedas en Drupal hay que activar el módulo **Search**.
  - Cron realiza la indexación de nuestro sitio.
+
+# Formas de modificar búsqueda pragmáticamente
+
+1. Implementando **hook_node_update_index()** y **hook_node_search_result()** se puede alterar la búsqueda e indexación de nodos.
+2. [Páginas de búsqueda personalizadas](#Paginas-de-busqueda-personalizadas)
+
+# Módulo Search
+
+Tablas:
+
+ - 'search_dataset': Elementos a ser buscados. Si el campo "reindex" es 0 significa que el elemento no debe ser reindexado.
+ - 'search_index': Asocia Elementos de search_dataset con palabras
+ - 'search_total'. Almacena la "cantidad" de apariciones de cada palabra del índice.
