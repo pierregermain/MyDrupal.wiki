@@ -20,11 +20,10 @@ Hooks asociados a la búsqueda de nodos:
 
 - tendremos que implementar estos hooks cuando se desea indexar información no visible.
 
-### hook_node_update_index
+### A) hook_node_update_index
 
  - Actúa cuando el nodo está siendo indexado
- - Link API: [hook_node_update_index](https://api.drupal.org/api/drupal/core!modules!node!node.api.php/function/hook_node_update_index/8): 
- - Definición Hook: hook_node_update_index(\Drupal\node\NodeInterface $node)
+ - API: https://api.drupal.org/api/drupal/core!modules!node!node.api.php/function/hook_node_update_index/8
 
 Ejemplo: Queremos modificar la busqueda de tal forma cuando un nodo tenga la popiedad "Promoted" activada, y busquemos la cadena "promocionado" salgan en el resultado de búsquedas dichos nodos. Mola!
 
@@ -33,7 +32,7 @@ Ejemplo: Queremos modificar la busqueda de tal forma cuando un nodo tenga la pop
 /**
  * Implements hook_node_update_index().
  */
-function forcontu_search_node_update_index(\Drupal\node\NodeInterface $node) {
+function mymodule_node_update_index(\Drupal\node\NodeInterface $node) {
   if($node->isPromoted()) {
     return 'promocionado';
   }
@@ -42,11 +41,23 @@ function forcontu_search_node_update_index(\Drupal\node\NodeInterface $node) {
 
 **OJO**: Para que tome los cambios hay que reindexar y ejecutar el cron!
 
-### hook_node_search_result()
+### B) hook_node_search_result()
 
+ - Actúa cuando el nodo está siendo mostrado como resultado de una búsqueda.
+ - API: https://api.drupal.org/api/drupal/core!modules!node!node.api.php/function/hook_node_search_result/8
 
+Ejemplo:
 
-
+```
+/**
+ * Implements hook_node_search_result().
+ */
+function mymodule_node_search_result(\Drupal\node\NodeInterface $node) {
+  if($node->isPromoted()) {
+    return ['promoted_content' => t('Promoted content')];
+  }
+}
+```
 
 
 ## 2. Páginas de búsquedas personalizadas
