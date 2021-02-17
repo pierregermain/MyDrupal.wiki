@@ -11,6 +11,12 @@
 - [Editor PoEdit](#editor-poedit)
 - [Actualizar traducciones para un módulo](#actualizar-traducciones-para-un-módulo)
 - [Tablas de traducción](#tablas-de-traducción)
+- [Traducciones fuera del código PHP](#traducciones-fuera-del-código-php)
+	- [Ficheros yml](#ficheros-yml)
+	- [Ficheros twig](#ficheros-twig)
+	- [Annotations](#annotations)
+	- [Traducción en archivos de configuración](#traducción-en-archivos-de-configuración)
+
 
 # Consideraciones
 
@@ -168,6 +174,68 @@ locales_location
 locales_source
 locales_target
 ```
+
+
+# Traducciones fuera del código PHP
+
+## Ficheros yml
+
+ - Se traducen desde la UI
+
+## Ficheros twig
+
+Simples:
+
+```
+<h2>{{ 'Book traversal links for'|t }} {{ book_title }}</h2>
+```
+
+Con reemplazo:
+
+```
+{% trans %}
+Submitted by {{ author_name }} on {{ date }}
+{% endtrans %}
+```
+
+Con plural:
+```
+<div>
+{% set count = 1 %}
+{% trans %}
+Found 1 item.
+{% plural count %}
+Found {{ count }} items.
+{% endtrans %}
+</div>
+```
+
+Sin filtrar hacia HTML:
+```
+{% trans %}
+Escaped: {{ string }}
+{% endtrans %}
+{% trans %}
+Raw: {{ string|raw }}
+{% endtrans %}
+```
+## Annotations
+
+Usamos @Translation
+```
+/**
+* Provides a block to display the page title.
+*
+* @Block(
+* id = "page_title_block",
+* admin_label = @Translation("Page title"),
+* )
+*/
+```
+
+## Traducción en archivos de configuración
+
+ - Se traduce desde la UI
 
 
 
