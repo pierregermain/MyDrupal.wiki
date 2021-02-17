@@ -17,9 +17,7 @@ Tablas:
  - 'search_index': Asocia Elementos de search_dataset con palabras
  - 'search_total'. Almacena la "cantidad" de apariciones de cada palabra del índice.
 
-# Formas de modificar búsqueda pragmáticamente
-
-## 1. Usando hooks para búsqueda de nodos
+# Usando hooks para búsqueda de nodos
 
 Hooks asociados a la búsqueda de nodos:
  - hook_node_update_index()
@@ -27,7 +25,7 @@ Hooks asociados a la búsqueda de nodos:
 
 - tendremos que implementar estos hooks cuando se desea indexar información no visible.
 
-### A) hook_node_update_index
+## A) hook_node_update_index
 
  - Actúa cuando el nodo está siendo indexado
  - API: https://api.drupal.org/api/drupal/core!modules!node!node.api.php/function/hook_node_update_index/8
@@ -48,7 +46,7 @@ function mymodule_node_update_index(\Drupal\node\NodeInterface $node) {
 
 **OJO**: Para que tome los cambios hay que reindexar y ejecutar el cron!
 
-### B) hook_node_search_result()
+## B) hook_node_search_result()
 
  - Actúa cuando el nodo está siendo mostrado como resultado de una búsqueda.
  - API: https://api.drupal.org/api/drupal/core!modules!node!node.api.php/function/hook_node_search_result/8
@@ -65,7 +63,7 @@ function mymodule_node_search_result(\Drupal\node\NodeInterface $node) {
   }
 }
 ```
-#### Modificación del twig
+### Modificación del twig
 
  - Fichero origin: `/core/modules/search/templates/search-result.html.twig`
  - Podemos acceder ahora a `{{ info_split.promoted_content }}`
@@ -83,7 +81,7 @@ function mymodule_node_search_result(\Drupal\node\NodeInterface $node) {
 ```
 
 
-## 2. Páginas de búsquedas personalizadas
+# Páginas de búsquedas personalizadas
 
  - Tipo de Plugin: @SearchPlugin
 
@@ -204,7 +202,7 @@ class MymoduleClientsSearch extends SearchPluginBase {
 }
 ```
 
-Una vez instalado tendremos la oportunidad de configurar la búsqueda desde la UI en `/admin/config/search/pages/`
+Una vez instalado tendremos la oportunidad de configurar la búsqueda desde la UI en `/admin/config/search/pages/` y las búsquedas se hacen desde `/search/clients`
 
 
 
