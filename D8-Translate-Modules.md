@@ -17,7 +17,6 @@
 	- [Annotations](#annotations)
 	- [Traducción en archivos de configuración](#traducción-en-archivos-de-configuración)
 
-
 # Consideraciones
 
  - En drupal el idioma base es el inglés: Siempre escribir la interfaz en inglés y luego traducirlo (aunque no vayas a realizar un sitio multilingue)
