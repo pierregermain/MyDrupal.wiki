@@ -97,6 +97,8 @@ Se puede extender una de las siguientes dos clases:
  - Ubicación: /src/Plugin/Search
  - con PagerSelectExtender paginamos los resultados en la select
 
+Ejemplo: Ejecutar una búsqueda de usuarios con el rol "client".
+
 Definimos el routing en /config/install/search.page.mymodule_clients_search.yml
 
 ```
