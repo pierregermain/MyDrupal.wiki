@@ -1,3 +1,17 @@
+- [Consideraciones](#consideraciones)
+	- [Función t()](#función-t)
+		- [Tipos de variables de sustitución posibles:](#tipos-de-variables-de-sustitución-posibles)
+		- [Formateador plural](#formateador-plural)
+- [Ficheros de traducción](#ficheros-de-traducción)
+	- [Ficheros .po](#ficheros-po)
+	- [Archivos de plantilla de traducción .pot](#archivos-de-plantilla-de-traducción-pot)
+	- [Traducción de módulos contribuidos](#traducción-de-módulos-contribuidos)
+- [Módulo potx](#módulo-potx)
+- [Meter traducciones en nuestro módulo](#meter-traducciones-en-nuestro-módulo)
+- [Editor PoEdit](#editor-poedit)
+- [Actualizar traducciones para un módulo](#actualizar-traducciones-para-un-módulo)
+- [Tablas de traducción](#tablas-de-traducción)
+
 # Consideraciones
 
  - En drupal el idioma base es el inglés: Siempre escribir la interfaz en inglés y luego traducirlo (aunque no vayas a realizar un sitio multilingue)
@@ -70,10 +84,99 @@ En código no POO usaremos:
 
 # Ficheros de traducción
 
-p.318
-
- - Formato: po y pot
  - Software: PoEdit
+
+## Ficheros .po
+
+Un archivo con extensión .po está constituido por una cabecera con una serie de metadatos y a continuación las cadenas traducidas.
+ - El msgid contiene la cadena original.
+ - El parámetro msgstr que contiene la cadena traducida al idioma que corresponde el archivo.
+
+## Archivos de plantilla de traducción .pot
+
+Los archivos .pot se utilizan como plantilla de los archivos de traducción .po. Su estructura es similar, pero dejando las cadenas de traducción vacías
+
+## Traducción de módulos contribuidos
+
+Drupal permite importar automáticamente las traducciones de los módulos contribudios desde localize.drupal.org. Los archivos descargados se almacenan con el nombre del módulo y versión en public://translations
+
+# Módulo potx
+
+Sirve para extraer todas las cadenas a ser traducidas de nuestro módulo
+
+https://www.drupal.org/project/potx
+
+Para instalar:
+
+```
+$ composer require kgaut/potx
+$ drush en potx
+```
+
+Para extraer cadenas:
+```
+$ drush potx single --modules=mymodule --api=8
+```
+
+Para extraer cadenas en un idioma concreto:
+```
+drush potx single --modules=mymodule --api=8 --language=es
+```
+
+Estos comandos nos generan el fichero `general.pot` en la carpeta raiz de drupal.
+Estos ficheros podremos moverlos a nuestro módulo para que cuando se instalen las traducciones.
+
+# Meter traducciones en nuestro módulo
+
+Se hace desde el fichero info.yml
+
+```
+interface translation project: mymodule
+interface translation server pattern:
+modules/custom/mymodule/translations/%project.%language.po
+```
+
+[Patrones](https://api.drupal.org/api/drupal/core!modules!locale!locale.api.php/group/interface_translation_properties/8) que se pueden usar:
+```
+%core. Versión del núcleo.
+%project. Nombre del módulo.
+%version. Versión del módulo.
+%language. Código de idioma.
+```
+
+Los ficheros tendrán este formato:
+
+```
+mymodule.es.po
+mymodule.de.po
+```
+
+# Editor PoEdit
+
+http://www.poedit.net/
+
+# Actualizar traducciones para un módulo
+
+```
+$ drush locale-update
+```
+
+# Tablas de traducción
+
+```
+locales_location
+locales_source
+locales_target
+```
+
+
+
+
+
+
+
+
+
 
 
 
