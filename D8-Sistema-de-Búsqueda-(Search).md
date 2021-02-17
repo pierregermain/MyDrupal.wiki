@@ -5,6 +5,13 @@
 		- [Modificación del twig](#modificación-del-twig)
 - [Páginas de búsquedas personalizadas](#páginas-de-búsquedas-personalizadas)
 	- [Búsqueda simple con SearchPluginBase](#búsqueda-simple-con-searchpluginbase)
+- [Otras funcionalidades para páginas de búsquedas](#otras-funcionalidades-para-páginas-de-búsquedas)
+	- [Métodos](#métodos)
+	- [Búsquedas con configuraciones avanzadas](#búsquedas-con-configuraciones-avanzadas)
+	- [Indexar Búsquedas](#indexar-búsquedas)
+- [Consola](#consola)
+	- [Drush](#drush)
+	- [Drupal Console](#drupal-console)
 
 
 # Módulo Search
@@ -202,6 +209,59 @@ class MymoduleClientsSearch extends SearchPluginBase {
 
 Una vez instalado tendremos la oportunidad de configurar la búsqueda desde la UI en `/admin/config/search/pages/` y las búsquedas se hacen desde `/search/clients`
 
+## Otras funcionalidades para páginas de búsquedas
 
+### Métodos
+
+ - buildResults(). Permite modificar la salida, devolviendo un array
+ - renderizable con los resultados de la búsqueda.
+ - suggestedTitle(). Permite modificar el título de la página de resultados.
+ - getHelp(). Devuelve información de ayuda.
+- searchFormAlter(). Permite modificar el formulario de búsqueda.
+
+### Búsquedas con configuraciones avanzadas
+
+Ver: /core/modules/search/tests/modules/search_extra_type
+
+Métodos:
+
+ - buildConfigurationForm(). En este método definiremos los campos del formulario.
+ - submitConfigurationForm(). Permite almacenar los valores de configuración desde el formulario.
+ - defaultConfiguration(). Permite establecer valores iniciales de configuración.
+
+
+### Indexar Búsquedas
+
+Ver: https://api.drupal.org/api/drupal/core!modules!node!src!Plugin!Search!NodeSearch.php/class/NodeSearch/8
+
+Usa: https://api.drupal.org/api/drupal/core!modules!search!src!Plugin!SearchIndexingInterface.php/interface/SearchIndexingInterface/8
+
+Se debe implementar los siguientes métodos:
+
+ - indexClear(). Limpia el índice de búsquedas para este plugin.
+ - indexStatus(). Devuelve información sobre el estado de indexación.
+ - markForReindex(). Indica que el índice debe ser reindexado.
+ - updateIndex(). Actualiza el índice de búsquedas. Aquí es donde se indexan los elementos que maneja nuestro plugin de búsquedas.
+
+# Consola
+
+## Drush
+```
+drush search-status
+drush search-index
+drush search-reindex
+drush search-reindex --immediate
+
+drush core-cron
+```
+
+## Drupal Console
+
+```
+drupal cron:execute
+drupal cron:execute search
+drupal cron:debug
+drupal cron:release
+```
 
 
