@@ -60,7 +60,19 @@ foo:
 })(jQuery)
 ```
 
+## Otras formas de añadir librearía js
 
+### Desde los temas
+
+```
+name: Bartik
+type: theme
+base theme: classy
+description: 'A flexible, ...'
+package: Core
+libraries:
+  - bartik/global-styling
+```
 
 
 
