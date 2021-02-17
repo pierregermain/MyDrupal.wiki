@@ -201,7 +201,7 @@ class MymoduleClientsSearch extends SearchPluginBase {
 }
 ```
 
-p.305
+Una vez instalado tendremos la oportunidad de configurar la búsqueda desde la UI en `/admin/config/search/pages/`
 
 
 
