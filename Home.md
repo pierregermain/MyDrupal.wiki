@@ -4,6 +4,7 @@
 
  - [Routes and Menus](https://github.com/pierregermain/MyDrupal/wiki/D8-Routes,-Menus,-Tasks,-Links-and-URL's)
  - [Api Configuration](https://github.com/pierregermain/MyDrupal/wiki/D8-Api-Configuraci%C3%B3n)
+ - [Config Split](https://github.com/pierregermain/MyDrupal/wiki/D8-Config-Split)
  - [DB](https://github.com/pierregermain/MyDrupal/wiki/D8-DB-Database)
  - [DB Messenger Logger](https://github.com/pierregermain/MyDrupal/wiki/D8-Messenger-Logger-Watchdog)
  - [Forms](https://github.com/pierregermain/MyDrupal/wiki/D8-Formularios---Creaci%C3%B3n)
