@@ -138,8 +138,7 @@ Se hace desde el fichero info.yml
 
 ```
 interface translation project: mymodule
-interface translation server pattern:
-modules/custom/mymodule/translations/%project.%language.po
+interface translation server pattern: modules/custom/mymodule/translations/%project.%language.po
 ```
 
 [Patrones](https://api.drupal.org/api/drupal/core!modules!locale!locale.api.php/group/interface_translation_properties/8) que se pueden usar:
