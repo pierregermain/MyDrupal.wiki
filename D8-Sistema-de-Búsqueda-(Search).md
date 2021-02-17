@@ -96,6 +96,7 @@ Se puede extender una de las siguientes dos clases:
  - Sólo necesitamos implementar el execute
  - Ubicación: /src/Plugin/Search
  - con PagerSelectExtender paginamos los resultados en la select
+ - con limit(3) limitamos los resultados por cada página.
 
 Ejemplo: Ejecutar una búsqueda de usuarios con el rol "client".
 
