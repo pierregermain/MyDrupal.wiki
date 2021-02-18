@@ -231,8 +231,54 @@ Fichero js en js/mymodule_fadeout.js
 })(jQuery)
 ```
 
+## Juntar archivos js
+
+UI: /admin/config/development/performance
+Opción: Aggregate JavaScript files
+
+## Orden de ejecución de las librerías
+
+Por defecto, todos los archivos JS se cargan al final del documento (en el pie). Si necesitamos que se cargue en el encabezado, lo indicaremos en la declaración de la librería:
+
+```
+js-header:
+  header: true
+  js:
+    header.js: {}
+```
+
+## JavaScript configurable
+
+Añadiendo la dependencia con la librería `core/drupalSettings`, podemos añadir variables al código JavaScript desde PHP.
+
+```
+cuddly-slider:
+  version: 1.x
+  js:
+    js/cuddly-slider.js: {}
+  dependencies:
+    - core/jquery
+    - core/drupalSettings
+```
+
+Ahora desde PHP podemos añadir la variable usando:
+
+```
+$build['#attached']['library'][] = 'example_module/cuddly-slider';
+$build['#attached']['drupalSettings']['mymodule']['myvariable'] = 'bar';
+```
+
+Desde JS podemos acceder a la variable usando
+
+```
+drupalSettings.mymodule.myvariable
+```
 
 # Introducción a jQuery
+
+
+
+
 # Librerías jQuery en el núcleo
 # Carga condicional de elementos de formulario (#states)
 # Ajax en Drupal
