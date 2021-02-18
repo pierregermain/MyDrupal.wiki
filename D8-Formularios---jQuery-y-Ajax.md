@@ -554,5 +554,146 @@ Condiciones remotas
  - value. Valor del elemento.
 
 # Ajax en Drupal
+
+## Drupal behaviors
+
+ - Con Ajax no debemos usar el método .ready()
+ - A través de Drupal behaviors podemos definir comportamientos sobre ciertos elementos de la página, de forma que en cualquier momento puedan volver a ser ejecutados sobre los nuevos elementos añadidos al DOM.
+
+```
+(function ($) {
+    'use strict';
+    Drupal.behaviors.addRedtext = {
+        attach: function (context, settings) {
+            $("p", context).addClass("red-text");
+        }
+    };
+    $(document).ready(function () {
+        //Añade un nuevo párrafo. Esta etiqueta <p> no recibe la nueva clase
+        $("#maintext").append("<p>Vivamos la vida  <p>");
+        //Ejecuta los behaviors
+        Drupal.attachBehaviors();
+    });
+})(jQuery);
+```
+
+La función Drupal.attachBehaviors(context, settings) puede recibir los parámetros
+context y settings.
+
+El parámetro context se utiliza para pasar a la función el elemento que ha sido
+añadido. Cuando no especificamos un contexto específico, la función utilizará como
+contexto todo el documento (document).
+
+Cuando no especificamos en settings parámetros de configuración específicos para
+el contexto actual, se utilizará el objeto global drupalSettings
+
+Se pueden quitar (opcional) y añadir comportamientos:
+
+```
+(function ($) {
+    'use strict';
+    Drupal.behaviors.exampleBehavior = {
+        attach: function (context, settings) {
+         // Cuando se añade el contenido a la página
+        },
+        detach: function (context, settings) {
+         // Cuando se elimina el contenido de la página (opcional)
+        },
+    };
+})(jQuery);
+```
+
+## Uso de Ajax en Drupal
+
+API: https://api.drupal.org/api/drupal/core!core.api.php/group/ajax/8
+
+Se puede usar Ajax en
+ - Formularios usando la porpiedad #ajax
+ - Enlaces usando la clase 'use-ajax'
+ - Botones de formulario usando la clase 'use-ajax-submit'
+ 
+# Ajax en enlaces
+
+ - al hacer click sobre este, se ejecute una función vía Ajax
+
+Ruta:
+
+```
+mymodule.link:
+  path: '/mymodule/ajax/link'
+  defaults:
+    _controller: '\Drupal\mymodule\Controller\MymoduleAjaxController::link'
+    _title: 'Ajax link example'
+  requirements:
+    _permission: 'access content'
+mymodule.link_callback:
+  path: '/mymodule/ajax/link-callback'
+  defaults:
+    _controller: '\Drupal\mymodule\Controller\MymoduleAjaxController::linkCallback'
+    _title: 'Ajax link example callback'
+  requirements:
+    _permission: 'access content'
+```
+
+Controlador
+
+```
+<?php
+
+namespace Drupal\mymodule\Controller;
+
+use Drupal\Core\Ajax\AjaxResponse;
+use Drupal\Core\Ajax\ReplaceCommand;
+use Drupal\Core\Controller\ControllerBase;
+use Drupal\Core\Url;
+
+class MymoduleAjaxController extends ControllerBase {
+
+  public function link() {
+    $build['text'] = [
+      '#markup' => '<p>' . $this->t('Click the link to get the
+updated time from server.') . '</p>',
+    ];
+    $build['time'] = [
+      '#type' => 'html_tag',
+      '#tag' => 'div',
+      '#value' => date("H:i:s"),
+      '#attributes' => [
+        'id' => 'time',
+      ],
+    ];
+    $build['refresh_time'] = [
+      '#title' => $this->t('Refresh time'),
+      '#type' => 'link',
+      '#url' => Url::fromRoute('mymodule.link_callback'),
+      '#attributes' => [
+        'class' => 'use-ajax',
+      ],
+    ];
+    return $build;
+  }
+
+  public function linkCallback() {
+    $response = new AjaxResponse();
+    $response->addCommand(new ReplaceCommand(
+      '#time',
+      '<div id="time">' . date("H:i:s") . ' (' . $this->t("via
+AJAX") . ')</div>'));
+    return $response;
+  }
+
+}
+```
+
+
+
+
+
+
+
+
+
 # Ajax en formularios
+
+
 # Autocompletado de elementos
