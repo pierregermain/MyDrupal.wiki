@@ -7,12 +7,20 @@ Páginas relacionadas:
 Índice:
 
 - [Introducción a JavaScript en Drupal](#introducción-a-javascript-en-drupal)
+	- [Añadir librería jQuery a nuestro módulo](#añadir-librería-jquery-a-nuestro-módulo)
+	- [Otras formas de añadir librearía js](#otras-formas-de-añadir-librearía-js)
+		- [Añadir liberías desde los themes](#añadir-liberías-desde-los-themes)
+		- [Añadir librerías desde el render array](#añadir-librerías-desde-el-render-array)
+		- [Añadir librería desde un twig](#añadir-librería-desde-un-twig)
+		- [Añadir libraría desde un preprocess](#añadir-libraría-desde-un-preprocess)
+		- [Añadir librearía a ciertas páginas](#añadir-librearía-a-ciertas-páginas)
 - [Introducción a jQuery](#introducción-a-jquery)
 - [Librerías jQuery en el núcleo](#librerías-jquery-en-el-núcleo)
 - [Carga condicional de elementos de formulario (#states)](#carga-condicional-de-elementos-de-formulario-states)
 - [Ajax en Drupal](#ajax-en-drupal)
 - [Ajax en formularios](#ajax-en-formularios)
 - [Autocompletado de elementos](#autocompletado-de-elementos)
+
 
 
 # Introducción a JavaScript en Drupal
@@ -91,7 +99,7 @@ $build['foo'] = [
   '#markup' => $this->t('Lorem ipsum...'),
   '#attached' => [
   'library' => [
-    'forcontu_jquery/forcontu_jquery.bar',
+    'mymodule/mymodule.bar',
     ],
   ],
 ];
@@ -128,10 +136,10 @@ function seven_preprocess_maintenance_page(&$variables) {
 /**
 * Implements hook_preprocess_HOOK() for page.
 */
-function forcontu_theming_preprocess_page(&$variables) {
+function mymodule_theming_preprocess_page(&$variables) {
   $variables['page']['#cache']['contexts'][] = 'route';
-  if (\Drupal::routeMatch()->getRouteName() === 'forcontu_theming.render_elements') {
-    $variables['#attached']['library'][] = 'forcontu_theming/forcontu_theming.css';
+  if (\Drupal::routeMatch()->getRouteName() === 'mymodule_theming.render_elements') {
+    $variables['#attached']['library'][] = 'mymodule_theming/mymodule_theming.css';
   }
 }
 ```
@@ -152,7 +160,76 @@ Más info: https://www.drupal.org/docs/8/creating-custom-modules/adding-styleshe
 
 
 
+## Ejemplo completo con una página tipo Controlador
 
+Fichero routing:
+
+```
+mymodule.fadeout:
+  path: '/mymodule/jquery/fadeout'
+  defaults:
+    _controller: '\Drupal\mymodule\Controller\MymoduleJqueryController::fadeout'
+  _title: 'Fade out example'
+  requirements:
+    _permission: 'access content'
+
+```
+
+Fichero libraries:
+
+```
+mymodule.fadeout:
+  js:
+    js/mymodule_fadeout.js: {}
+  dependencies:
+    - core/jquery
+```
+
+Fichero Controlador en /src/Controller/MymoduleJqueryController.php
+
+```
+<?php
+
+namespace Drupal\mymodule\Controller;
+
+use Drupal\Core\Controller\ControllerBase;
+
+class MymoduleJqueryController extends ControllerBase {
+
+  public function fadeout() {
+    $build['text'] = [
+      '#markup' => '<p>' . $this->t('Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis tristique enim lorem, quis imperdiet ante luctus non. Phasellus sapien neque, placerat sed odio ut, efficitur tincidunt dui.') . '</p>',
+    ];
+    $build['temp_text'] = [
+      '#type' => 'html_tag',
+      '#tag' => 'p',
+      '#attributes' => [
+        'class' => 'fadeout',
+      ], 
+      '#value' => $this->t('This text will disappear in 5 seconds...'),
+      '#attached' => [
+        'library' => [
+          'mymodule/mydmoule.fadeout',
+        ],
+      ],
+    ];
+    return $build;
+  }
+
+}
+
+```
+
+Fichero js en js/mymodule_fadeout.js
+
+```
+(function ($) {
+    'use strict';
+    $(document).ready(function() {
+        $(".fadeout").delay(2000).fadeOut(3000);
+    });
+})(jQuery)
+```
 
 
 # Introducción a jQuery
