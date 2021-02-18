@@ -493,12 +493,64 @@ var nodesCountOfType = Drupal.formatPlural(count, '1 node of
 
 # Carga condicional de elementos de formulario (#states)
 
+ - Librería relacionada: core/drupal.states (carga /core/misc/states.js)
+ - No hace falta cargar dicha librería (todo es automatico usando la propiedad #states)
+ - La propiedad **#states** asignada a un elemento de formulario, nos permite añadir condiciones de comportamiento de ese elemento con respecto a otros elementos del formulario.
 
+## Propiedad #states
 
+Ejemplo: En el siguiente ejemplo, el elemento options solo se mostrará si el elemento checkbox1 ha sido seleccionado (checked).
 
+```
+    $form['options'] = [
+      '#type' => 'container',
+      '#states' => [
+        'visible' => [
+          ':input[name="checkbox1"]' => ['checked' => TRUE],
+        ],
+```
 
+Ejemplo: En el siguiente ejemplo, el elemento options se mostrará si ambas condiciones se cumplen
 
+```
+    $form['options'] = [
+      '#type' => 'container',
+      '#states' => [
+        'visible' => [
+         [':input[name="checkbox1"]' => ['checked' => TRUE]],
+         [':input[name="confirmation_type"]' => ['value' => 'inline']]
+        ],
+```
+Ejemplo: En el siguiente ejemplo, el elemento options se mostrará si una de las dos condiciones se cumplen
 
+```
+    $form['options'] = [
+      '#type' => 'container',
+      '#states' => [
+        'visible' => [
+         [':input[name="checkbox1"]' => ['checked' => TRUE]],
+           'or',
+         [':input[name="confirmation_type"]' => ['value' => 'inline']]
+        ],
+```
+
+El estado de un elemento contenedor afecta a todos los elementos que contiene,
+de forma que se mostrarán u ocultarán de forma conjunta, sin tener que aplicar
+condiciones de estado a sus elementos individuales.
+
+Estados:
+
+ - enabled / disabled. Elemento activado o desactivado.
+ - required / optional. Elemento obligatorio u opcional.
+ - visible / invisible. Elemento visible o invisible.
+ - checked / unchecked. Elemento seleccionado o no seleccionado.
+ - expanded / collapsed. Elemento expandido o cerrado.
+
+Condiciones remotas
+ - empty / filled. Si el elemento está vacío o rellenado.
+ - checked / unchecked. Si el elemento ha sido seleccionado o no.
+ - expanded / collapsed. Si el elemento está expandido o cerrado.
+ - value. Valor del elemento.
 
 # Ajax en Drupal
 # Ajax en formularios
