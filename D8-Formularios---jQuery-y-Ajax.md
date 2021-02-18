@@ -19,13 +19,24 @@ Páginas relacionadas:
 	- [Orden de ejecución de las librerías](#orden-de-ejecución-de-las-librerías)
 	- [JavaScript configurable](#javascript-configurable)
 - [Introducción a jQuery](#introducción-a-jquery)
+	- [$(document).ready()](#documentready)
+	- [Selectores](#selectores)
+		- [Valor de atributo](#valor-de-atributo)
+		- [Todos los elementos](#todos-los-elementos)
+		- [Tipo de Elemento](#tipo-de-elemento)
+		- [Orden de los elementos](#orden-de-los-elementos)
+	- [Modificación de CSS](#modificación-de-css)
+	- [Eventos](#eventos)
+	- [Efectos](#efectos)
 - [Librerías jQuery en el núcleo](#librerías-jquery-en-el-núcleo)
+	- [Crear un Accordion](#crear-un-accordion)
+	- [Otras librerías que se pueden usar en Drupal](#otras-librerías-que-se-pueden-usar-en-drupal)
+	- [Efectos que existen en Drupal](#efectos-que-existen-en-drupal)
+	- [Traducción de cadenas](#traducción-de-cadenas)
 - [Carga condicional de elementos de formulario (#states)](#carga-condicional-de-elementos-de-formulario-states)
 - [Ajax en Drupal](#ajax-en-drupal)
 - [Ajax en formularios](#ajax-en-formularios)
 - [Autocompletado de elementos](#autocompletado-de-elementos)
-
-
 
 
 # Introducción a JavaScript en Drupal
@@ -448,9 +459,47 @@ js:
 })(jQuery)
 ```
 
+## Otras librerías que se pueden usar en Drupal
 
+ - Dialog (core/jquery.ui.dialog) Ventana flotante.
+ - Drag and Drop:
+    - Draggable (core/jquery.ui.draggable)
+    - Droppable (core/jquery.ui.droppable)
+ - Progressbar (core/jquery.ui.progressbar)
+ - Resizable (core/jquery.ui.resizable)
+ - Selectable (core/jquery.ui.selectable
+ - Sortable (core/jquery.ui.sortable)
+ - Tabs (core/jquery.ui.tabs)
+
+## Efectos que existen en Drupal
+
+Se encuentran buscando en `/core/core.libraries.yml` el string `jquery.ui.effects.*`. 
+
+## Traducción de cadenas
+
+```
+$("#block1").append(Drupal.t('Advanced search'));
+```
+
+```
+return Drupal.t('@count styles configured', {'@count': count});
+```
+
+```
+var nodesCount = Drupal.formatPlural(count, '1 node', '@count nodes');
+var nodesCountOfType = Drupal.formatPlural(count, '1 node of
+@type', '@count nodes of @type', {@type: nodeType});
+```
 
 # Carga condicional de elementos de formulario (#states)
+
+
+
+
+
+
+
+
 # Ajax en Drupal
 # Ajax en formularios
 # Autocompletado de elementos
