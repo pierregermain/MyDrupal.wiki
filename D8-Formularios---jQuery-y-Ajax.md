@@ -14,12 +14,17 @@ Páginas relacionadas:
 		- [Añadir librería desde un twig](#añadir-librería-desde-un-twig)
 		- [Añadir libraría desde un preprocess](#añadir-libraría-desde-un-preprocess)
 		- [Añadir librearía a ciertas páginas](#añadir-librearía-a-ciertas-páginas)
+	- [Ejemplo completo con una página tipo Controlador](#ejemplo-completo-con-una-página-tipo-controlador)
+	- [Juntar archivos js](#juntar-archivos-js)
+	- [Orden de ejecución de las librerías](#orden-de-ejecución-de-las-librerías)
+	- [JavaScript configurable](#javascript-configurable)
 - [Introducción a jQuery](#introducción-a-jquery)
 - [Librerías jQuery en el núcleo](#librerías-jquery-en-el-núcleo)
 - [Carga condicional de elementos de formulario (#states)](#carga-condicional-de-elementos-de-formulario-states)
 - [Ajax en Drupal](#ajax-en-drupal)
 - [Ajax en formularios](#ajax-en-formularios)
 - [Autocompletado de elementos](#autocompletado-de-elementos)
+
 
 
 
