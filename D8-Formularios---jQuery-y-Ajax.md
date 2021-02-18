@@ -422,6 +422,31 @@ $("#box1").slideDown(3000);
 # Librerías jQuery en el núcleo
 
 
+ - Definidos en `/core/core.libraries.yml`
+
+## Crear un Accordion
+
+librearía:
+
+```
+.accordion:
+mymodule.accordion:
+  js:
+    js/mymodule.js: {}
+  dependencies:
+    - core/jquery.ui.accordion
+```
+
+js:
+
+```
+(function ($) {
+    'use strict';
+    $(document).ready(function() {
+        $("#accordion").accordion();
+    });
+})(jQuery)
+```
 
 
 
