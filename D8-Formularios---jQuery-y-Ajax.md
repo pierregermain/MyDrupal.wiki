@@ -34,6 +34,7 @@ Páginas relacionadas:
 	- [Efectos que existen en Drupal](#efectos-que-existen-en-drupal)
 	- [Traducción de cadenas](#traducción-de-cadenas)
 - [Carga condicional de elementos de formulario (#states)](#carga-condicional-de-elementos-de-formulario-states)
+	- [Propiedad #states](#propiedad-states)
 - [Ajax en Drupal](#ajax-en-drupal)
 - [Ajax en formularios](#ajax-en-formularios)
 - [Autocompletado de elementos](#autocompletado-de-elementos)
