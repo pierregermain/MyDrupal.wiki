@@ -281,10 +281,150 @@ drupalSettings.mymodule.myvariable
 
 # Introducción a jQuery
 
+## $(document).ready()
+
+http://api.jquery.com/ready/
+
+Como norma general utilizaremos siempre esta estructura antes de añadir el código jQuery personalizado.
+
+```
+(function ($) {
+  'use strict';
+  $(document).ready(function() {
+    // Código jQuery
+  });
+})(jQuery)
+```
+
+## Selectores
+
+http://api.jquery.com/category/selectors/
+
+```
+$("#block1").css("border","3px solid red");
+$(".block").css("border","3px solid red");
+$("div").css("border","9px solid red");
+```
+
+### Valor de atributo
+
+http://api.jquery.com/attribute-equals-selector/
+
+```
+$('input[value="Monday"]').parent().css("color", "red");
+```
+
+Otros comparadores de atributos:
+ - http://api.jquery.com/attribute-contains-prefix-selector/
+ - http://api.jquery.com/attribute-contains-selector/
+ - http://api.jquery.com/attribute-contains-word-selector/
+ - http://api.jquery.com/attribute-not-equal-selector/
+ - http://api.jquery.com/attribute-starts-with-selector/
+ - http://api.jquery.com/attribute-ends-with-selector/
+
+### Todos los elementos
+
+http://api.jquery.com/all-selector/
+
+### Tipo de Elemento
+
+ - :button. http://api.jquery.com/button-selector/
+ - :checkbox. http://api.jquery.com/checkbox-selector/
+ - :file. http://api.jquery.com/file-selector/
+ - :image. http://api.jquery.com/image-selector/
+ - :password. http://api.jquery.com/password-selector/
+ - :radio. http://api.jquery.com/radio-selector/
+ - :reset. http://api.jquery.com/reset-selector/
+ - :submit. http://api.jquery.com/submit-selector/
+ - :text. http://api.jquery.com/text-selector/
 
 
+### Orden de los elementos
+
+
+ - http://api.jquery.com/even-selector/
+ - http://api.jquery.com/odd-selector/
+ - http://api.jquery.com/first-selector/
+ - http://api.jquery.com/last-selector/
+
+
+```
+$("tr").css("color", "#FFFFFF");
+$("tr:even").css("background-color", "red");
+$("tr:odd").css("background-color", "green");
+$("tr:first").css("background-color", "blue");
+```
+
+
+## Modificación de CSS
+
+
+Obtiene el valor:
+```
+var color = $("div.left").css("background-color");
+```
+
+Aplicar el valor:
+```
+$("p").css("color", "#000000");
+$("#block1").css({'background-color': '#ffe', 'border':
+'5px solid #ccc'});
+```
+
+```
+$("p").addClass("class1 class2");
+$("p").removeClass("oldclass1 oldclass2");
+$("p").removeClass("oldclass1 oldclass2").addClass("class1");
+```
+
+
+Más info en:
+
+http://api.jquery.com/category/css/
+http://api.jquery.com/category/attributes/
+
+
+## Eventos
+
+http://api.jquery.com/category/events/
+
+```
+$("li").toggle(
+function () {
+$(this).css("color", "blue");
+},
+function () {
+$(this).css("color", "red");
+},
+function () {
+$(this).css("color", "green");
+}
+);
+```
+
+## Efectos
+
+http://api.jquery.com/category/effects/
+
+```
+$(document).ready(function(){
+$("#ocultar").click(function(event){
+event.preventDefault();
+$('#box1').fadeOut(2000);
+});
+$("#mostrar").click(function(event){
+event.preventDefault();
+$("#box1").slideDown(3000);
+});
+});
+```
 
 # Librerías jQuery en el núcleo
+
+
+
+
+
 # Carga condicional de elementos de formulario (#states)
 # Ajax en Drupal
 # Ajax en formularios
