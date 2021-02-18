@@ -36,8 +36,14 @@ Páginas relacionadas:
 - [Carga condicional de elementos de formulario (#states)](#carga-condicional-de-elementos-de-formulario-states)
 	- [Propiedad #states](#propiedad-states)
 - [Ajax en Drupal](#ajax-en-drupal)
+	- [Drupal behaviors](#drupal-behaviors)
+	- [Uso de Ajax en Drupal](#uso-de-ajax-en-drupal)
+- [Ajax en enlaces](#ajax-en-enlaces)
+	- [Comandos Ajax](#comandos-ajax)
 - [Ajax en formularios](#ajax-en-formularios)
 - [Autocompletado de elementos](#autocompletado-de-elementos)
+
+
 
 
 # Introducción a JavaScript en Drupal
@@ -685,15 +691,30 @@ AJAX") . ')</div>'));
 }
 ```
 
+ - link_callback() es la función que realiza el callback
+ - El comando ReplaceCommand hace el replace del DOM.
 
 
 
+### Comandos Ajax
 
+Ver: /core/lib/Drupal/Core/Ajax/*Command.php
 
+Algunos comandos:
 
-
+ - AppendCommand
+ - RemoveCommand
+ - AlertCommand
+ - OpenDialogCommand
+ - OpenModalDialogCommand
+ - RedirectCommand
 
 # Ajax en formularios
+
+p. 362
+
+
+
 
 
 # Autocompletado de elementos
