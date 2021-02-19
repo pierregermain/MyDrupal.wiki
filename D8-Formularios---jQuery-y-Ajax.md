@@ -709,9 +709,136 @@ Algunos comandos:
  - OpenModalDialogCommand
  - RedirectCommand
 
-# Ajax en formularios
+# Ajax en formularios (Ejemplo)
 
-p. 362
+Este ejemplo esta basado en ajax_example del módulo examples (Examples for Developers).
+
+## Definición de la actividad
+
+Tenemos dos listas de selección dependientes entre sí, donde el listado de la segunda lista dependerá de la opción seleccionada en la primera.  Usamos listas estáticas para simplificar el ejemplo.
+
+Listas:
+```
+Temperatura:
+cool
+hot
+
+Color:
+Si cool entonces azul, verde
+Si hot entonces red, orange
+```
+
+Definimos el routing del formulario (no hace falta definir el del callback)
+
+```
+forcontu_ajax.form:
+  path: '/forcontu/ajax/form'
+  defaults:
+    _form: '\Drupal\forcontu_ajax\Form\AjaxForm'
+    _title: 'Ajax Form Example'
+  requirements:
+    _permission: 'access content'
+```
+
+Definimos el Formulario:
+
+```
+
+<?php
+
+namespace Drupal\forcontu_ajax\Form;
+
+use Drupal\Core\Form\FormBase;
+use Drupal\Core\Form\FormStateInterface;
+
+class AjaxForm extends FormBase {
+
+  private $colors = [
+    'warm' => [
+      'red' => 'Red',
+      'orange' => 'Orange',
+      'yellow' => 'Yellow',
+    ],
+    'cool' => [
+      'blue' => 'Blue',
+      'purple' => 'Purple',
+      'green' => 'Green',
+    ],
+  ];
+
+  public function buildForm(array $form, FormStateInterface $form_state) {
+    $form['temperature'] = [
+      '#title' => $this->t('Temperature'),
+      '#type' => 'select',
+      '#options' => ['warm' => 'Warm', 'cool' => 'Cool'],
+      '#empty_option' => $this->t('-select'),
+      '#ajax' => [
+        'callback' => '::colorCallback',
+        'wrapper' => 'color-wrapper',
+      ],
+    ];
+    // Desactivar la caché de formulario
+    $form_state->setCached(FALSE);
+    $form['color_wrapper'] = [
+      '#type' => 'container',
+      '#attributes' => ['id' => 'color-wrapper'],
+    ];
+    $form['actions'] = [
+      '#type' => 'actions',
+    ];
+    $form['actions']['submit'] = [
+      '#type' => 'submit',
+      '#value' => $this->t('Submit'),
+    ];
+    return $form;
+  }
+
+  public function getFormId() {
+    return 'forcontu_ajax_ajax_form';
+  }
+
+  public function colorCallback(array &$form, FormStateInterface $form_state) {
+    $temperature = $form_state->getValue('temperature');
+    $form['color_wrapper']['color'] = [
+      '#type' => 'select',
+      '#title' => $this->t('Color'),
+      '#options' => $this->colors[$temperature],
+    ];
+    return $form['color_wrapper'];
+  }
+
+  public function submitForm(array &$form, FormStateInterface $form_state) {
+  }
+
+}
+
+```
+
+La llamada callback se realiza desde
+
+```
+'#ajax' => [
+  'callback' => '::colorCallback',
+  'wrapper' => 'color-wrapper',
+],
+```
+
+donde 'wrapper' es el  identificador (id) del elemento HTML que actúa como envoltorio del contenido Ajax.
+Nuestro callback recibe cómo parémetro todo el $form_state de forma automatica
+
+## La propiedad #ajax
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
