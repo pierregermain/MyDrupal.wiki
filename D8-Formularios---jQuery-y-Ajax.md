@@ -828,20 +828,22 @@ Nuestro callback recibe cómo parémetro todo el $form_state de forma automatica
 
 ## La propiedad #ajax
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+La propiedad ajax puede tener las siguientes opciones 
+ - 'callback'
+ - 'wrapper'
+ - 'method'
+ - 'effect'
+ - 'speed'
+ - 'event'
+ - 'prevent'
+ - 'progress'
+ - 'url'
 
 
 # Autocompletado de elementos
+
+
+
+
+
+
