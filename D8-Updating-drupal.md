@@ -156,20 +156,32 @@ foreach ($form_displays as $form_display) {
 }
 ```
 
-
-
-
-
-
-
-
 # Actualización de configuración
 
-# Actualizacón de la base de datos
+Libro III p.377
+
+
+# Actualización de la base de datos
+
+Libro III p.279
 
 # Hazlo desde la consola
 
+```
+drush updatedb-status
+drush updatedb
+drush updatedb --entity-updates
+```
 
+```
+drupal update:debug
+drupal module:update
+drupal update:execute
+```
+
+```
+drupal generate:update
+```
 
 
 
