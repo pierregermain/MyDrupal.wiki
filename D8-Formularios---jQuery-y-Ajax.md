@@ -657,8 +657,7 @@ class MymoduleAjaxController extends ControllerBase {
 
   public function link() {
     $build['text'] = [
-      '#markup' => '<p>' . $this->t('Click the link to get the
-updated time from server.') . '</p>',
+      '#markup' => '<p>' . $this->t('Click the link to get the updated time from server.') . '</p>',
     ];
     $build['time'] = [
       '#type' => 'html_tag',
@@ -692,7 +691,8 @@ AJAX") . ')</div>'));
 ```
 
  - link_callback() es la función que realiza el callback
- - El comando ReplaceCommand hace el replace del DOM.
+ - El comando ReplaceCommand hace el replace del DOM. Busca #time y lo reemplaza.
+
 
 
 
