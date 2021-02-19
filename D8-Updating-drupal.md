@@ -1,3 +1,24 @@
+- [Funciones de actualización](#funciones-de-actualización)
+	- [Función hook_update_N()](#función-hook_update_n)
+- [Actualización de entidades y campos](#actualización-de-entidades-y-campos)
+	- [Actualización de campos](#actualización-de-campos)
+		- [Cambio en la definición del tipo de campo](#cambio-en-la-definición-del-tipo-de-campo)
+		- [Cambio en la configuración de un campo](#cambio-en-la-configuración-de-un-campo)
+	- [Actualización de entidades](#actualización-de-entidades)
+		- [Cambios en la presentación de la entidad](#cambios-en-la-presentación-de-la-entidad)
+		- [Configuración del formulario de edición de la entidad](#configuración-del-formulario-de-edición-de-la-entidad)
+- [Actualización de configuración](#actualización-de-configuración)
+- [Actualización de la base de datos](#actualización-de-la-base-de-datos)
+- [Hazlo desde la consola](#hazlo-desde-la-consola)
+- [Misc](#misc)
+	- [Sub heading 01](#sub-heading-01)
+	- [Sub heading 02](#sub-heading-02)
+- [Heading 02](#heading-02)
+	- [Sub heading 03](#sub-heading-03)
+- [single inline code line](#single-inline-code-line)
+- [`multiple` inline `code lines`](#multiple-inline-code-lines)
+
+
 # Funciones de actualización
 
 Algunas modificaciones que se realizan en un módulo requieren programar una actualización. Debemos identificar los cambios en el modelo de datos:
