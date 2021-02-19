@@ -40,7 +40,9 @@ Páginas relacionadas:
 	- [Uso de Ajax en Drupal](#uso-de-ajax-en-drupal)
 - [Ajax en enlaces](#ajax-en-enlaces)
 	- [Comandos Ajax](#comandos-ajax)
-- [Ajax en formularios](#ajax-en-formularios)
+- [Ajax en formularios (Ejemplo)](#ajax-en-formularios-ejemplo)
+	- [Definición de la actividad](#definición-de-la-actividad)
+	- [La propiedad #ajax](#la-propiedad-ajax)
 - [Autocompletado de elementos](#autocompletado-de-elementos)
 
 
