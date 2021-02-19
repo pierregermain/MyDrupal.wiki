@@ -21,6 +21,7 @@
  - [Ficheros e imágenes](https://github.com/pierregermain/MyDrupal/wiki/D8-Ficheros-(Files)-e-im%C3%A1genes)
  - [Sistema de Búsqueda (Search)](https://github.com/pierregermain/MyDrupal/wiki/D8-Sistema-de-B%C3%BAsqueda-(Search))
  - [Translate modules](https://github.com/pierregermain/MyDrupal/wiki/D8-Translate-Modules)
+ - [Updating Drupal](https://github.com/pierregermain/MyDrupal/wiki/D8-Updating-drupal)
 
 ## Backup drupal db
 
