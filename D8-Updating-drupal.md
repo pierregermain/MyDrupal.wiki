@@ -11,13 +11,7 @@
 - [Actualización de la base de datos](#actualización-de-la-base-de-datos)
 - [Hazlo desde la consola](#hazlo-desde-la-consola)
 - [Misc](#misc)
-	- [Sub heading 01](#sub-heading-01)
-	- [Sub heading 02](#sub-heading-02)
-- [Heading 02](#heading-02)
-	- [Sub heading 03](#sub-heading-03)
-- [single inline code line](#single-inline-code-line)
-- [`multiple` inline `code lines`](#multiple-inline-code-lines)
-
+	
 
 # Funciones de actualización
 
