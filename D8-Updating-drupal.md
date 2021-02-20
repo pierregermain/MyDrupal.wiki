@@ -80,7 +80,7 @@ https://www.drupal.org/docs/8/api/update-api/updating-entities-and-fields-in-dru
 
 ### Cambio en la definición del tipo de campo
 
-Se actua sobre FieldStorageConfig
+Se actua sobre 'field_storage_config'
 
 https://api.drupal.org/api/drupal/core!modules!field!src!Entity!FieldStorageConfig.php/class/FieldStorageConfig/8
 
@@ -89,6 +89,9 @@ Ejemplo: Cambio el tipo (type) de los campos de tipo 'foo' a 'bar'.
 
 
 ```
+use Drupal\field\Entity\FieldStorageConfig;
+//..
+
 $field_storage_configs = \Drupal::entityTypeManager()->getStorage('field_storage_config')->loadByProperties(['type' => 'foo']);
 foreach ($field_storage_configs as $field_storage) {
   $new_field_storage = $field_storage->toArray();
@@ -103,7 +106,7 @@ foreach ($field_storage_configs as $field_storage) {
 
 ### Cambio en la configuración de un campo
 
-Se actúa sobre FieldConfig
+Se actúa sobre 'field_config'
 
 https://api.drupal.org/api/drupal/core!modules!field!src!Entity!FieldConfig.php/class/FieldConfig/8
 
@@ -111,6 +114,9 @@ Ejemplo: cambiamos el tipo del campo 'field_tags', y establecemos algunas opcion
 
 
 ```
+use Drupal\field\Entity\FieldConfig;
+//..
+
 $fields = \Drupal::entityTypeManager()->getStorage('field_config')->loadByProperties(['field_name' => 'field_tags']);
 foreach ($fields as $field) {
   $new_field = $field->toArray();
@@ -135,6 +141,13 @@ foreach ($fields as $field) {
 
 ### Cambios en la presentación de la entidad
 
+Se actúa sobre 'entity_view_display'
+
+Ejemplo:  Obtenemos la configuración de presentación de
+los nodos de tipo artículo. Luego extraemos la información específica del
+campo 'field_tags', utilizando el método getComponent(), y cambiamos la
+configuración de 'links' (setComponent()).
+
 ```
     $properties = [
       'targetEntityType' => 'node',
@@ -153,7 +166,14 @@ foreach ($fields as $field) {
 
 ```
 
-### Configuración del formulario de edición de la entidad
+### Cambios en la Configuración del formulario de edición de la entidad
+
+Actúamos sobre 'entity_form_display'
+
+Ejemplo: Obtenemos la entidad de configuración del
+formulario de los nodos de tipo artículo. Luego cargamos el componente
+del campo 'field_tags' y cambiamos la configuración de 'match_operator'.
+
 
 ```
 $properties = [
@@ -171,9 +191,85 @@ foreach ($form_displays as $form_display) {
 }
 ```
 
+## Tipps
+
+ - Puedes realizar los ejemplos desde PHP
+ - Si realizas modificaciones sobre un elemento, vuelve a obtenerlo para
+comprobar que la configuración se ha modificado correctamente.
+
+
+
+
+
 # Actualización de configuración
 
-Libro III p.377
+
+Cuando los cambios se hacen en ficheros de configuración haremos lo siguiente:
+
+ - 1. Actualizar los archivos de esquema de configuración (archivos .yml en /config/schema.)
+ - 2. Actualizar los archivos de configuración (Archivos .yml en /config/install y /config/optional) 
+ - 3. En la función de actualización hook_update_N(), implementaremos la actualización de la configuración
+
+Actualización de configuración:
+https://www.drupal.org/docs/8/api/update-api/updating-entities-and-fields-in-drupal-8
+
+Para realizar modificaciones en la configuración, partimos de la factoría de
+configuración (ConfigFactory), para llegar al objeto de configuración (Config):
+https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Config!ConfigFactory.php/class/ConfigFactory/8
+
+https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Config!Config.php/class/Config/8
+
+
+Para guardar el objeto de configuración (una vez realizados los cambios), usamos
+el método:
+
+```
+Config::save($has_trusted_data = FALSE)
+```
+
+Pues bien, tenemos que asegurarnos de pasar el parámetro $has_trusted_data
+a TRUE, para que el método no compruebe el esquema de configuración. Esto
+debe hacerse así porque no podemos asegurar en este punto que el esquema de
+configuración en el módulo se corresponda con la configuración que se está
+realizando en esta función de actualización, ya que puede ser una actualización
+intermedia. 
+
+Por ejemplo:
+```
+$config->save(TRUE);
+```
+
+## Ejemplo
+
+
+Archivo de configuración previo:
+```
+pets:
+  - dog
+  - cat
+```
+
+Archivo de configuración nuevo:
+```
+pets:
+  - dog
+  - cat
+fruit:
+  - apple
+  - banana
+  - mango
+```
+
+Función de actualización:
+```
+function example_update_8001() {
+  $config_factory = \Drupal::configFactory();
+  $config = $config_factory->getEditable('example.configuration');
+  $config->set('fruit', ['apple', 'banana', 'mango']);
+  $config->save(TRUE);
+}
+```
+
 
 
 # Actualización de la base de datos
@@ -211,3 +307,4 @@ drupal generate:update
 # Misc
 
 [Resizing Fields in Drupal 8 Without Losing Data](https://evolvingweb.ca/blog/resizing-fields-drupal-8-without-losing-data)
+
