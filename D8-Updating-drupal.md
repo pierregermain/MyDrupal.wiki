@@ -269,12 +269,30 @@ function example_update_8001() {
   $config->save(TRUE);
 }
 ```
+ 
+## Más ejemplos
 
+1. Consulta otros ejemplos de actualización de configuración en:
+https://www.drupal.org/docs/8/api/update-api/updating-configuration-in-drupal-8
 
+2. buscando `\Drupal::configFactory()->getEditable(` en archivos *.install.
+```
+/**
+* Removes the system.filter configuration.
+*/
+function system_update_8002() {
+  \Drupal::configFactory()->getEditable('system.filter')->delete();
+  return t('The system.filter configuration has been removed');
+}
+```
 
 # Actualización de la base de datos
 
 Libro III p.279
+
+
+
+
 
 # Hazlo desde la consola
 
