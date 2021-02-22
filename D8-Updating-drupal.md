@@ -419,9 +419,15 @@ drupal update:debug
 Actualizar el núcleo, un módulo o varios módulos.
 https://drupalconsole.com/docs/en/commands/module-update
 
+
+OJO: Ejecutar `drupal module:update` sólo se puede con la opción `--composer mymodule`.**OJO**: Esto actualiza todo drupal también y gestiona el módulo sólo si está gestionado por composer.
+
+
 ```
 drupal module:update
 ```
+
+
 
 Ejecutar una función específica de actualización dentro de un módulo, o todas si no
 se especifica un número.
@@ -442,7 +448,6 @@ Esto modifica el archivo .install del módulo creando el esqueleto de la funció
 # Ejemplo completo Uno
 
 1. Añadimos columna en el mymodule.install usando el hook_update_N()
-2. Ejecutar drupal module:update mymodule
 
 
 
