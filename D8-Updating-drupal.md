@@ -71,6 +71,15 @@ tener en cuenta una serie de recomendaciones, que puedes consultar aquí:
 
 https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Extension!module.api.php/function/hook_update_N/8#sec_notes
 
+## Revertir
+
+Para revertir el registro de actualizaciones para un módulo determinado para evitar tener que cambiar el número a la función hook_update_N()
+
+```
+drush ev "\Drupal::keyValue('system.schema')->set('forcontu_blocks', (int) 8000)";
+```
+
+
 # Actualización de entidades y campos
 
 
