@@ -383,21 +383,60 @@ $schema->addPrimaryKey('mytable', $spec);
 
 # Hazlo desde la consola
 
-```
-drush updatedb-status
-drush updatedb
-drush updatedb --entity-updates
-```
+## Comandos de drush
+
+Listar las actualizaciones de la base de datos pendientes de aplicar.
 
 ```
+drush updatedb-status
+
+```
+
+Lanzar update.php
+
+```
+
+drush updatedb
+```
+
+actualizar los cambios en configuración de entidades.
+
+```
+drush updatedb --entity-updates
+
+# Otra forma:
+drush entity-updates
+```
+
+
+## Comandos drupal console
+
+Lista las actualizaciones de la base de datos pendientes de aplicar
+```
 drupal update:debug
+```
+
+Actualizar el núcleo, un módulo o varios módulos.
+https://hechoendrupal.gitbooks.io/drupal-console/content/es/commands/module-update.html
+
+```
 drupal module:update
+```
+
+Ejecutar una función específica de actualización dentro de un módulo, o todas si no
+se especifica un número.
+
+https://hechoendrupal.gitbooks.io/drupal-console/content/es/commands/update-execute.html
+
+```
 drupal update:execute
 ```
 
+Implementar una función de actualización
 ```
 drupal generate:update
 ```
+Esto modifica el archivo .install del módulo creando el esqueleto de la función.
 
 
 
