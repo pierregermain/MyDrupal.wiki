@@ -417,7 +417,7 @@ drupal update:debug
 ```
 
 Actualizar el núcleo, un módulo o varios módulos.
-https://hechoendrupal.gitbooks.io/drupal-console/content/es/commands/module-update.html
+https://drupalconsole.com/docs/en/commands/module-update
 
 ```
 drupal module:update
@@ -426,7 +426,7 @@ drupal module:update
 Ejecutar una función específica de actualización dentro de un módulo, o todas si no
 se especifica un número.
 
-https://hechoendrupal.gitbooks.io/drupal-console/content/es/commands/update-execute.html
+https://drupalconsole.com/docs/en/commands/update-execute
 
 ```
 drupal update:execute
