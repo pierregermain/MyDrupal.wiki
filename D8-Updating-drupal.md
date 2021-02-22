@@ -453,6 +453,8 @@ Esto modifica el archivo .install del módulo creando el esqueleto de la funció
 drush updatedb-status
 drush updatedb
 ```
+3. Realizar cambios en el código
+4. Hacer otro hook_update_N() para que registros existentes tengan un valor por defecto en el nuevo campo.
 
 
 
