@@ -22,6 +22,7 @@ Algunas modificaciones que se realizan en un módulo requieren programar una act
 
 ## Función hook_update_N()
 
+ - Se mete en el fichero mymodule.install
  - Se ejecuta al ejecutar update.php entre versiones menores de drupal.
  - Las funciones de actualización se implementan en el archivo .install del módulo
  - https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Extension!module.api.php/function/hook_update_N/8
@@ -298,6 +299,7 @@ function system_update_8002() {
 # Actualización de la base de datos
 
 Libro III p.279
+
 
 
 
