@@ -138,8 +138,16 @@ function mymodule_schema() {
         'not null' => TRUE,
         'default' => '',
       ],
-
+// Fecha
+'publish_date' => [
+  'description' => t('The publish date for the single news'),
+  'type' => 'text',
+  'mysql_type' => 'datetime',
+  'not null' => FALSE,
+],
 ```
+
+En el caso del campo Fecha se usa 'mysl_type' igual a datetime porque es lo que queremos usar. Pero también usamos 'type' igual a 'text' ya que si no se usa una DB tipo mysql puede ser que dicho sistema de db no tenga el tipo 'datetime' y es por lo que necesitamos un sistema tipo fallback option.
 
 # Trabajar con Schema pragmáticamente
 
