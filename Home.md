@@ -22,6 +22,7 @@
  - [Sistema de Búsqueda (Search)](https://github.com/pierregermain/MyDrupal/wiki/D8-Sistema-de-B%C3%BAsqueda-(Search))
  - [Translate modules](https://github.com/pierregermain/MyDrupal/wiki/D8-Translate-Modules)
  - [Updating Drupal](https://github.com/pierregermain/MyDrupal/wiki/D8-Updating-drupal)
+ - [Automatic Tests](https://github.com/pierregermain/MyDrupal/wiki/D8-Automatic-Tests)
 
 ## Backup drupal db
 
