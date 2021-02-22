@@ -439,6 +439,10 @@ drupal generate:update
 Esto modifica el archivo .install del módulo creando el esqueleto de la función.
 
 
+# Ejemplo completo Uno
+
+1. Añadimos columna en el *.install, en un nuevo fichero de update
+2. 
 
 
 
@@ -447,8 +451,7 @@ Esto modifica el archivo .install del módulo creando el esqueleto de la funció
 
 
 
-
-# Misc
+# Ejemplo completo Dos
 
 [Resizing Fields in Drupal 8 Without Losing Data](https://evolvingweb.ca/blog/resizing-fields-drupal-8-without-losing-data)
 
