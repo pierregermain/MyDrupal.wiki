@@ -298,12 +298,88 @@ function system_update_8002() {
 
 # Actualización de la base de datos
 
-Libro III p.279
+Pasos:
+1. Actualizar hook_shema() para que al instalar el módulo se instalen bien las tablas en la db.
+2. Implementar una nueva función hook_update_N()
+
+Más info en:
+ - https://www.drupal.org/docs/8/api/update-api/updating-database-schema-andor-data-in-drupal-8
+ - https://github.com/pierregermain/MyDrupal/wiki/D8-DB-Database#creaci%C3%B3n-schema
+
+## Añadir una nueva columna a una tabla
+
+Ejemplo: Añadir columna 'title' a la tabla 'menu_tree'.
+
+```
+function system_update_8001(&$sandbox = NULL) {
+  $database = \Drupal::database();
+  $schema = $database->schema();
+  $spec = [
+    'description' => 'The title for the link.',
+    'type' => 'blob',
+    'size' => 'big',
+    'not null' => FALSE,
+    'serialize' => TRUE,
+];
+$schema->addField('menu_tree', 'title', $spec);
+}
+```
+
+Métodos relacionados
+
+```
+Schema:changeField(). Modificar un campo de una tabla.
+Schema:dropField(). Eliminar un campo de una tabla
+```
+
+## Añadir una nueva tabla
+
+```
+Schema::createTable()
+```
+
+Ejemplo: Crear tabla foo con los campos bar y baz
+
+```
+  $database = \Drupal::database();
+  $schema = $database->schema();
+  $spec = [
+    'description' => 'The Foo table',
+    'fields' => [
+      'bar' => [
+        'description' => 'Bar field description.',
+        'type' => 'varchar',
+        'length' => 255,
+        'not null' => TRUE,
+        'default' => '',
+      ],
+      'baz' => [
+        'description' => 'Baz field description',
+        'type' => 'text',
+        'not null' => TRUE,
+      ],
+    ],
+    'primary key' => ['bar'],
+  ];
+  $schema->createTable('foo', $spec);
+```
+
+## Añadir claves primarias o índices
 
 
+Ejemplo:
 
+```
+$database = \Drupal::database();
+$schema = $database->schema();
+$spec = ['bar'];
 
+// Add bar as a normal index.
+$schema->addIndex('mytable', $spec);
 
+// Add bar as a primary key.
+$schema->addPrimaryKey('mytable', $spec);
+```
 
 # Hazlo desde la consola
 
