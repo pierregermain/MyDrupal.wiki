@@ -441,8 +441,8 @@ Esto modifica el archivo .install del módulo creando el esqueleto de la funció
 
 # Ejemplo completo Uno
 
-1. Añadimos columna en el *.install, en un nuevo fichero de update
-2. 
+1. Añadimos columna en el mymodule.install usando el hook_update_N()
+2. Ejecutar drupal module:update mymodule
 
 
 
