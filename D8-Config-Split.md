@@ -35,6 +35,8 @@ Más info:
 
 # Primeros pasos
 
+En este apartado explico cómo exportar todas las configuraciones a default y a continuación cóömo crear un split.
+
 ## 1. Exportar default
 
 Exportar todo hacia "default" con drush cex (sin tener ningún split activado). Sólo debemos tener activado las cosas que van a estar activas en TODOS los sites.
