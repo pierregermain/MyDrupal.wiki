@@ -51,6 +51,8 @@ Crear un split en modo desactivado.
 
 Dicho split al hacer drush cex va quedar exportado cómo `config_split.config_split.misplit.yml`
 
+**Importante**: Al split default le vamos a poner un peso de -1 para que los demas splits sobre escriban default.
+
 ## 4. Configurar el split:
 
 ### Complete Split
