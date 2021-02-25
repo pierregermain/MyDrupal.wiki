@@ -1,3 +1,18 @@
+- [Get Composer](#get-composer)
+- [To install new module](#to-install-new-module)
+- [To disable module](#to-disable-module)
+- [To enable/disable modules](#to-enabledisable-modules)
+- [Updating](#updating)
+	- [To update core](#to-update-core)
+- [Notes about Update Drupal core 8.7 to 8.8](#notes-about-update-drupal-core-87-to-88)
+- [Manual para hacer el update desde 8.7 a 8.8](#manual-para-hacer-el-update-desde-87-a-88)
+- [Pro Tipps](#pro-tipps)
+- [Composer templates](#composer-templates)
+	- [Install Drupal using drupal recommended project](#install-drupal-using-drupal-recommended-project)
+		- [Example](#example)
+
+
+
 ## Get Composer
 
 1. Install composer
