@@ -82,7 +82,55 @@ Drupal\Tests\block\Kernel\BlockStorageUnitTest                 2 passes
 Test run duration: 3 sec
 ```
 
-# Test Unitarios
+# Test Unitarios (PHPUnit)
+
+ - namespace de los test unitarios con phpunit: `Drupal\Tests\mymodule\Unit`
+ - cada test extiende a [UnitTestCase](https://api.drupal.org/api/drupal/core!tests!Drupal!Tests!UnitTestCase.php/class/UnitTestCase/8)
+    - que a su vez extiende a *PHPUnit_Framework_TestCase* en `/vendor/phpunit/phpunit/src/Framework/TestCase.php`
+ - cada clase tipo test llevará el sufijo *Test*
+    - Ejemplo: `/mymodule/tests/src/Unit/UserBlockTest.php`
+    - El nombre usado para la clase Test se corresponde con el nombre de la clase a testear, más el sufijo Test.
+    - Dentro del mismo Test, cada caso o prueba a realizar, se programará en un método independiente, sin argumentos, cuyo nombre empieza por *test*. Por ejempo: *testUserBlock()*.
+    
+
+## Ejemplo
+
+ - Clase a testear: `/core/lib/Drupal/Component/Serialization/Json.php`
+
+ - Clase test: `/core/tests/Drupal/Tests/Component/Serialization/JsonTest.php`
+
+La clase test del ejemplo tiene los siguientes elementos:
+ - Annotation:
+    - @coversDefaultClass: indica la clase a ser testeada
+    - @group: indica al grupo que pertenece (así podemos testear varias clases de un mismo grupo a la vez)
+ - Método setUp() 
+    - Se utiliza, por ejemplo, para definir variables (propiedades de la clase), que posteriormente se usarán en los métodos de pruebas.
+    - Dentro del método setup() se debe llamar siempre al método de la clase padre: parent::setUp();
+ - Métodos test*()
+ - Métodos assert*(): determinan si la clase evaluada supera la prueba o no:
+   - Ejemplos:
+      - assertTrue($condition, $message)
+      - assertFalse($condition, $message)
+      - assertEquals($expected, $actual, $message) para ver si 2 variables son iguales
+      - assertSame($expected, $actual, $message) para ver si 2 variables son iguales en tipo y valor
+ - Listado de asserts: https://phpunit.de/manual/current/en/appendixes.assertions.html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 # Test Funcionales (Simpletest)
 
