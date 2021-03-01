@@ -27,10 +27,45 @@ Pasos:
     - `composer require --dev 'drupal/core-dev:^8.9'`
  - Activar el módulo
 
-## Listado de módulos
+## Ejecución de tests
 
- - Ruta: /admin/config/development/testing
- - Desde el listado podemos ejecutar tests tipo Simpletest y PHPUnit
+### Desde la UI
+
+ - Listado de test:
+    - Ruta UI: `/admin/config/development/testing`
+ - Desde el listado podemos ejecutar 
+    - tests tipo Simpletest 
+    - tests tipo  PHPUnit
+ - Nota: xdebug debe estar desactivado
+
+### Desde la consola
+
+```
+cd web
+php core/scripts/run-tests.sh --list
+php core/scripts/run-tests.sh --class 'Drupal\Tests\block\Kernel\BlockStorageUnitTest'
+```
+
+Esto nos devuelve:
+```
+Drupal test run
+---------------
+
+Tests to be run:
+  - Drupal\Tests\block\Kernel\BlockStorageUnitTest
+
+Test run started:
+  Monday, March 1, 2021 - 10:47
+
+Test summary
+------------
+
+Drupal\Tests\block\Kernel\BlockStorageUnitTest                 2 passes                                      
+
+Test run duration: 3 sec
+```
+
+
 
 
 
