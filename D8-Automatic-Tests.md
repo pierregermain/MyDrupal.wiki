@@ -1,3 +1,26 @@
-Tipos de Tests
-- Tests unitarios. Realizan comprobaciones a nivel de clases.
-- Tests funcionales. Realizan comprobaciones de funcionalidad a un nivel más alto, simulando la carga del sitio en el navegador.
+# Introducción
+
+## Tipos de Tests
+- Tests unitarios. Realizan comprobaciones a nivel de clases. **PHPUnit**
+- Tests funcionales. Realizan comprobaciones de funcionalidad a un nivel más alto, simulando la carga del sitio en el navegador. **Simpletest**
+
+## Enlaces Relacionados
+
+Automated tests:
+https://api.drupal.org/api/drupal/core!core.api.php/group/testing/8.2.x
+
+PHPUnit in Drupal 8:
+https://www.drupal.org/docs/8/phpunit
+
+# Ejecución de tests
+
+## Módulo **Testing**
+
+ - Permite ejecutar los tests desde la consola y UI.
+
+
+
+
+
+
+
