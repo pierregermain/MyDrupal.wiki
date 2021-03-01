@@ -6,8 +6,8 @@
 	- [Ejecución de tests](#ejecución-de-tests-1)
 		- [Desde la UI](#desde-la-ui)
 		- [Desde la consola](#desde-la-consola)
-		- [Listado](#listado)
-		- [Ejecución](#ejecución)
+		    - [Listado](#listado)
+		    - [Ejecución](#ejecución)
 
 # Introducción
 
@@ -51,13 +51,13 @@ Pasos:
 
 ### Desde la consola
 
-### Listado
+#### Listado
 ```
 cd web
 php core/scripts/run-tests.sh --list
 ```
 
-### Ejecución
+#### Ejecución
 ```
 cd web
 php core/scripts/run-tests.sh --class 'Drupal\Tests\block\Kernel\BlockStorageUnitTest'
@@ -81,6 +81,13 @@ Drupal\Tests\block\Kernel\BlockStorageUnitTest                 2 passes
 
 Test run duration: 3 sec
 ```
+
+# Test Unitarios
+
+# Test Funcionales (Simpletest)
+
+# Test Funcionales (PHPUnit)
+
 
 
 
