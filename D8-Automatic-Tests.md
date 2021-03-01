@@ -115,6 +115,24 @@ La clase test del ejemplo tiene los siguientes elementos:
       - assertSame($expected, $actual, $message) para ver si 2 variables son iguales en tipo y valor
  - Listado de asserts: https://phpunit.de/manual/current/en/appendixes.assertions.html
 
+## Objetos Mock
+
+Ejemplo:
+
+```
+protected function setUp() {
+  parent::setUp();
+  $this->kernel = $this->getMock('Symfony\Component\HttpKernel\HttpKernelInterface');
+  $this->banManager = $this->getMock('Drupal\ban\BanIpManagerInterface');
+  $this->banMiddleware = new BanMiddleware($this->kernel, $this->banManager);
+}
+```
+
+Luego indicamos que para el método 'doSomething' (method()), devuelva el valor 'foo' (willReturn()). Esto implica que, al hacer una llamada a $this->bar->doSomething(), el valor devuelto será 'foo'.
+
+Esta es la forma de testear clases que dependen de objetos de otras clases, evitando dependencias que puedan romper la ejecución del test o dar resultados inesperados.
+
+
 
 
 
