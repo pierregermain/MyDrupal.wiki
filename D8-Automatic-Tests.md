@@ -17,6 +17,7 @@ https://www.drupal.org/docs/8/phpunit
 ## Módulo **Testing**
 
  - Permite ejecutar los tests desde la consola y UI.
+ - Se necesita tener [dependencias](https://www.drupal.org/docs/automated-testing/phpunit-in-drupal/running-phpunit-tests) instaladas.
 
 
 
