@@ -40,9 +40,15 @@ Pasos:
 
 ### Desde la consola
 
+### Listado
 ```
 cd web
 php core/scripts/run-tests.sh --list
+```
+
+### Ejecución
+```
+cd web
 php core/scripts/run-tests.sh --class 'Drupal\Tests\block\Kernel\BlockStorageUnitTest'
 ```
 
