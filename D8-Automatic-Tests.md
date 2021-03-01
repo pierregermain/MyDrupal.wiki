@@ -27,6 +27,12 @@ Pasos:
     - `composer require --dev 'drupal/core-dev:^8.9'`
  - Activar el módulo
 
+## Listado de módulos
+
+ - Ruta: /admin/config/development/testing
+ - Desde el listado podemos ejecutar tests tipo Simpletest y PHPUnit
+
+
 
 
 
