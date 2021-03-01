@@ -18,10 +18,14 @@ https://www.drupal.org/docs/8/phpunit
 
  - Permite ejecutar los tests desde la consola y UI.
  - Se necesita tener [dependencias](https://www.drupal.org/docs/automated-testing/phpunit-in-drupal/running-phpunit-tests) instaladas.
+
+Pasos:
+
  - Si ya tienes un proyecto montado sin estas dependencias:
     - borra /vendor
     - borra el .lock file
     - `composer require --dev 'drupal/core-dev:^8.9'`
+ - Activar el módulo
 
 
 
