@@ -6,8 +6,15 @@
 	- [Ejecución de tests](#ejecución-de-tests-1)
 		- [Desde la UI](#desde-la-ui)
 		- [Desde la consola](#desde-la-consola)
-		    - [Listado](#listado)
-		    - [Ejecución](#ejecución)
+			- [Listado](#listado)
+			- [Ejecución](#ejecución)
+- [Test Unitarios (PHPUnit)](#test-unitarios-phpunit)
+	- [Ejemplo](#ejemplo)
+	- [Objetos Mock](#objetos-mock)
+- [Test Funcionales (Simpletest)](#test-funcionales-simpletest)
+	- [Ejemplo:](#ejemplo-1)
+- [Test Funcionales (PHPUnit)](#test-funcionales-phpunit)
+
 
 # Introducción
 
