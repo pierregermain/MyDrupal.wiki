@@ -132,25 +132,35 @@ Luego indicamos que para el método 'doSomething' (method()), devuelva el valor 
 
 Esta es la forma de testear clases que dependen de objetos de otras clases, evitando dependencias que puedan romper la ejecución del test o dar resultados inesperados.
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+TODO: Ampliar más sobre esto si hace falta
 
 # Test Funcionales (Simpletest)
+
+Disponemos de dos clases base que extenderemos:
+ - \Drupal\simpletest\WebTestBase: Necesita tener drupal instalado. Es el + usado. Simula un navegador web.
+ - \Drupal\KernelTests\KernelTestBase: No necesita tener drupal instalado. Es - usado. Necesita crear todo manualmente.
+
+Métodos: https://api.drupal.org/api/drupal/core!modules!simpletest!src!WebTestBase.php/class/WebTestBase/8
+
+ - namespace: Drupal\mymodule\Tests
+ - carpeta: mymodule/src/Tests/
+ - nombre test: /mymodule/src/Tests/CreateUserTest.php
+
+## Ejemplo:
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 # Test Funcionales (PHPUnit)
 
