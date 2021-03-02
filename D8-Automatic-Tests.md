@@ -98,6 +98,7 @@ Test run duration: 3 sec
     - Ejemplo: `/mymodule/tests/src/Unit/UserBlockTest.php`
     - El nombre usado para la clase Test se corresponde con el nombre de la clase a testear, más el sufijo Test.
     - Dentro del mismo Test, cada caso o prueba a realizar, se programará en un método independiente, sin argumentos, cuyo nombre empieza por *test*. Por ejempo: *testUserBlock()*.
+    - Nota: Unit es la ruta desde el /src al .php
     
 
 ## Ejemplo
