@@ -1,10 +1,12 @@
 - [Config Split](#config-split)
+	- [Dependencias](#dependencias)
 - [Primeros pasos](#primeros-pasos)
 	- [1. Exportar default](#1-exportar-default)
 	- [2. Instalar config split](#2-instalar-config-split)
 	- [3. Crear un split](#3-crear-un-split)
 	- [4. Configurar el split:](#4-configurar-el-split)
 		- [Complete Split](#complete-split)
+			- [Ejemplo: Quiero activar un módulo en un split](#ejemplo-quiero-activar-un-módulo-en-un-split)
 		- [Conditional Split](#conditional-split)
 	- [5. Crear carpetas](#5-crear-carpetas)
 		- [6. Weight](#6-weight)
@@ -32,6 +34,19 @@ Más info:
  - [Drupal Con Vienna 2017 Advanced Configuration Management with Config Split](https://events.drupal.org/sites/default/files/slides/advanced_CM-config_split-DCvienna2017.pdf)
  - [La configuration dans Drupal et le module config_split](https://www.youtube.com/watch?v=qy_nq3_sbyM)
  - [Config Split (Español), a partir del minuto 10](https://youtu.be/aOv6COr6b14?t=557)
+
+## Dependencias
+
+Config Split 1.7:
+ - drush9 (no drush 10)
+ - drupal/config_filter version  8.x-1.7+2-dev (no 2.2.0)
+
+el composer json, sus require se quedan asi
+
+```
+        "drupal/config_filter": "1.x-dev",
+        "drupal/config_split": "^1.7",
+```
 
 # Primeros pasos
 
