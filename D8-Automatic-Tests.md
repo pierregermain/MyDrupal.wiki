@@ -121,7 +121,16 @@ La clase test del ejemplo tiene los siguientes elementos:
       - assertFalse($condition, $message)
       - assertEquals($expected, $actual, $message) para ver si 2 variables son iguales
       - assertSame($expected, $actual, $message) para ver si 2 variables son iguales en tipo y valor
+      - assertGreaterThan(), assertGreaterThanOrEqual(), assertLessThan() y assertLessThanOrEqual()
+      - assertDirectoryExists(), assertDirectoryIsReadable(), assertDirectoryIsWritable()
+      - assertFileEquals(), assertFileExists(), assertFileIsReadable() y assertFileIsWritable().
+      - assertContains(), assertNotContains().
  - Listado de asserts: https://phpunit.de/manual/current/en/appendixes.assertions.html
+
+
+```
+$this->assertSame($this->string, $json_decoded, 'Encoding a string to JSON and decoding back results in the original string.');
+```
 
 ## Objetos Mock
 
