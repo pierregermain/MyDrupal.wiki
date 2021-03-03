@@ -98,13 +98,15 @@ Test run duration: 3 sec
     - Ejemplo: `/mymodule/tests/src/Unit/UserBlockTest.php`
     - El nombre usado para la clase Test se corresponde con el nombre de la clase a testear, más el sufijo Test.
     - Dentro del mismo Test, cada caso o prueba a realizar, se programará en un método independiente, sin argumentos, cuyo nombre empieza por *test*. Por ejempo: *testUserBlock()*.
-    - Nota: /tests/Unit/algo es la ruta desde el /src/algo:
+    - Nota sobre las rutas: https://www.drupal.org/docs/testing/phpunit-in-drupal/phpunit-file-structure-namespace-and-required-metadata
 
 Ejemplo de Rutas:
 ```
 /src/Plugin/Fipsum/LoremIpsum.php
 tendrá su Test
-/tests/src/Unit/Plugin/Fipsum/LoremIpsumTest.php
+/tests/src/Unit/LoremIpsumTest.php
+con 
+namespace Drupal\Tests\forcontu_plugins\Unit;
 ```
 
 
