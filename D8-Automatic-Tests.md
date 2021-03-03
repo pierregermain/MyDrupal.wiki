@@ -141,6 +141,9 @@ La clase test del ejemplo tiene los siguientes elementos:
 $this->assertSame($this->string, $json_decoded, 'Encoding a string to JSON and decoding back results in the original string.');
 ```
 
+Ejemplo completo en LoremIpsumTest.php
+
+
 ## Objetos Mock
 
 Ejemplo:
