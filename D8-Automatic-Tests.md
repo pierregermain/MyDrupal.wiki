@@ -180,7 +180,19 @@ TODO: Ampliar más sobre esto si hace falta
 
 ## Métodos assert*()
 
-Usaremos métodos assert del tipo *$this->assertSession()-> métodoAssert ();*
+ - Usaremos métodos assert del tipo *$this->assertSession()-> métodoAssert ();*
+ - Métodos disponibles: https://api.drupal.org/api/drupal/core%21tests%21Drupal%21Tests%21WebAssert.php/class/WebAssert/8.2.x
+
+Ejemplos:
+
+```
+# Ejemplo 1
+$assert = $this->assertSession()->pageTextContains('foo text');
+
+# Ejemplo 2
+$assert = $this->assertSession();
+$assert->pageTextContains('foo text');
+```
 
 
 
