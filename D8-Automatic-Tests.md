@@ -194,6 +194,63 @@ $assert = $this->assertSession();
 $assert->pageTextContains('foo text');
 ```
 
+Ejemplo completo:
+`/modules/contrib/examples/cron_example/tests/src/Functional/CronExampleTest.php`
+
+Explicación del código:
+
+1. $modules contiene los módulos a ser instalados para realizar el test
+
+```
+  public static $modules = ['cron_example', 'node'];
+```
+
+
+2. Dentro del setUp() se crea un nuevo usuario con sus permisos
+
+```
+  public function setUp() {
+    parent::setUp();
+    // Create user. Search content permission granted for the search block to
+    // be shown.
+    $this->drupalLogin($this->drupalCreateUser(['administer site configuration', 'access content']));
+  }
+
+```
+
+3. Se utiliza el método assertSession() para acceder a comprobaciones assert adicionales.
+
+```
+    $assert = $this->assertSession();
+```
+
+4. Cargamos la página dado el route
+
+```
+    $cron_form = Url::fromRoute('cron_example.description');
+```
+
+5. Obtener la página
+```
+    $this->drupalGet($cron_form);
+```
+
+6. Se envía el formulario
+```
+    $this->drupalPostForm(NULL, $post, 'Run cron now');
+
+```
+
+6. Miramos si hay el siguiente string
+```
+    $assert->pageTextContains('cron_example executed at');
+```
+
+7. Comprobación si hay texto con expresión regular
+```
+    $assert->responseMatches('/Queue 2 worker processed item with sequence 100 /');
+```
+
 
 
 
