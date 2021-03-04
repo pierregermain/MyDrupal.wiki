@@ -196,6 +196,7 @@ $assert->pageTextContains('foo text');
 
 Ejemplo completo:
 `/modules/contrib/examples/cron_example/tests/src/Functional/CronExampleTest.php`
+https://git.drupalcode.org/project/examples/-/blob/3.x/modules/cron_example/tests/src/Functional/CronExampleTest.php
 
 Explicación del código:
 
@@ -250,26 +251,5 @@ Explicación del código:
 ```
     $assert->responseMatches('/Queue 2 worker processed item with sequence 100 /');
 ```
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
