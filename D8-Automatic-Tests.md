@@ -165,7 +165,7 @@ TODO: Ampliar más sobre esto si hace falta
 
 # Test Funcionales (Simpletest)
 
-** SimpleTest was removed from Drupal core in favour of using PHPUnit for its testing needs.**
+**SimpleTest was removed from Drupal core in favour of using PHPUnit for its testing needs.**
 
 Disponemos de dos clases base que extenderemos:
  - **\Drupal\simpletest\WebTestBase**: Necesita tener drupal instalado. Es el más usado. Simula un navegador web.
