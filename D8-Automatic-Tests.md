@@ -170,7 +170,22 @@ TODO: Ampliar más sobre esto si hace falta
 
  - namespace: Drupal\Tests\mymodule\Functional
  - carpeta dentro del módulo: mymodule/tests/src/Functional
- - clase a ser extendida: \Drupal\Tests\[BrowserTestBase](https://api.drupal.org/api/drupal/core!tests!Drupal!Tests!BrowserTestBase.php/class/BrowserTestBase/8)
+ - clase a ser extendida: \Drupal\Tests\BrowserTestBase
+ - Api: https://api.drupal.org/api/drupal/core!tests!Drupal!Tests!BrowserTestBase.php/class/BrowserTestBase/8
+ - La clase test usa el **sufijo** Test
+    - Ejemplo: /mymodule/tests/src/Funtional/FooAddTest.php
+ - Usaremos en los Annotations la directiva **@group** para agrupar tests similares
+ - Los métodos de cada test no tienen argumentos y empiezan por la palabra **test**:
+    - Ejemplo: testFooAddBar()
+
+## Métodos assert*()
+
+Usaremos métodos assert del tipo *$this->assertSession()-> métodoAssert ();*
+
+
+
+
+
 
 
 
