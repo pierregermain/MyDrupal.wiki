@@ -168,6 +168,13 @@ TODO: Ampliar más sobre esto si hace falta
 
 # Test Funcionales (PHPUnit)
 
+ - namespace: Drupal\Tests\mymodule\Functional
+ - carpeta dentro del módulo: mymodule/tests/src/Functional
+ - clase a ser extendida: \Drupal\Tests\[BrowserTestBase](https://api.drupal.org/api/drupal/core!tests!Drupal!Tests!BrowserTestBase.php/class/BrowserTestBase/8)
+
+
+
+
 
 
 
