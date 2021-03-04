@@ -12,7 +12,6 @@
 	- [Ejemplo](#ejemplo)
 	- [Objetos Mock](#objetos-mock)
 - [Test Funcionales (Simpletest)](#test-funcionales-simpletest)
-	- [Ejemplo:](#ejemplo-1)
 - [Test Funcionales (PHPUnit)](#test-funcionales-phpunit)
 
 
