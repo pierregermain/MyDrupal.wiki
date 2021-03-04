@@ -165,19 +165,22 @@ TODO: Ampliar más sobre esto si hace falta
 
 # Test Funcionales (Simpletest)
 
+** SimpleTest was removed from Drupal core in favour of using PHPUnit for its testing needs.**
+
 Disponemos de dos clases base que extenderemos:
- - \Drupal\simpletest\**WebTestBase**: Necesita tener drupal instalado. Es el más usado. Simula un navegador web.
- - \Drupal\KernelTests\**KernelTestBase**: No necesita tener drupal instalado. Es menos usado. Necesitas crear todo manualmente.
+ - **\Drupal\simpletest\WebTestBase**: Necesita tener drupal instalado. Es el más usado. Simula un navegador web.
+ - **\Drupal\KernelTests\KernelTestBase**: No necesita tener drupal instalado. Es menos usado. Necesitas crear todo manualmente.
 
 Importante:
- - [Métodos](https://api.drupal.org/api/drupal/core!modules!simpletest!src!WebTestBase.php/class/WebTestBase/8)
+ - Métodos: https://api.drupal.org/api/drupal/core!modules!simpletest!src!WebTestBase.php/class/WebTestBase/8
  - namespace: Drupal\mymodule\Tests
  - carpeta: mymodule/src/Tests/
  - nombre test: /mymodule/src/Tests/CreateUserTest.php
 
-TODO: Ampliar / Ejemplos
-
 # Test Funcionales (PHPUnit)
+
+
+
 
 
 
