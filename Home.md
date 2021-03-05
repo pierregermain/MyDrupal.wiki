@@ -23,6 +23,7 @@
  - [Translate modules](https://github.com/pierregermain/MyDrupal/wiki/D8-Translate-Modules)
  - [Updating Drupal](https://github.com/pierregermain/MyDrupal/wiki/D8-Updating-drupal)
  - [Automatic Tests](https://github.com/pierregermain/MyDrupal/wiki/D8-Automatic-Tests)
+ - [Emails](https://github.com/pierregermain/MyDrupal/wiki/D8-Emails)
 
 ## Backup drupal db
 
