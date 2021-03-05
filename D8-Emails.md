@@ -35,7 +35,7 @@ Hook:
 /**
  * Implements hook_mail().
  */
-function forcontu_email_mail($key, &$message, $params) {
+function mymodule_mail($key, &$message, $params) {
   $options = [
     'langcode' => $message['langcode'],
   ];
@@ -58,10 +58,10 @@ message:', ['@name' => $username], $options);
 Formulario
 
 ```
-forcontu_email.message:
-  path: '/forcontu/email/message'
+mymodule.message:
+  path: '/mymodule/email/message'
   defaults:
-    _form: '\Drupal\forcontu_email\Form\ForcontuEmailMessageForm'
+    _form: '\Drupal\mymodule\Form\MymoduleMessageForm'
   requirements:
     _role: 'authenticated'
 ```
@@ -69,7 +69,7 @@ forcontu_email.message:
 ```
 <?php
 
-namespace Drupal\forcontu_email\Form;
+namespace Drupal\mymodule\Form;
 
 use Drupal\Core\Form\FormBase;
 use Drupal\Core\Form\FormStateInterface;
@@ -78,7 +78,7 @@ use Drupal\Core\Mail\MailManagerInterface;
 use Egulias\EmailValidator\EmailValidator;
 use Symfony\Component\DependencyInjection\ContainerInterface;
 
-class ForcontuEmailMessageForm extends FormBase {
+class MymoduleMessageForm extends FormBase {
 
   protected $mailManager;
 
@@ -103,7 +103,7 @@ class ForcontuEmailMessageForm extends FormBase {
   }
 
   public function getFormId() {
-    return 'forcontu_email_message_form';
+    return 'mymodule_message_form';
   }
 
   public function buildForm(array $form, FormStateInterface $form_state) {
@@ -141,7 +141,7 @@ is not a valid email address.', ['%email' => $email]));
   public function submitForm(array &$form, FormStateInterface $form_state) {
     // elimina elementos internos y botones de $form_state
     $form_values = $form_state->cleanValues()->getValues();
-    $module = 'forcontu_email';
+    $module = 'mymodule';
     $key = 'contact_message';
     $to = $form_values['message_to'];
     $params = $form_values;
