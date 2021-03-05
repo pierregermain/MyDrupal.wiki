@@ -1,11 +1,14 @@
 - [Watchdog](#watchdog)
+	- [tldr](#tldr)
 - [Messenger](#messenger)
+	- [tldr](#tldr-1)
 - [Inyección del logger](#inyección-del-logger)
 - [Implementar un sistema de log personalizado](#implementar-un-sistema-de-log-personalizado)
 
 # Watchdog
 
-Ejemplo con notice
+## tldr
+
 ```
 \Drupal::logger('my_module')->notice(t('New User %username inserted.'),
 [
@@ -49,6 +52,8 @@ $error);
 ```
 
 # Messenger
+
+## tldr
 
 ```
 \Drupal::messenger()->addStatus(t('This is a successful message.'));
