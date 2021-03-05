@@ -133,6 +133,7 @@ is not a valid email address.', ['%email' => $email]));
   }
 
   public function submitForm(array &$form, FormStateInterface $form_state) {
+    // elimina elementos internos y botones de $form_state
     $form_values = $form_state->cleanValues()->getValues();
     $module = 'forcontu_email';
     $key = 'contact_message';
@@ -177,7 +178,7 @@ donde:
    - $account->getPreferredLangcode(): Idioma del destinatario
    - \Drupal::currentUser()->getPreferredLangcode(): Idioma del usuario actual en el site
    - \Drupal::languageManager()->getDefaultLanguage()->getId(): Idioma neutral
- - $params. Opcional
+ - $params. Opcional. Por medio de $params podemos compartir información entre el método mail() y hook_mail().
  - $reply. Opcional. Suele tener el valor de $from
  - $send. S epone a TRUE para que se mande el email.
 
