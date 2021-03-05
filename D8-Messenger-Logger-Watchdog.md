@@ -151,3 +151,5 @@ Para usar el servicio una vez inyectado
 ```
 $this->logger->notice('Test message');
 ```
+
+Más info sobre servicios y DI: https://github.com/pierregermain/MyDrupal/wiki/D8-Inyecci%C3%B3n-de-servicios-en-la-clase-controladora-(current-user)
