@@ -1,4 +1,20 @@
+- [Watchdog](#watchdog)
+- [Messenger](#messenger)
+- [Inyección del logger](#inyección-del-logger)
+
+
+
 # Watchdog
+
+Ejemplo con notice
+```
+\Drupal::logger('my_module')->notice(t('New User %username inserted.'),
+[
+'%username' => $form_state->getValue('username'),
+]);
+```
+
+
 
  - En D7 se usaba watchdog(), ahora en D8 usamos el servicio 'logger.factory'.
 
@@ -23,13 +39,7 @@ Otros métodos disponibles en LoggerInterface: https://api.drupal.org/api/drupal
 
 Concretamente el método log acepta también el parámetro #level que puede ser RfcLogLevel::NOTICE, RfcLogLevel::ALERT, RfcLogLevel::EMERGENCY, etc.)
 
-Ejemplo con notice
-```
-\Drupal::logger('my_module')->notice(t('New User %username inserted.'),
-[
-'%username' => $form_state->getValue('username'),
-]);
-```
+
 
 Ejemplo con log
 ```
