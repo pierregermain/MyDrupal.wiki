@@ -20,7 +20,6 @@ donde:
     - from
     - headers
  - $params
-```
 
 Ejemplo:
 
