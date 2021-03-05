@@ -1,3 +1,9 @@
+- [Envío de emails](#envío-de-emails)
+	- [hook_mail()](#hook_mail)
+	- [plugin Mail Manager](#plugin-mail-manager)
+	- [hook_mail_alter()](#hook_mail_alter)
+
+
 # Envío de emails
 
 ## hook_mail()
@@ -164,6 +170,8 @@ your message and it was not sent.'), 'error');
 Es el que envía el email y rellena variables / datos (por ejemplo el destinatario)
 
  - servicio 'plugin.manager.mail'
+ - se puede meter en un submit por ejemplo
+
 
 ```
 MailManager::mail($module, $key, $to, $langcode, $params = array(), $reply = NULL, $send = TRUE)
@@ -182,23 +190,41 @@ donde:
  - $reply. Opcional. Suele tener el valor de $from
  - $send. S epone a TRUE para que se mande el email.
 
-devuelve un array con el resultado de la operación.
+esto devuelve un array con el resultado de la operación.
  
 
+## hook_mail_alter()
 
 
+ - permite modificar los mensajes de email antes de ser enviados.
+ - Cualquier módulo puede interactuar con un mensaje antes de ser enviado, siempre que conozca su identificador (sigue el patrón '$module_$key').
 
+```
+hook_mail_alter (&$message)
+```
 
+El parámetro $message solicitado por la función hook_mail_alter() será un
+array estructurado con los mismos campos que los del parámetro $message en
+hook_mail(). A su vez se corresponde con el array $message devuelto por
+MailManager::mail(). El parámetro $message se pasa a la función por referencia,
+para que pueda ser modificado por cualquier módulo.
 
+Ejemplo: incluir una línea adicional al final del mensaje que indica el nombre del sitio desde donde se envió el correo.
 
-
-
-se puede meter en un submit por ejemplo
-
-## Función hook_mail_alter()
-
-
-
+```
+/**
+ * Implements hook_mail_alter().
+ */
+function mymodule_mail_alter(&$message) {
+  if ($message['id'] == 'contact_page_mail') {
+    $site_name = \Drupal::config('system.site')->get('name');
+    $signature = t("\n--\nMail altered by email_example module.",
+      [], $options);
+    $message['body'][] = t("Mail sent out from @site-name",
+      ['@site-name' => $site_name]);
+  }
+}
+```
 
 
 
