@@ -141,6 +141,7 @@ is not a valid email address.', ['%email' => $email]));
     $params = $form_values;
     $language_code = $this->languageManager->getDefaultLanguage()->getId();
     $send_now = TRUE;
+    // Llamada a Mail Manager para mandar el mail
     $result = $this->mailManager->mail($module, $key, $to,
       $language_code, $params, NULL, $send_now);
     if ($result['result'] == TRUE) {
@@ -165,8 +166,7 @@ Es el que envía el email y rellena variables / datos (por ejemplo el destinatar
  - servicio 'plugin.manager.mail'
 
 ```
-MailManager::mail($module, $key, $to, $langcode, $params = array(), $reply =
-NULL, $send = TRUE)
+MailManager::mail($module, $key, $to, $langcode, $params = array(), $reply = NULL, $send = TRUE)
 ```
 donde:
  - $module. Es el identificador que se pasa al hook
@@ -180,7 +180,10 @@ donde:
    - \Drupal::languageManager()->getDefaultLanguage()->getId(): Idioma neutral
  - $params. Opcional
  - $reply. Opcional. Suele tener el valor de $from
- - $send
+ - $send. S epone a TRUE para que se mande el email.
+
+devuelve un array con el resultado de la operación.
+ 
 
 
 
