@@ -103,3 +103,47 @@ $this->logger->notice('...');
 //....
 $container->get('logger.factory')->get('image')
 ```
+
+# Implementar un sistema de log personalizado
+
+para no escribir en la tabla watchdog
+
+
+services
+
+```
+services:
+  logger.mymodule:
+    class: Drupal\mymodule\Logger\MymoduleLog
+    tags:
+      - { name: logger }
+```
+
+clase /src/Logger/MymoduleLoggerLog
+```
+<?php
+
+namespace Drupal\mymodule\Logger;
+
+use Drupal\Core\Logger\RfcLoggerTrait;
+use Psr\Log\LoggerInterface;
+
+class MymoduleLog implements LoggerInterface {
+
+  use RfcLoggerTrait;
+
+  /**
+   * {@inheritdoc}
+   */
+  public function log($level, $message, array $context = []) {
+    // Custom log
+  }
+
+}
+```
+
+Para usar el servicio una vez inyectado
+
+```
+$this->logger->notice('Test message');
+```
