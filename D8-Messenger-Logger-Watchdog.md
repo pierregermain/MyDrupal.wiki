@@ -21,7 +21,9 @@ Otros métodos disponibles en LoggerInterface: https://api.drupal.org/api/drupal
  - debug($message, $context)
 
 
-Ejemplo:
+Concretamente el método log acepta también el parámetro #level que puede ser RfcLogLevel::NOTICE, RfcLogLevel::ALERT, RfcLogLevel::EMERGENCY, etc.)
+
+Ejemplo con notice
 ```
 \Drupal::logger('my_module')->notice(t('New User %username inserted.'),
 [
@@ -29,8 +31,13 @@ Ejemplo:
 ]);
 ```
 
-
-
+Ejemplo con log
+```
+// Ejemplo log()
+\Drupal::logger('php')->log($error['severity_level'], '%type:
+@message in %function (line %line of %file) @backtrace_string.',
+$error);
+```
 
 # Messenger
 
@@ -40,3 +47,55 @@ Ejemplo:
 \Drupal::messenger()->addError(t('This is an error message.'));
 ```
 
+# Inyección del logger
+
+Ejemplo: /core/modules/image/scr/ImageEffectBase.php
+
+...
+use Psr\Log\LoggerInterface;
+
+//...
+
+  /**
+   * A logger instance.
+   *
+   * @var \Psr\Log\LoggerInterface
+   */
+  protected $logger;
+
+/...
+
+  /**
+   * {@inheritdoc}
+   */
+  public function __construct(array $configuration, $plugin_id, $plugin_definition, LoggerInterface $logger) {
+    parent::__construct($configuration, $plugin_id, $plugin_definition);
+
+    $this->setConfiguration($configuration);
+    $this->logger = $logger;
+  }
+  /**
+   * {@inheritdoc}
+   */
+  public static function create(ContainerInterface $container, array $configuration, $plugin_id, $plugin_definition) {
+    return new static(
+      $configuration,
+      $plugin_id,
+      $plugin_definition,
+      $container->get('logger.factory')->get('image')
+    );
+  }
+///...
+
+$this->logger->notice('...');
+
+
+
+
+
+```
+
+
+
+$container->get('logger.factory')->get('image')
+```
