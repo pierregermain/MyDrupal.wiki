@@ -61,7 +61,7 @@ $error);
 
 Ejemplo: /core/modules/image/scr/ImageEffectBase.php
 
-...
+```
 use Psr\Log\LoggerInterface;
 
 //...
@@ -84,6 +84,7 @@ use Psr\Log\LoggerInterface;
     $this->setConfiguration($configuration);
     $this->logger = $logger;
   }
+
   /**
    * {@inheritdoc}
    */
@@ -99,13 +100,6 @@ use Psr\Log\LoggerInterface;
 
 $this->logger->notice('...');
 
-
-
-
-
-```
-
-
-
+//....
 $container->get('logger.factory')->get('image')
 ```
