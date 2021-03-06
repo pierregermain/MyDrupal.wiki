@@ -24,6 +24,7 @@
  - [Updating Drupal](https://github.com/pierregermain/MyDrupal/wiki/D8-Updating-drupal)
  - [Automatic Tests](https://github.com/pierregermain/MyDrupal/wiki/D8-Automatic-Tests)
  - [Emails](https://github.com/pierregermain/MyDrupal/wiki/D8-Emails)
+ - [Logs](https://github.com/pierregermain/MyDrupal/wiki/D8-Messenger-Logger-Watchdog)
 
 ## Backup drupal db
 
