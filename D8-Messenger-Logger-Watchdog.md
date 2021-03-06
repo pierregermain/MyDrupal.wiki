@@ -1,13 +1,13 @@
-- [Watchdog](#watchdog)
-  - [tldr](#tldr)
-- [Messenger](#messenger)
-  - [tldr](#tldr-1)
+- [tldr](#tldr)
+	- [Watchdog](#watchdog)
+	- [Messenger](#messenger)
+- [Watchdog](#watchdog-1)
 - [Inyección del logger](#inyección-del-logger)
 - [Implementar un sistema de log personalizado](#implementar-un-sistema-de-log-personalizado)
+	- [Ejemplo de custom logger](#ejemplo-de-custom-logger)
+# tldr
 
-# Watchdog
-
-## tldr
+## Watchdog
 
 ```
 \Drupal::logger('my_module')->notice(t('New User %username inserted.'),
@@ -16,7 +16,15 @@
 ]);
 ```
 
+## Messenger
 
+```
+\Drupal::messenger()->addStatus(t('This is a successful message.'));
+\Drupal::messenger()->addWarning(t('This is a warning message.'));
+\Drupal::messenger()->addError(t('This is an error message.'));
+```
+
+# Watchdog
 
  - En D7 se usaba watchdog(), ahora en D8 usamos el servicio 'logger.factory'.
 
@@ -51,15 +59,7 @@ Ejemplo con log
 $error);
 ```
 
-# Messenger
 
-## tldr
-
-```
-\Drupal::messenger()->addStatus(t('This is a successful message.'));
-\Drupal::messenger()->addWarning(t('This is a warning message.'));
-\Drupal::messenger()->addError(t('This is an error message.'));
-```
 
 # Inyección del logger
 
