@@ -7,15 +7,15 @@ What you need to learn:
  - [x] knowledge of HTML and CSS, 
  - [x] object-oriented PHP programming concepts, 
  - [x] managing dependencies with Composer, 
- - [ ] [automated testing](https://drupalize.me/series/automated-testing-drupal-8) 
+ - [x] [automated testing](https://drupalize.me/series/automated-testing-drupal-8) 
  - [x] Git for version control.
 - 2.0 Drupal core API:
  - [x] Drupal 8 Module Development
  - [x] Routes and Menus
  - [x] Forms
- - [ ] Entity API
+ - [x] Entity API
  - [x] Plugin API
- - [ ] Field API
+ - [x] Field API
 - 3.0 Debug code and troubleshooting
  - [x] Debug Code
  - [x] Fix Problems
