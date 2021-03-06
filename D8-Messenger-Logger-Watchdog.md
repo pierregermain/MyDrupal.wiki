@@ -158,4 +158,10 @@ Para usar el servicio sin DI:
   \Drupal::service('logger.mymodule')->log(RfcLogLevel::NOTICE,"hello");
 ```
 
-Más info sobre servicios y DI: https://github.com/pierregermain/MyDrupal/wiki/D8-Inyecci%C3%B3n-de-servicios-en-la-clase-controladora-(current-user)
+Más info sobre servicios y DI:
+https://github.com/pierregermain/MyDrupal/wiki/D8-Inyecci%C3%B3n-de-servicios-en-la-clase-controladora-(current-user)
+
+Otro ejemplo completo:
+/core/modules/dblog/src/Logger/DbLog.php
+ - Uso del RfcLoggerTrait
+   - Sólo necesitas implementar el método Log()
