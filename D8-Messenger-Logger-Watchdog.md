@@ -1,7 +1,7 @@
 - [Watchdog](#watchdog)
-	- [tldr](#tldr)
+  - [tldr](#tldr)
 - [Messenger](#messenger)
-	- [tldr](#tldr-1)
+  - [tldr](#tldr-1)
 - [Inyección del logger](#inyección-del-logger)
 - [Implementar un sistema de log personalizado](#implementar-un-sistema-de-log-personalizado)
 
@@ -165,3 +165,114 @@ Otro ejemplo completo:
 /core/modules/dblog/src/Logger/DbLog.php
  - Uso del RfcLoggerTrait
    - Sólo necesitas implementar el método Log()
+
+## Ejemplo de custom logger
+
+Llamada desde un hook
+```
+    \Drupal::logger('logger.mymodule_logger')->notice("Si se han borrado registros");
+    \Drupal::logger('logger.mymodule_logger')->notice("Registros borrados: ".$num);
+
+```
+
+Servicio:
+
+```
+services:
+  logger.mymodule_logger:
+    arguments: ['@config.factory', '@logger.log_message_parser', '@request_stack', '@current_user']
+    class: Drupal\mymodule_logger\Logger\MymoduleLoggerLog
+    tags:
+      - { name: logger }
+
+```
+
+Clase Logger custom:
+
+```
+<?php
+
+namespace Drupal\mymodule_logger\Logger;
+
+use Drupal\Core\Config\ConfigFactoryInterface;
+use Drupal\Core\File\FileSystem;
+use Drupal\Core\Logger\LogMessageParserInterface;
+use Drupal\Core\Logger\RfcLoggerTrait;
+use Drupal\Core\Session\AccountProxyInterface;
+use Psr\Log\LoggerInterface;
+use Symfony\Component\HttpFoundation\RequestStack;
+
+class MymoduleLoggerLog implements LoggerInterface {
+
+  use RfcLoggerTrait;
+
+  /**
+   * The message's placeholders parser.
+   *
+   * @var \Drupal\Core\Logger\LogMessageParserInterface
+   */
+  protected $parser;
+
+  /**
+   * @var \Drupal\Core\Config\ConfigFactoryInterface
+   */
+  private $config;
+
+  /**
+   * @var \Drupal\Core\Session\AccountProxyInterface
+   */
+  private $currentUser;
+
+  /**
+   * @var \Symfony\Component\HttpFoundation\RequestStack
+   */
+  private $requestStack;
+
+  /**
+   * Constructs a MymoduleLoggerLog object.
+   *
+   * @param \Drupal\Core\Logger\LogMessageParserInterface $parser
+   *   The parser to use when extracting message variables.
+   */
+  public function __construct(
+    ConfigFactoryInterface $config_factory,
+    LogMessageParserInterface $parser,
+    RequestStack $request_stack,
+    AccountProxyInterface $current_user
+  ) {
+    $this->config = $config_factory;
+    $this->parser = $parser;
+    $this->requestStack = $request_stack;
+    $this->currentUser = $current_user;
+  }
+
+  /**
+   * {@inheritdoc}
+   */
+  public function log($level, $message, array $context = []) {
+
+    $type = mb_substr($context['channel'], 0, 64);
+
+    if ($type == 'logger.mymodule_logger') {
+
+      // Convert PSR3-style messages to \Drupal\Component\Render\FormattableMarkup
+      // style, so they can be translated too in runtime.
+      $message_placeholders = $this->parser->parseMessagePlaceholders($message, $context);
+
+      $timestamp = $context['timestamp'];
+      $ip = $this->requestStack->getCurrentRequest()->getClientIp();
+      $uri = $this->requestStack->getCurrentRequest()->getUri();
+      $uid = $context['uid'];
+      $message_str = t($message, $message_placeholders);
+
+      $mymessage = implode('|', [ $timestamp, $type, $ip, $uri, $uid, $message_str, ]);
+
+      file_put_contents(drupal_realpath("private://log/drupal_example.log"),
+        $mymessage . PHP_EOL, FILE_APPEND);
+
+    }
+  }
+
+}
+
+```
