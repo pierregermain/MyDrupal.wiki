@@ -53,7 +53,6 @@ mysql -h mysql -u root -p  -e 'DROP DATABASE `drupal-9`' ;
 mysql -h mysql -u root -p  -e 'CREATE DATABASE `drupal-9`' ; 
 drush8 si standard --db-url=mysql://root:@mysql/drupal-9
 ```
-Install 
 
 ## Attempting to re-run cron while it is already running.
 
