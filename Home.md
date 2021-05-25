@@ -33,6 +33,8 @@
 
 ## Express Install Drupal 9 in Devilbox (drupal-9.loc)
 
+ User name: admin  User password: 7HBPjFmvrZ
+
 Inside Devilbox
 ```
 mkdir drupal-9
