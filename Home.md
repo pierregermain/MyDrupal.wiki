@@ -31,6 +31,29 @@
 `mysqldump -h mysql -p -u root drupal-8 > drupal-8-$(date +%Y-%m-%d-%H.%M).sql`  
 `mysqldump -h mysql -p -u root drupal-9 > drupal-9-$(date +%Y-%m-%d-%H.%M).sql`
 
+## Express Install Drupal 9 in Devilbox (drupal-9.loc)
+
+Inside Devilbox
+```
+mkdir drupal-9
+cd drupal-9
+composer show drupal/recommended-project --all
+composer create-project drupal/recommended-project .
+ln -s web/ www
+```
+Inside your host, in /etc/hosts
+```
+127.0.0.1 drupal-9.loc
+```
+Now test http://drupal-9.loc
+
+Inside devilbox install db and drupal
+```
+mysql -h mysql -u root -p  -e 'DROP DATABASE `drupal-9`' ; 
+mysql -h mysql -u root -p  -e 'CREATE DATABASE `drupal-9`' ; 
+drush8 si standard --db-url=mysql://root:@mysql/drupal-9
+```
+Install 
 
 ## Attempting to re-run cron while it is already running.
 
