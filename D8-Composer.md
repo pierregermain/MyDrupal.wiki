@@ -27,9 +27,9 @@
     To install drupal in `~/webapps/some-dir` we do
 
     ```
-    cd webapps;
+    cd webapps/some-dir;
     composer show drupal/recommended-project --all
-    composer create-project drupal/recommended-project:8.9.0 some-dir
+    composer create-project drupal/recommended-project .
     ```
 
     **Have a look if you need to `sudo apt-get install` some dependencies. And do not forget to restart the service `apache2`**
