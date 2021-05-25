@@ -28,7 +28,8 @@
 
     ```
     cd webapps;
-    composer create-project drupal-composer/drupal-project:8.x-dev some-dir --stability dev --no-interaction
+    composer show drupal/recommended-project --all
+    composer create-project drupal/recommended-project:8.9.0 some-dir
     ```
 
     **Have a look if you need to `sudo apt-get install` some dependencies. And do not forget to restart the service `apache2`**
