@@ -21,7 +21,7 @@ Para configurar XDEBUG en PHPSTORM hay que ir comprobando pasito a paso cada opc
     - Seguir los 4 pasos. 
     - Al hacer el validation script usa los siguientes datos:
       - Path to script: /home/pierre/webapps/devilbox/data/www/drupal-9/web
-      - Url: http://drupal-9.loc
+      - Url: http://drupal-9.loc  
    Te dirá las cosas que te faltan. En mi caso me dice que debo usar "172.16.238.1" para la variable xdebug.remote_host en el php.ini (de mi computadora local (host))
     - Por defecto usamos el puerto 9000 para XDEBUG 
  3. Desde *File > Settings > Language and Frameworks > PHP > Debug > DBGp Proxy* usar lo siguiente:
