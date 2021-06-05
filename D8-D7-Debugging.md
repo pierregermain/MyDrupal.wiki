@@ -14,10 +14,16 @@ Para configurar XDEBUG en PHPSTORM hay que ir comprobando pasito a paso cada opc
 
 ## Desde Settings
 
- 1. Desde *File > Settings > Language and Frameworks > PHP* seleccionar
-    - PHP 7.2
-    - CLI Interpreter no hace falta configurarlo
- 2. Desde *File > Settings > Language and Frameworks > PHP > Debug*
+ 1. Desde *File > Settings > PHP* seleccionar
+    - PHP 7.4
+    - CLI Interpreter: (Antiguamente no hacía falta) Seleccionamos los siguiente:
+      - Seleccionamos Add > From Docker Vagrant ...
+          - Seleccionamos Docker (No docker compose)
+              - Image Name: devilbox/php-fpm:7.4
+              - Php Interpreter path: php
+          - Se te rellenaran los datos de PHP Version y Xdebug Version
+
+ 2. Desde *File > Settings > PHP > Debug*
     - Seguir los 4 pasos. 
     - Al hacer el validation script usa los siguientes datos:
       - Path to script: /home/pierre/webapps/devilbox/data/www/drupal-9/web
