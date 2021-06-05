@@ -56,8 +56,11 @@ Now test http://drupal-9.loc
 Inside devilbox install db and drupal
 ```
 mysql -h mysql -u root -p  -e 'DROP DATABASE `drupal-9`' ; 
-mysql -h mysql -u root -p  -e 'CREATE DATABASE `drupal-9`' ; 
+mysql -h mysql -u root -p  -e 'CREATE DATABASE `drupal-9`' ;
+# Creating a new drupal site 
 drush8 si standard --db-url=mysql://root:@mysql/drupal-9
+# Importing existing site
+mysql -h mysql -p -u root drupal-9 < /shared/backups/drupal-9.sql
 ```
 
 ## Attempting to re-run cron while it is already running.
