@@ -1,3 +1,6 @@
+*Antes de nada: **Apaga** el **firewall** por si las moscas!*
+
+
 # XDEBUG en Devilbox usando Phpstorm
 
 Para configurar XDEBUG 3 en PHPSTORM hay que ir comprobando pasito a paso cada opción de configuración.
