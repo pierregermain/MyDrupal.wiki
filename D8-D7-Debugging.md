@@ -27,17 +27,8 @@ Para configurar XDEBUG 3 en PHPSTORM hay que ir comprobando pasito a paso cada o
     - IDE KEY : PHPSTORM
     - Host: 0.0.0.0
     - Port: 9000
- 4. Desde *File > Settings  > PHP > Servers * creamos un nuevo Server:
+ 4. Desde *File > Settings  > PHP > Servers * creamos un nuevo Server (no siempre hace falta, hay veces que el propio IDE al reconocer la llamada te lo autorellena)
 
-Opcion 1
-     - Host: 192.168.1.134
-     - Port: 80
-     - Debugger: Xdebug
-     - Relacionamos Path Mapping (esto es muy importante hacerlo bien):
-         /home/pierre/webapps/devilbox/data/www/drupal-9  
-         /shared/httpd/drupal-9
-
-Opcion 2
      - Host: drupal-9.loc
      - Port: 80
      - Debugger: Xdebug
@@ -49,20 +40,11 @@ Opcion 2
 
 No hace falta crear ninguna configuración. Toma la de por defecto creada en el Settings general.
 
-## Php.ini del devilbox (en la maquina local (Host))
+## Php.ini del devilbox (en la máquina local (Host))
 
 En cuanto al php.ini he usado estos datos:
 ```
-;
-; PHP.ini configuration
-;
-[PHP]
-
-; Xdebug
-; https://3.xdebug.org/docs/upgrade_guide
-; Use these settings to enable Xdebug for PHP
-; Make sure to read up on Xdebug some settings might significantly slow down requests.
-; The following is just an example configuration and should be adjusted
+; Configuraciones para xdebug 3
 
 xdebug.mode = debug,profile
 xdebug.start_with_request = yes
@@ -70,10 +52,9 @@ xdebug.client_port = 9000
 xdebug.idekey = PHPSTORM
 xdebug.log = /var/log/php/xdebug.log
 
-;No hace falta
+;No hace falta (al menos usando MYIP en pasos posteriores)
 ;xdebug.client_host = 172.16.238.1
 ;xdebug.client_host = 192.168.1.134
-
 
 ```
 
@@ -84,6 +65,7 @@ xdebug.log = /var/log/php/xdebug.log
 #sudo service apache2 stop # tengo apache local
 #sudo service mysql stop # tengo mysql local
 
+# Obtener la IP de mi máquina (no se si hace falta)
 export MYIP=$(ip route get 1 | sed 's/^.*src \([^ ]*\).*$/\1/;q')
 echo $MYIP
 cd ~/webapps/devilbox
@@ -91,7 +73,9 @@ cp env74 .env
 docker-compose up mysql httpd php bind
 ```
 
-## modificaciones en el docker-compose (no se si haga falta, pero añade variable DEBUG y IP del host (mi maquina local)
+## Modificaciones en el docker-compose 
+
+No se si haga falta, pero añade variable DEBUG y IP del host (mi máquina local)
 
 ```
 services:
