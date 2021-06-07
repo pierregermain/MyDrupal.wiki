@@ -1,11 +1,3 @@
-# XDEBUG en Netbeans contra servidor remoto
-
-Abrimos un túnel haciendo
-
-```
-sshpass -p your-password ssh -p2220 your-user@your-remote-host -R 9002:127.0.0.1:9002
-```
-
 # XDEBUG en Devilbox usando Phpstorm
 
 Para configurar XDEBUG 3 en PHPSTORM hay que ir comprobando pasito a paso cada opción de configuración.
@@ -94,6 +86,13 @@ https://github.com/pierregermain/MyDrupal/wiki/IDE-INTEGRATION-with-VAGRANT
 En la documentación de devilbox dicen que hay que hacer redirects usando ssh -i que a mi nunca me ha echo falta.
   
 ---
+# XDEBUG en Netbeans contra servidor remoto
+
+Abrimos un túnel haciendo
+
+```
+sshpass -p your-password ssh -p2220 your-user@your-remote-host -R 9002:127.0.0.1:9002
+```
 
 # Visual Studio y XDEBUG
 
