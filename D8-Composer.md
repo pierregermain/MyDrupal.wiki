@@ -79,6 +79,7 @@ https://www.drupal.org/docs/8/update/update-core-via-composer
 
 # Patching Core
 
+https://groups.drupal.org/node/518975
 
 
 # Notes about Update Drupal core 8.7 to 8.8
