@@ -431,6 +431,13 @@ Más ejemplos en
 
 Ver [D8 Theming Themes > Preprocesses](https://github.com/pierregermain/MyDrupal/wiki/D8-Theming-Themes#preprocesses)
 
+Para obtener el view mode de una entidad (obteniendo asi su render array sin complicarse la vida):
+
+```
+        $view_builder = \Drupal::entityTypeManager()->getViewBuilder($entity->getEntityTypeId());
+        $render_item = $view_builder->view($entity);
+
+```
 
 ## Añadir librerías
 
