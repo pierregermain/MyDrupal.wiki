@@ -89,3 +89,8 @@ views_ajax_history: ^1.0
 views_exposed_filter_blocks: ^1.0
 views_parity_row: ^1.5
 ```
+
+More Info:  
+
+ - https://www.youtube.com/watch?v=-TzQGR0sgD4
+ - https://www.drupalgovcon.org/sites/default/files/session/slides/2019-07/Multi-Site%20Vs%20Domain_%20A%20Commerce%20Case%20Study.pdf
