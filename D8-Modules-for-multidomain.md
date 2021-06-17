@@ -1,3 +1,4 @@
+```
 acquia_connector: ^1.16
 admin_toolbar: ^1.23
 ajax_comments: ^1.0@beta
@@ -87,3 +88,4 @@ view_unpublished: ^1.0@alpha
 views_ajax_history: ^1.0
 views_exposed_filter_blocks: ^1.0
 views_parity_row: ^1.5
+```
