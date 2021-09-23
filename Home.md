@@ -26,10 +26,10 @@
  - [Emails](https://github.com/pierregermain/MyDrupal/wiki/D8-Emails)
  - [Logs](https://github.com/pierregermain/MyDrupal/wiki/D8-Messenger-Logger-Watchdog)
 
-## Backup drupal db
+## Backup & restore drupal db
 
 `mysqldump -h mysql -p -u root drupal-8 > drupal-8-$(date +%Y-%m-%d-%H.%M).sql`  
-`mysqldump -h mysql -p -u root drupal-9 > drupal-9-$(date +%Y-%m-%d-%H.%M).sql`
+`mysqldump -h mysql -p -u root drupal-9 > /shared/backups/d9/drupal-9-$(date +%Y-%m-%d-%H.%M).sql`
 
 ## Express Install Drupal 9 in Devilbox (drupal-9.loc)
 
