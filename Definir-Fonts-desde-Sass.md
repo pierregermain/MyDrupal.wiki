@@ -1,4 +1,7 @@
 Ejemplo
+
+Fichero:
+web/themes/custom_bootstrap5/scss/custom/_variables.scss
 ```
 //FONTS
 @font-face { font-family: TitilliumWeb; src: url('../fonts/Titillium_Web/TitilliumWeb-Regular.ttf'); }
@@ -11,3 +14,5 @@ $font-titilliumWeb-bold: TitilliumWeb-SemiBold, sans-serif;
 $font-Lora: Lora, arial, helvetica, sans-serif;
 $font-Lora-bold: Lora-Bold, arial, helvetica, sans-serif;
 ```
+Fonts ttf las metemos en:
+web/themes/custom_bootstrap5/scss/fonts/*
