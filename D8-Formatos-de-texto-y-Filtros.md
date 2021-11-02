@@ -6,7 +6,7 @@
  - internamente la base de datos almacena el texto original sin aplicarle ningún tipo de transformación.
  - se aplican en cierto orden
 
-## Filtros dsiponibles por defecto
+## Filtros disponibles por defecto
 
  - Mostrar un texto sin formato
  - Limitar etiquetas HTML
