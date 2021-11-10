@@ -6,6 +6,9 @@ Links:
  - https://www.drupal.org/node/2806671
  - https://www.drupal.org/node/2575207
 
+Link muy completo:  
+ - https://www.therussianlullaby.com/blog/guide-how-to-integrate-javascript-in-drupal-8-9/
+
 # Añadir JS a un Form:
 
 Imaginémos que nuestro módulo se llama publication_order
