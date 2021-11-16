@@ -86,6 +86,19 @@ Para el caso de configuraciones individuales se queda en el siguiente registro:
 blacklist: { }
 ```
 
+Una vez realizado el drush cex se te queda asi:
+
+```
+module:
+  devel: 0
+theme: {  }
+blacklist: {  }
+graylist:
+  - system.site
+graylist_dependents:
+```
+
+
 #### Ejemplo: Quiero activar un módulo en un split
 
 Pasos:
