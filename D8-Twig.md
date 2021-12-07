@@ -1,5 +1,6 @@
 # Twig en Drupal
 
+https://sarahcodes.medium.com/getting-drupal-8-field-values-in-twig-22b80cb609bd
 
 ## Comentarios:
 
