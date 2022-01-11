@@ -1,6 +1,6 @@
 # Creación the Layouts pragmaticamente
 
-## Fix Error 
+## Fix drush cim Error when deleting a block type
 
 ```
   The import failed due to the following reasons:                                                                   
