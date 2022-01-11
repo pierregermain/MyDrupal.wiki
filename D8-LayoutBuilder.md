@@ -4,8 +4,7 @@
 
 ```
   The import failed due to the following reasons:                                                                   
-  Existen entidades de tipo <em class="placeholder">Bloque personalizado</em> 
-  y <em class="placeholder">Componente Noticia</em> <em class="placeholder">Tipo de bloque personalizado</em>. 
+  Existen entidades de tipo Bloque personalizado y Componente Noticia Tipo de bloque personalizado. 
   Estas entidades necesitan ser borradas antes de importar. 
 ```
 
