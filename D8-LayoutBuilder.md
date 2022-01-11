@@ -1,5 +1,19 @@
 # Creación the Layouts pragmaticamente
 
+## Fix Error 
+
+```
+  The import failed due to the following reasons:                                                                   
+  Existen entidades de tipo <em class="placeholder">Bloque personalizado</em> y <em class="placeholder">Componente  
+   Noticia</em> <em class="placeholder">Tipo de bloque personalizado</em>. Estas entidades necesitan ser borradas   
+  antes de importar. 
+```
+
+```
+MariaDB []> SELECT * FROM `block_content` where type like '%componente_noticia%';
+MariaDB []> DELETE FROM block_content WHERE block_content.id = 69;
+```
+
 ## Definición de los ficheros involucrados
 
 ### Fichero yml file
