@@ -191,6 +191,11 @@ Para incluir plantillas hay que usar esta sintaxis en drupal:
 
 para pasarle parametros: https://twig.symfony.com/doc/3.x/functions/include.html
 
+```
+{% include directory ~ '/templates/button-social-media.html.twig' with {titulo_share: 'PIERRE'} %}
+```
+
+
 ## Herencia de plantillas
 
  - En la plantilla "padre", o plantilla base, se pueden definir bloques
