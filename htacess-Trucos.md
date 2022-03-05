@@ -17,7 +17,10 @@ Meter este código justo después de la línea que dice **RewriteEngine on**
 ### Htpassword
 
  1. Crear el fichero con el comando correspondiente en /etc/apache2
-       htpasswd -c ./.htpasswd pierre
+      
+```
+ htpasswd -c ./.htpasswd pierre
+```
  2. darle los permisos correspondientes tipo www-data
  3. configurar el <Directory> para que use dicho ficherito
 
