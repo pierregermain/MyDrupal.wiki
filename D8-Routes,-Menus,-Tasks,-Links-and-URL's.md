@@ -31,7 +31,7 @@
 https://www.drupal.org/node/2023537
 
 ```
-  // Set redirect from byme login to bymeplus home if logged in
+  // Set redirect from node 321 to node 123 if logged in
   $current_path = \Drupal::service('path.current')->getPath();
   if ($variables['logged_in'] && $current_path === '/node/321' ) {
     // Create url object
