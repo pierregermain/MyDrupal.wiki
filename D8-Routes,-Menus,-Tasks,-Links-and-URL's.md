@@ -27,8 +27,27 @@
 - La clase [Link](https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Link.php/class/Link/) genera el HTML (<a href>)
 - La clase [Url](https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Url.php/class/Url/) tiene la info de una ruta. Sirve para que Link genere el enlace
 
-Sobre redirects
+## Sobre redirects
 https://www.drupal.org/node/2023537
+
+```
+  // Set redirect from byme login to bymeplus home if logged in
+  $current_path = \Drupal::service('path.current')->getPath();
+  if ($variables['logged_in'] && $current_path === '/node/321' ) {
+    // Create url object
+    $options = ['absolute' => TRUE];
+    $url = \Drupal\Core\Url::fromRoute('entity.node.canonical', ['node' => 123], $options);
+    // Create response
+    $response = new RedirectResponse($url->toString());
+    $request = \Drupal::request();
+    // Save the session so things like messages get saved.
+    $request->getSession()->save();
+    $response->prepare($request);
+    // Make sure to trigger kernel events.
+    \Drupal::service('kernel')->terminate($request, $response);
+    $response->send();
+  }
+```
 
 ## Enlaces Internos
 
