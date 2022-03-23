@@ -1,4 +1,4 @@
-- [URL y Link](#url-y-link)
+- [URL y Link y Redirects](#url-y-link-y-redirects)
 	- [Enlaces Internos](#enlaces-internos)
 		- [Si necesitas convertir Link a string](#si-necesitas-convertir-link-a-string)
 	- [Enlace al home](#enlace-al-home)
@@ -22,10 +22,13 @@
 	- [Ruta pública](#ruta-pública)
 - [Tablas en DB](#tablas-en-db)
 
-# URL y Link
+# URL y Link y Redirects
 
 - La clase [Link](https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Link.php/class/Link/) genera el HTML (<a href>)
 - La clase [Url](https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Url.php/class/Url/) tiene la info de una ruta. Sirve para que Link genere el enlace
+
+Sobre redirects
+https://www.drupal.org/node/2023537
 
 ## Enlaces Internos
 
