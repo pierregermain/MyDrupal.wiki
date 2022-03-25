@@ -690,8 +690,7 @@ $form['author'] = [
 ];
 ```
 
-Más info: https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Entity!Element!EntityAutoco
-mplete.php/class/EntityAutocomplete/8
+Más info: https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Entity!Element!EntityAutocomplete.php/class/EntityAutocomplete/8
 
 
 
