@@ -681,6 +681,20 @@ $form['element_machine_name'] = [
 
 ### entity_autocomplete
 
+```
+$form['author'] = [
+'#type' => 'entity_autocomplete',
+'#target_type' => 'user',
+'#title' => $this->t('Author'),
+'#description' => $this->t('Enter the username'),
+];
+```
+
+Más info: https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Entity!Element!EntityAutoco
+mplete.php/class/EntityAutocomplete/8
+
+
+
 ### language_select
 
 ### search
