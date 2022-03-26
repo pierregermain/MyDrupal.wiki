@@ -14,6 +14,15 @@ Meter este código justo después de la línea que dice **RewriteEngine on**
   RewriteRule ^autores/(.*)$ /autor/$1 [R=301,NC,L]
 ```
 
+#### Redireccionar links de registro de /user/.* a /mympage/
+```
+  RewriteEngine on
+  RewriteRule ^user/$ /mypage/ [R=301,NC,L]
+  RewriteRule ^user/password$ /mypage/ [R=301,NC,L]
+  RewriteRule ^user/login$ /mypage/ [R=301,NC,L]
+  RewriteRule ^user/register$ /mypage/ [R=301,NC,L]
+```
+
 ### Htpassword
 
  1. Crear el fichero con el comando correspondiente en /etc/apache2
