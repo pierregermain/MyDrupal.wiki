@@ -63,7 +63,7 @@
 
 3 maneras de hacerlo:
 ```
-$connection = Database::getConnection();
+$connection = Drupal\Core\Database\Database::getConnection();
 $connection = \Drupal::database();
 $connection = \Drupal::service('database');
 ```
