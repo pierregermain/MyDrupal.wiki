@@ -1,16 +1,9 @@
 # Install
 
-A) With Drupal Console
 
 ```
-drupal module:install devel libraries 
-drupal module:install kint search_kint
-```
-
-B) With drush
-
-```
-drush dl devel, libraries, kint, search_kint
+composer require drupal/devel --dev
+composer require kint-php/kint --dev
 drush en devel, libraries, kint
 ```
 
