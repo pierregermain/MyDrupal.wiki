@@ -89,6 +89,18 @@ diff -u OriginalFile UpdatedFile > PatchFile
 patch OriginalFile < PatchFile # or patch -p1
 ```
 
+Para revertir parche
+```
+patch -R OriginalFile < PatchFile
+```
+
+Para añadir al composer
+```
+(...)
+"Uncheck show title block": "./web/patches/uncheck-show-title.patch"
+(...)
+```
+
 
 # Notes about Update Drupal core 8.7 to 8.8
 
