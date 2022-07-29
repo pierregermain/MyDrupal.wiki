@@ -104,7 +104,7 @@ graylist_dependents:
 Pasos:
 1. Instala el módulo
 2. Haz el complete split para dicho módulo desde la UI. Mira que esté bien configurado cada split.
-  Por ejemplo si quiero activar Views_ui en local, me voy a Config Split UI, y activo el check de Views_Ui en la parte de Complete Split.
+   Por ejemplo si quiero activar Views UI en mi split llamado Local, me voy a Config Split UI, abro el Split Local y activo el check de Views UI en la parte del Complete Split.
 3. Haz drush cex. El módulo sólo debe estar activo para el split que seleccionaste. Cool!
 
 ### Conditional Split
