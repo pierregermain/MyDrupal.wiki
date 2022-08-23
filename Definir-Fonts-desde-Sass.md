@@ -15,4 +15,6 @@ $font-Lora: Lora, arial, helvetica, sans-serif;
 $font-Lora-bold: Lora-Bold, arial, helvetica, sans-serif;
 ```
 Fonts ttf las metemos en:
-web/themes/custom_bootstrap5/scss/fonts/*
+```
+web/themes/mytheme/scss/fonts/*
+```
