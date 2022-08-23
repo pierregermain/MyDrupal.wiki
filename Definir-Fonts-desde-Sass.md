@@ -1,7 +1,7 @@
 Ejemplo
 
 Fichero:
-web/themes/custom_bootstrap5/scss/custom/_variables.scss
+web/themes/mytheme/scss/custom/_variables.scss
 ```
 //FONTS
 @font-face { font-family: TitilliumWeb; src: url('../fonts/Titillium_Web/TitilliumWeb-Regular.ttf'); }
