@@ -31,5 +31,14 @@ https://www.hashbangcode.com/article/drupal-9-getting-good-score-google-pagespee
 
 https://www.thedroptimes.com/9325/most-popular-drupal-9-modules-enhance-website-performance
 
+# Static File generator
+
+ - Gatsby (react)
+
+ - Tome (drupal project)
+
+
+
+
 
 
