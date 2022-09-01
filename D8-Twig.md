@@ -80,6 +80,28 @@ style="--custom_color: {{ accordion_color.0 }}">
 
 ```
 
+### Otro ejemplo
+
+```
+{% set fullwidth = [
+  content.field_fullwidth[0]['#markup']
+] %}
+
+<div{{ attributes }}>
+  {{ title_suffix.contextual_links }}
+
+  {% if fullwidth[0] %}
+    <div class="video-wrapper fullwidth">
+      {{ content.field_media_video_file }}
+    </div>
+  {% else %}
+    {{ content.field_media_video_file }}
+  {% endif %}
+</div>
+
+
+```
+
 ## Variables globales
 
 ```
