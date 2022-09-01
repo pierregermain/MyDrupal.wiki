@@ -73,7 +73,10 @@ varias líneas
 ### Usar asignaciones
 
 ```
-    <div class="accordion-component accordion accordion-style-{{ accordion_style.0 }}" id="accordionComponent{{ myHash }}" style="--custom_color: {{ accordion_color.0 }}">
+    <div class="accordion-component accordion 
+accordion-style-{{ accordion_style.0 }}" 
+id="accordionComponent{{ myHash }}" 
+style="--custom_color: {{ accordion_color.0 }}">
 
 ```
 
