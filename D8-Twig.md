@@ -1,42 +1,17 @@
 # Twig en Drupal
 
+** MUY BUEN POST**
+
 https://sarahcodes.medium.com/getting-drupal-8-field-values-in-twig-22b80cb609bd
 
-## Comentarios:
 
-```
-{# Comentario de una línea #}
-
-{#
-Comentario de 
-varias líneas
-#}
-```
-
-## DocBlock
-
-```
-{#
-/**
-* @file
-* Short Description
-*
-* Available variables:
-* - variableName: Description.
-*
-* @see ...
-*
-* @ingroup ...
-*/
-#}
-```
 
 ## Variables
 
- - Variable simple {{ title }}
- - Variable con atributos (Objeto PHP) {{ foo.bar }}
- - Variable con elementos (Array PHP) {{ foo['bar'] }}
- - Variable con chars especiales: {{ attribute(foo, 'data-bar') }} equivalente a {{ foo.data-bar }}
+ - Variable simple `{{ title }}`
+ - Variable con atributos (Objeto PHP) `{{ foo.bar }}`
+ - Variable con elementos (Array PHP) `{{ foo['bar'] }}`
+ - Variable con chars especiales: `{{ attribute(foo, 'data-bar') }}` equivalente a `{{ foo.data-bar }}`
  
 ## Comprobaciones
 
