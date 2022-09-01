@@ -28,7 +28,7 @@ https://sarahcodes.medium.com/getting-drupal-8-field-values-in-twig-22b80cb609bd
 {% set foo = [1, 2] %}
 ```
 
-### Asignar fields a variables
+### Asignar fields a variables y uso de hash
 
 ```
 {% set accordion_color = [
@@ -39,13 +39,13 @@ https://sarahcodes.medium.com/getting-drupal-8-field-values-in-twig-22b80cb609bd
 ] %}
 ```
 
-### Asignar hash
+**Asignar hash**
 
 ```
 {% set myHash = random() %}
 ```
 
-### Usar asignaciones
+**Usar asignaciones**
 
 ```
     <div class="accordion-component accordion 
@@ -55,7 +55,7 @@ style="--custom_color: {{ accordion_color.0 }}">
 
 ```
 
-### Otro ejemplo
+### Otro ejemplo de Asignación de field
 
 ```
 {% set fullwidth = [
