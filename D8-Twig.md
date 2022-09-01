@@ -62,6 +62,7 @@ varias líneas
 {% set accordion_style = [
   content.field_accordion_style[0]['#markup']
 ] %}
+```
 
 ### Asignar hash
 
