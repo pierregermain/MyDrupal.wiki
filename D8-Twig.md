@@ -53,6 +53,29 @@ varias líneas
 {% set foo = [1, 2] %}
 ```
 
+### Asignar fields a variables
+
+```
+{% set accordion_color = [
+  content.field_accordion_color[0]['#markup']
+] %}
+{% set accordion_style = [
+  content.field_accordion_style[0]['#markup']
+] %}
+
+### Asignar hash
+
+```
+{% set myHash = random() %}
+```
+
+### Usar asignaciones
+
+```
+    <div class="accordion-component accordion accordion-style-{{ accordion_style.0 }}" id="accordionComponent{{ myHash }}" style="--custom_color: {{ accordion_color.0 }}">
+
+```
+
 ## Variables globales
 
 ```
