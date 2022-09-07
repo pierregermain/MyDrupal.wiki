@@ -1,10 +1,8 @@
 # Twig en Drupal
 
-****MUY BUEN POST****
+## Obtener datos de fields
 
-https://sarahcodes.medium.com/getting-drupal-8-field-values-in-twig-22b80cb609bd
-
-
+https://github.com/pierregermain/MyDrupal/wiki/D8-Twig:-Obtener-datos-de-fields
 
 ## Variables
 
