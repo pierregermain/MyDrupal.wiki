@@ -53,7 +53,7 @@ Fuente: https://sarahcodes.medium.com/getting-drupal-8-field-values-in-twig-22b8
 
 ## Boolean / Number / Email / Phone / Date
 ```
-{{ content.field_name.0 }}
+{{ content.field_name[0]['markup'] }}
 {{ content.field_name.value }}
 ```
 
