@@ -77,7 +77,27 @@ drush cex
 
 https://www.drupal.org/docs/8/update/update-core-via-composer
 
-# Patching Core
+# Patching Core (con ficheros de drupal.org)
+
+Primero instalar:
+composer require cweagans/composer-patches
+
+Y ahora en la parte de "extra" añadir lo siguiente (sin añadir la parte de "extra" de este ejemplo, sólo se añade lo de enable-patching y patches)
+
+
+```
+"extra": {
+    "enable-patching": true,
+    "patches": {
+        "drupal/core": {
+            "<patch1 information>": "<patch1 file path>",
+            "<patch2 information>": "<patch2 file path>"
+        }
+     }
+}
+```
+
+# Patching Core (con ficheros realizados por mi o otras personas, en local)
 
 https://groups.drupal.org/node/518975
 
