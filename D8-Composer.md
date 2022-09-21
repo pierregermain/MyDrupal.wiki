@@ -116,8 +116,12 @@ patch -R OriginalFile < PatchFile
 
 Para añadir al composer
 ```
-(...)
-"Uncheck show title block": "./web/patches/uncheck-show-title.patch"
+(...)            
+
+"drupal/imce": {
+  "Select searched item": "./web/patches/imce.patch"
+},
+
 (...)
 ```
 
