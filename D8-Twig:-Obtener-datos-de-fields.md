@@ -24,6 +24,22 @@ Fuente: https://sarahcodes.medium.com/getting-drupal-8-field-values-in-twig-22b8
 {{ node.field_name.0.value }}
 ```
 
+Ejemplo
+
+```
+{{ kint(content.field_arrow_style.0.value) }}
+
+{% if content.field_arrow_style.0['#markup'] == 'secondary' %}
+  {% set arrow_style = 'slick-arrow-secondary' %}
+{% else %}
+  {% set arrow_style = 'slick-arrow-primary' %}
+{% endif %}
+
+{{ kint(arrow_style) }}
+```
+
+
+
 ## Link
 
 ```
