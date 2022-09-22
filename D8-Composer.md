@@ -80,7 +80,10 @@ https://www.drupal.org/docs/8/update/update-core-via-composer
 # Patching Core (con ficheros de drupal.org)
 
 Primero instalar:
+
+```
 composer require cweagans/composer-patches
+```
 
 Y ahora en la parte de "extra" añadir lo siguiente (sin añadir la parte de "extra" de este ejemplo, sólo se añade lo de enable-patching y patches)
 
@@ -95,6 +98,12 @@ Y ahora en la parte de "extra" añadir lo siguiente (sin añadir la parte de "ex
         }
      }
 }
+```
+
+Y finalmente hay que actualizar el codebase
+
+```
+composer update
 ```
 
 # Patching Core (con ficheros realizados por mi o otras personas, en local)
