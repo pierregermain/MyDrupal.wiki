@@ -4,14 +4,14 @@
 - [To enable/disable modules](#to-enabledisable-modules)
 - [Updating](#updating)
 	- [To update core](#to-update-core)
-- [Patching Core](#patching-core)
+- [Patching Core (con ficheros de drupal.org)](#patching-core-con-ficheros-de-drupalorg)
+- [Patching Core (con ficheros realizados por mi o otras personas, en local)](#patching-core-con-ficheros-realizados-por-mi-o-otras-personas-en-local)
 - [Notes about Update Drupal core 8.7 to 8.8](#notes-about-update-drupal-core-87-to-88)
 - [Manual para hacer el update desde 8.7 a 8.8](#manual-para-hacer-el-update-desde-87-a-88)
 - [Pro Tipps](#pro-tipps)
 - [Composer templates](#composer-templates)
 	- [Install Drupal using drupal recommended project](#install-drupal-using-drupal-recommended-project)
 		- [Example](#example)
-
 
 
 ## Get Composer
