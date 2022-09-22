@@ -100,10 +100,10 @@ Y ahora en la parte de "extra" añadir lo siguiente (sin añadir la parte de "ex
 }
 ```
 
-Y finalmente hay que actualizar el codebase
+Y finalmente para que nos quite "core" y le aplique el parche hay que hacer lo siguiente:
 
 ```
-composer update
+composer install
 ```
 
 # Patching Core (con ficheros realizados por mi o otras personas, en local)
