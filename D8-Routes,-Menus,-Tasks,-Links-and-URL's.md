@@ -1,26 +1,28 @@
 - [URL y Link y Redirects](#url-y-link-y-redirects)
-	- [Enlaces Internos](#enlaces-internos)
-		- [Si necesitas convertir Link a string](#si-necesitas-convertir-link-a-string)
-	- [Enlace al home](#enlace-al-home)
-	- [Enlaces a Entidades](#enlaces-a-entidades)
-	- [Enlace a una URL externa](#enlace-a-una-url-externa)
-	- [Enlace a una URL interna no registrada](#enlace-a-una-url-interna-no-registrada)
-	- [Añadir atributos al enlace](#añadir-atributos-al-enlace)
+  - [Sobre redirects](#sobre-redirects)
+  - [Enlaces Internos](#enlaces-internos)
+    - [Si necesitas convertir Link a string](#si-necesitas-convertir-link-a-string)
+  - [Enlace al home](#enlace-al-home)
+  - [Enlaces a Entidades](#enlaces-a-entidades)
+  - [Enlace a una URL externa](#enlace-a-una-url-externa)
+  - [Enlace a una URL interna no registrada](#enlace-a-una-url-interna-no-registrada)
+  - [Añadir atributos al enlace](#añadir-atributos-al-enlace)
 - [Route, RouteMatch y CurrentRouteMatch](#route-routematch-y-currentroutematch)
 - [Enlace de Menú](#enlace-de-menú)
-	- [Añadir un icono al elemento de menú](#añadir-un-icono-al-elemento-de-menú)
-	- [Enlace de Menu con argumentos](#enlace-de-menu-con-argumentos)
+  - [Añadir un icono al elemento de menú](#añadir-un-icono-al-elemento-de-menú)
+  - [Enlace de Menu con argumentos](#enlace-de-menu-con-argumentos)
 - [Pestañas](#pestañas)
-	- [Crear un grupo de pestañas](#crear-un-grupo-de-pestañas)
-	- [Crear subpestañas](#crear-subpestañas)
-	- [Agregar pestaña a un grupo de pestañas existentes](#agregar-pestaña-a-un-grupo-de-pestañas-existentes)
+  - [Crear un grupo de pestañas](#crear-un-grupo-de-pestañas)
+  - [Crear subpestañas](#crear-subpestañas)
+  - [Agregar pestaña a un grupo de pestañas existentes](#agregar-pestaña-a-un-grupo-de-pestañas-existentes)
 - [Enlaces de acción (Action links)](#enlaces-de-acción-action-links)
 - [Control de acceso](#control-de-acceso)
-	- [Definición de permisos](#definición-de-permisos)
-	- [Control de acceso a una ruta](#control-de-acceso-a-una-ruta)
-	- [Control de accesso por rol](#control-de-accesso-por-rol)
-	- [Ruta pública](#ruta-pública)
+  - [Definición de permisos](#definición-de-permisos)
+  - [Control de acceso a una ruta](#control-de-acceso-a-una-ruta)
+  - [Control de accesso por rol](#control-de-accesso-por-rol)
+  - [Ruta pública](#ruta-pública)
 - [Tablas en DB](#tablas-en-db)
+
 
 # URL y Link y Redirects
 
@@ -28,7 +30,8 @@
 - La clase [Url](https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Url.php/class/Url/) tiene la info de una ruta. Sirve para que Link genere el enlace
 
 ## Sobre redirects
-https://www.drupal.org/node/2023537
+https://www.drupal.org/node/2023537  
+https://www.hashbangcode.com/article/drupal-9-correct-way-redirect-page  
 
 ```
   // Set redirect from node 321 to node 123 if logged in
