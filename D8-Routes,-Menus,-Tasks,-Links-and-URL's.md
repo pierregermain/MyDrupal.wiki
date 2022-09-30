@@ -41,6 +41,7 @@ https://www.hashbangcode.com/article/drupal-9-correct-way-redirect-page
 // DO THE REDIRECT
 return $this->redirect('entity.node.canonical', ['node' => $nid]);
 ```
+##  Redirect desde un nodo al otro desde código secuencial
 
 ```
   // Set redirect from node 321 to node 123 if logged in
