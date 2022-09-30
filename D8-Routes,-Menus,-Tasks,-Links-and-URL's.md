@@ -29,9 +29,18 @@
 - La clase [Link](https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Link.php/class/Link/) genera el HTML (<a href>)
 - La clase [Url](https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Url.php/class/Url/) tiene la info de una ruta. Sirve para que Link genere el enlace
 
-## Sobre redirects
+## Redirects
 https://www.drupal.org/node/2023537  
 https://www.hashbangcode.com/article/drupal-9-correct-way-redirect-page  
+
+## Redirect simple en un Controller
+
+```
+// DO NOT CACHE THE REDIRECT
+\Drupal::service('page_cache_kill_switch')->trigger();
+// DO THE REDIRECT
+return $this->redirect('entity.node.canonical', ['node' => $nid]);
+```
 
 ```
   // Set redirect from node 321 to node 123 if logged in
