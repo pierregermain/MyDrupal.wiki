@@ -341,6 +341,14 @@ $query = \Drupal::entityQuery('node')
 $entity_ids = $query->execute();
 ```
 
+ - Uso de date fields
+```
+$now = new DrupalDateTime('now');
+$query = \Drupal::entityQuery('node');
+$query->condition('field_date', $now->format(DateTimeItemInterface::DATETIME_STORAGE_FORMAT), '>=');
+$results = $query->execute();
+```
+
 # Entidades de configuración
 
 [Más info](https://www.drupal.org/docs/8/api/configuration-api/creating-a-configuration-entity-type-in-drupal-8)
