@@ -178,6 +178,42 @@ $new_user->save();
 // Forzar que la entidad se creé cómo nueva (por ejemplo al importar datos a la DB):
 $entity->enforceIsNew(),
 ```
+
+Ejemplo update de campo solr exclude (el field se llama sae_exclude)
+
+```
+/**
+ * Implements hook_cron().
+ *
+ * Remove Past events from solr
+ *
+ */
+function custom_search_api_exclude_cron() {
+
+  $now = new DrupalDateTime('now -1 day');
+
+  // Obtener nodos con solr exlude a 0
+  $query = \Drupal::entityQuery('node')
+    ->condition('status', 1)
+    ->condition('type', 'events')
+    ->condition('sae_exclude',0 ,'=')
+    ->condition('field_event_date', $now->format(DateTimeItemInterface::DATETIME_STORAGE_FORMAT), '<');
+
+  $entity_ids = $query->execute();
+
+  $node_storage = \Drupal::entityTypeManager()->getStorage('node');
+  // Poner solr exlude a 1
+  foreach ($entity_ids as $nid) {
+    $node = $node_storage->load($nid);
+    $node->sae_exclude = 1;
+    $node->save();
+  }
+
+}
+
+```
+
+
 ### Hooks al crear entidades (create, presave, insert y update)
 
 #### hook_ENTITY_TYPE_create($entity)
