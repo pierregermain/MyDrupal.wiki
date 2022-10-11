@@ -11,7 +11,6 @@
 - [Test Unitarios (PHPUnit)](#test-unitarios-phpunit)
 	- [Ejemplo](#ejemplo)
 	- [Objetos Mock](#objetos-mock)
-- [Test Funcionales (Simpletest)](#test-funcionales-simpletest)
 - [Test Funcionales (PHPUnit)](#test-funcionales-phpunit)
 
 
@@ -19,7 +18,7 @@
 
 ## Tipos de Tests
 - Tests unitarios. Realizan comprobaciones a nivel de clases. **PHPUnit**
-- Tests funcionales. Realizan comprobaciones de funcionalidad a un nivel más alto, simulando la carga del sitio en el navegador. **Simpletest**
+- Tests funcionales. Realizan comprobaciones de funcionalidad a un nivel más alto, simulando la carga del sitio en el navegador. 
 
 ## Enlaces Relacionados
 
@@ -51,7 +50,6 @@ Pasos:
  - Listado de test:
     - Ruta UI: `/admin/config/development/testing`
  - Desde el listado podemos ejecutar 
-    - tests tipo Simpletest 
     - tests tipo  PHPUnit
  - Nota: xdebug debe estar desactivado
 
@@ -161,10 +159,6 @@ Luego indicamos que para el método 'doSomething' (method()), devuelva el valor 
 Esta es la forma de testear clases que dependen de objetos de otras clases, evitando dependencias que puedan romper la ejecución del test o dar resultados inesperados.
 
 TODO: Ampliar más sobre esto si hace falta
-
-# Test Funcionales (Simpletest)
-
-**SimpleTest was removed from Drupal core in favour of using PHPUnit for its testing needs.**
 
 # Test Funcionales (PHPUnit)
 
