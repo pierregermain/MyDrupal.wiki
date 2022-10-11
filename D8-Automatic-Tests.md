@@ -202,7 +202,7 @@ class SettingsPageTest extends BrowserTestBase {
    */
   public static $modules = [
     'user',
-    'my_module',
+    'mymodule',
   ];
 
   /**
@@ -220,10 +220,15 @@ Consideraciones:
  - Usamos en los Annotations la directiva **@group** para agrupar tests similares
  - Para que la clase pueda hacer tests debe ser extendida: `\Drupal\Tests\BrowserTestBase`
  - Al usar `BrowserTestBase` debemos implementar, o al menos definir `$modules` y `setUp()`
+    - $modules se usa para activar módulos necesarios a la hora de realizar un test
  - Por conveniencia la clase test usa el **sufijo** Test
     - Ejemplo: `/mymodule/tests/src/Funtional/FooAddTest.php`
  - Los métodos de cada test no tienen argumentos y empiezan por la palabra **test**:
     - Ejemplo: `testFooAddBar()`
+
+
+
+
  - Api: https://api.drupal.org/api/drupal/core!tests!Drupal!Tests!BrowserTestBase.php/class/BrowserTestBase/8
 
 
