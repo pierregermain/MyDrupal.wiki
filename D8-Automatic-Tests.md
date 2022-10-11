@@ -162,15 +162,70 @@ TODO: Ampliar más sobre esto si hace falta
 
 # Test Funcionales (PHPUnit)
 
- - namespace: Drupal\Tests\mymodule\Functional
- - carpeta dentro del módulo: mymodule/tests/src/Functional
- - clase a ser extendida: \Drupal\Tests\BrowserTestBase
- - Api: https://api.drupal.org/api/drupal/core!tests!Drupal!Tests!BrowserTestBase.php/class/BrowserTestBase/8
- - La clase test usa el **sufijo** Test
-    - Ejemplo: /mymodule/tests/src/Funtional/FooAddTest.php
- - Usaremos en los Annotations la directiva **@group** para agrupar tests similares
+Reference: https://deninet.com/blog/2019/01/13/writing-automated-tests-drupal-8-part-2-functional-tests  
+
+Primero creamos el sistema de directorios:  
+
+```
+modules/custom/my_module
+├── mymodule.info.yml
+├── mymodule.module
+├── src/
+└── tests/
+    └── src/
+        └── Functional/
+```
+
+Para crear un test lo metemos en la siguiente carpeta:
+ - `tests/src/Functional/NombreDelTestTest.php`
+
+El contenido sería:
+
+```
+<?php
+
+namespace Drupal\Tests\mymodule\Functional;
+
+use Drupal\Tests\BrowserTestBase;
+
+/**
+ * Test the module settings page
+ *
+ * @group mymodule
+ */
+class SettingsPageTest extends BrowserTestBase {
+
+  /**
+   * The modules to load to run the test.
+   *
+   * @var array
+   */
+  public static $modules = [
+    'user',
+    'my_module',
+  ];
+
+  /**
+   * {@inheritdoc}
+   */
+  protected function setUp() {
+    parent::setUp();
+  }
+
+}
+```
+
+Consideraciones:  
+
+ - Usamos en los Annotations la directiva **@group** para agrupar tests similares
+ - Para que la clase pueda hacer tests debe ser extendida: `\Drupal\Tests\BrowserTestBase`
+ - Al usar `BrowserTestBase` debemos implementar, o al menos definir `$modules` y `setUp()`
+ - Por conveniencia la clase test usa el **sufijo** Test
+    - Ejemplo: `/mymodule/tests/src/Funtional/FooAddTest.php`
  - Los métodos de cada test no tienen argumentos y empiezan por la palabra **test**:
-    - Ejemplo: testFooAddBar()
+    - Ejemplo: `testFooAddBar()`
+ - Api: https://api.drupal.org/api/drupal/core!tests!Drupal!Tests!BrowserTestBase.php/class/BrowserTestBase/8
+
 
 ## Métodos assert*()
 
