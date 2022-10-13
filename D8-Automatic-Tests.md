@@ -49,7 +49,7 @@ vim phpunit.xml
 adaptar la linea <env name="SIMPLETEST_BASE_URL" value="http://docker.test"/>
 adaptar la linea <env name="SIMPLETEST_DB" value="mysql://db_user:db_password@database_server_name/my_db_name"/>
 adaptar la linea <env name="BROWSERTEST_OUTPUT_DIRECTORY" value="/var/www/sites/default/files/simpletest"/>
-
+```
 
 ## Configurar ejecutable de phpunit
 
