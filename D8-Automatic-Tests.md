@@ -180,7 +180,7 @@ Ejemplo completo en LoremIpsumTest.php
 Ejemplo:
 
 ```
-protected function setUp() {
+protected function setUp(): void {
   parent::setUp();
   $this->kernel = $this->getMock('Symfony\Component\HttpKernel\HttpKernelInterface');
   $this->banManager = $this->getMock('Drupal\ban\BanIpManagerInterface');
@@ -242,7 +242,7 @@ class SettingsPageTest extends BrowserTestBase {
   /**
    * {@inheritdoc}
    */
-  protected function setUp() {
+  protected function setUp(): void {
     parent::setUp();
   }
 
@@ -298,7 +298,7 @@ Explicación del código:
 2. Dentro del setUp() se crea un nuevo usuario con sus permisos
 
 ```
-  public function setUp() {
+  public function setUp(): void {
     parent::setUp();
     // Create user. Search content permission granted for the search block to
     // be shown.
