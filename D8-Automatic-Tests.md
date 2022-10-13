@@ -51,12 +51,16 @@ adaptar la linea <env name="SIMPLETEST_DB" value="mysql://db_user:db_password@da
 adaptar la linea <env name="BROWSERTEST_OUTPUT_DIRECTORY" value="/var/www/sites/default/files/simpletest"/>
 ```
 
-## Configurar ejecutable de phpunit
+## Instalar ejecutable de phpunit
 
-whereis phpunit
-cd vendor/bin
-ln -s /usr/bin/phpunit ./phpunit
-chmod 777 ./phpunit
+Instalar phpunit tal cómo dicen en la página oficial de phpunit.de, pero luego hay que instalar dependiencias para que funcione en Drupal
+
+```
+composer require --dev phpunit/phpunit ^9
+composer require --dev symfony/phpunit-bridge
+composer require --dev behat/mink-goutte-driver
+composer require --dev phpspec/prophecy-phpunit:^2
+```
 
 # Ejecución de tests
 
