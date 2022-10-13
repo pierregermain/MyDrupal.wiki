@@ -1,6 +1,7 @@
 - [Introducción](#introducción)
 	- [Tipos de Tests](#tipos-de-tests)
 	- [Enlaces Relacionados](#enlaces-relacionados)
+- [Configuración](#configuration)
 - [Ejecución de tests](#ejecución-de-tests)
 	- [Módulo **Testing**](#módulo-testing)
 	- [Ejecución de tests](#ejecución-de-tests-1)
@@ -27,6 +28,35 @@ https://api.drupal.org/api/drupal/core!core.api.php/group/testing/8.2.x
 
 PHPUnit in Drupal 8:
 https://www.drupal.org/docs/8/phpunit
+
+# Configuration
+
+## Crear directorios
+
+```
+mkdir -p web/sites/default/files/simpletest 
+chmod 777 web/sites/default/files/simpletest
+
+```
+
+## Configurar phpunit.xml
+
+Pasos:
+```
+cd web/core
+cp phpunit.xml.dist phpunit.xml
+vim phpunit.xml
+adaptar la linea <env name="SIMPLETEST_BASE_URL" value="http://docker.test"/>
+adaptar la linea <env name="SIMPLETEST_DB" value="mysql://db_user:db_password@database_server_name/my_db_name"/>
+adaptar la linea <env name="BROWSERTEST_OUTPUT_DIRECTORY" value="/var/www/sites/default/files/simpletest"/>
+
+
+## Configurar ejecutable de phpunit
+
+whereis phpunit
+cd vendor/bin
+ln -s /usr/bin/phpunit ./phpunit
+chmod 777 ./phpunit
 
 # Ejecución de tests
 
