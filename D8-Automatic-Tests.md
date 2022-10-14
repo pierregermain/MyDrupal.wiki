@@ -342,3 +342,7 @@ Explicación del código:
 
 Mas info (tutorial) en https://www.drupal.org/node/2783189
 
+# Test Funcionales (Behat)
+
+...
+
