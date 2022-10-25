@@ -73,6 +73,15 @@ Ejemplo
 {{ content.field_name.value }}
 ```
 
+```
+{{ kint(content.field_has_foo) }}
+
+{% if content.field_fas_foo.0['#markup'] == 'On' %}
+ {% set classes = classes|merge(['component-has-foo']) %}
+{% endif %}
+
+```
+
 ## Taxonomy/Entity Reference
 
 ```
