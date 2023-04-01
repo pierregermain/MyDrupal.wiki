@@ -46,6 +46,7 @@ mkdir drupal-9
 cd drupal-9
 composer show drupal/recommended-project --all
 composer create-project drupal/recommended-project .
+# composer create-project drupal/recommended-project:9.5.7 . 
 ln -s web/ www
 ```
 Inside your host, in /etc/hosts
