@@ -48,10 +48,6 @@ docker-compose.yml
 ```
 
 
-## Express Install Drupal 10 in Devilbox (drupal-10.loc)
-
-
-
 ## Express Install Drupal 9 in Devilbox (drupal-9.loc)
 
 Inside Devilbox
