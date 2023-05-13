@@ -32,14 +32,25 @@
     $ mysqldump -h mysql -p -u root drupal-8 > drupal-8-$(date +%Y-%m-%d-%H.%M).sql`  
     $ mysqldump -h mysql -p -u root drupal-9 > /shared/backups/d9/drupal-9-$(date +%Y-%m-%d-%H.%M).sql`
 
-## Express Install Drupal 9 in Devilbox (drupal-9.loc)
+## My Devilbox
 
-```
-# drupal-9: User name: admin  User password: iEdBxCgxGx 
-drupal-9: User name: admin  User password: bK9hQnQaQA  
-lb: cWrkoRn5jj
-multidomain: 5GkpJyziVd   
-```
+docker-compose.yml
+
++++ b/docker-compose.yml
+@@ -108,6 +108,9 @@ services:
+       - ./.env
+ 
+     environment:
++      - XDEBUG_CONFIG=client_host=${MYIP}
++      - DEBUG=1
++
+
+
+## Express Install Drupal 10 in Devilbox (drupal-10.loc)
+
+
+
+## Express Install Drupal 9 in Devilbox (drupal-9.loc)
 
 Inside Devilbox
 ```
