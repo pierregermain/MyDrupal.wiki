@@ -7,7 +7,7 @@ Pasos:
 ```
 services:
   mymodule.courses:
-    class: Drupal\mymodule_plugins\mymoduleCourses
+    class: Drupal\mymodule_plugins\MymoduleCourses
     arguments: [ "%mymodule.courselist%" ]
 parameters:
   mymodule.courselist:
