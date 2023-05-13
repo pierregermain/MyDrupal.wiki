@@ -42,7 +42,7 @@ interface mymoduleCoursesInterface {
 
 namespace Drupal\mymodule_plugins;
 
-class mymoduleCourses implements mymoduleCoursesInterface {
+class MymoduleCourses implements MymoduleCoursesInterface {
 
   protected $courses;
 
