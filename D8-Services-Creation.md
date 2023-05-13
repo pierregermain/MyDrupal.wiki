@@ -33,6 +33,10 @@ interface mymoduleCoursesInterface {
 ```
 ## 3. Crear la clase de servicio
 
+/src/mymoduleCourses.php
+
+
+
 ```
 <?php
 
