@@ -19,13 +19,13 @@ parameters:
 
 ## 2. Crear la Interfaz
 
-/src/mymoduleCoursesInterface.php
+/src/MymoduleCoursesInterface.php
 ```
 <?php
 
-namespace Drupal\mymodule_plugins;
+namespace Drupal\Mymodule_plugins;
 
-interface mymoduleCoursesInterface {
+interface MymoduleCoursesInterface {
 
   public function getCourses();
 
@@ -33,7 +33,7 @@ interface mymoduleCoursesInterface {
 ```
 ## 3. Crear la clase de servicio
 
-/src/mymoduleCourses.php
+/src/MymoduleCourses.php
 
 
 
@@ -59,7 +59,7 @@ class MymoduleCourses implements MymoduleCoursesInterface {
 
 # Utilizar el servicio creado
 
-/src/Controller/mymodulePluginsController
+/src/Controller/MymodulePluginsController
 ```
 <?php
 /**
@@ -74,7 +74,7 @@ use Drupal\Core\Controller\ControllerBase;
 use Drupal\mymodule_plugins\mymoduleCoursesInterface;
 use Symfony\Component\DependencyInjection\ContainerInterface;
 
-class mymodulePluginsController extends ControllerBase {
+class MymodulePluginsController extends ControllerBase {
 
   protected $mymoduleCourses;
 
