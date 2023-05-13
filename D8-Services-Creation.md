@@ -1,4 +1,12 @@
+# DI en Plugins (BlockBase por ejemplo)
+
+https://chromatichq.com/insights/dependency-injection-drupal-8-plugins/
+
+Se necesita extender ContainerFactoryPluginInterface!
+
+
 # Creación de un servicio personalizado
+
 
 Pasos:
 
