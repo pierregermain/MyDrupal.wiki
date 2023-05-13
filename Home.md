@@ -36,6 +36,7 @@
 
 docker-compose.yml
 
+```
 +++ b/docker-compose.yml
 @@ -108,6 +108,9 @@ services:
        - ./.env
@@ -44,6 +45,7 @@ docker-compose.yml
 +      - XDEBUG_CONFIG=client_host=${MYIP}
 +      - DEBUG=1
 +
+```
 
 
 ## Express Install Drupal 10 in Devilbox (drupal-10.loc)
