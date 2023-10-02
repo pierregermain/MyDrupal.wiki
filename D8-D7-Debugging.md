@@ -1,7 +1,7 @@
 #PREELIMINARES
 
  - *Antes de nada: **Apaga** el **firewall** por si las moscas!*
- - Activa suggestions
+ - Activa suggestions desde el settings / services
 
 
 # XDEBUG en Devilbox usando Phpstorm
