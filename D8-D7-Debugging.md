@@ -7,6 +7,8 @@
 # XDEBUG en Devilbox usando Phpstorm
 
 Para configurar XDEBUG 3 en PHPSTORM hay que ir comprobando pasito a paso cada opción de configuración.
+Si falla mirar esto: https://www.jetbrains.com/help/phpstorm/configuring-xdebug.html#on_demand_mode
+Es importante a la hora de configurar mirar bien y saber qué versión de xdebug estamos usando
 
 ## Desde Settings
 
