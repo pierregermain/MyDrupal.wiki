@@ -1,5 +1,15 @@
-# Install
+# Install 
 
+- D9
+
+```
+composer require 'drupal/devel'
+composer require kint-php/kint
+drush en devel
+
+```
+
+- D8
 
 ```
 composer require drupal/devel --dev
