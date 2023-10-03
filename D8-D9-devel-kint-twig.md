@@ -6,8 +6,9 @@
 composer require 'drupal/devel'
 composer require kint-php/kint
 drush en devel
-
+drush cr
 ```
+Go to /admin/config/development/devel and activate kint
 
 - D8
 
