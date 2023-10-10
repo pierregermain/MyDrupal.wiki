@@ -225,6 +225,8 @@ FROM {url_alias} WHERE pid = :pid', [':pid' => $pid])
 ->fetchAssoc();
 ```
 
+Mas info aqui: https://www.drupal.org/docs/drupal-apis/database-api/result-sets
+
 ## Sentencias dinámicas: DBTNG (Database: The Next Generation)
 
 Se hacen las sentencias por partes partiendo del objeto $query.
