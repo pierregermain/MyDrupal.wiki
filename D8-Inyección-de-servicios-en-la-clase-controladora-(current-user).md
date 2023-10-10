@@ -1,5 +1,17 @@
 # Inyección de servicios en la clase controladora
 
+## Fichero services.yml
+
+No olvides agregar el argumento en el fichero de servicio
+
+```
+services:
+  mymodule.myclass:
+    class: Drupal\mymodule\MyClass
+    arguments: ['@current_user' ]
+```
+
+
 ## Acceso directo al contenedor de servicios sin DI
 
 Los servicios disponibles se definen en los archivos `.services.yml`
@@ -76,13 +88,3 @@ $mydate = $this->dateFormatter->format(time(), '', 'Y:m:d');
 
 ```
 
-## Fichero services.yml
-
-No olvides agregar el argumento en el fichero de servicio
-
-```
-services:
-  mymodule.myclass:
-    class: Drupal\mymodule\MyClass
-    arguments: ['@current_user' ]
-```
