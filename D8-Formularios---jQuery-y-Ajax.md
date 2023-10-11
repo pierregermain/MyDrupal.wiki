@@ -847,5 +847,8 @@ La propiedad ajax puede tener las siguientes opciones
 
 Libro III p.366
 
+# Mas info
 
+Ajax forms en drupal
+https://www.drupal.org/docs/drupal-apis/javascript-api/ajax-forms
 
