@@ -18,3 +18,34 @@ Eso significa que si queremos por ejemplo:
  2. crear un twig template para el bloque "block_1" de la view llamada "pe_primary" usaríamos el siguiente twig:  
     ```views-view--pe-primary--block-1.html.twig```
 
+# Pasar parámetro a la view
+
+## Ejemplo View con Grupos
+
+```
+RELACIONES
+ - Relationship: Group relationship: 
+    - Filter by plugin: Group node (Webform) 
+    - No exigir relación
+ -  Relationship: Group relationship Content
+    - Relationship: Group relationship (es el anterior)
+    - Filter by plugin: Group node (Webform) 
+ - Relationship: nid
+    - Relationship: Group relationship Content (es el anterior)
+    - No exigir relación
+ - Relationship: User
+    - Relationship: nid
+
+FILTROS CONTEXTUALES
+ - filtro contextual: Grupo: ID
+   - Cuando el filtro NO esta disponible: mostrar todos los resultados para el campo especificado
+   - Cuando el valor del filtro SI esta disponible:
+     - Especificar criterios de validación:
+       - Convalidador: Grupo
+       - Grupo tipo: Empresa (Es el nombre del grupo)
+       - Validar que el usuario tenga acceso al Grupo
+       - Acceder a la operación de revisar: Ver
+       - Argumentos multiples: ID Sencillo
+       - Acción a tomar si el valor del filtro no pasa la validación: Muestra todos los resultados para el campo especificado
+```
+
