@@ -20,7 +20,7 @@ Eso significa que si queremos por ejemplo:
 
 # Pasar parámetro a la view
 
-## Ejemplo View con Grupos
+## Ejemplo con módulo Groups
 
 ```
 RELACIONES
