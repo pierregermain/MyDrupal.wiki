@@ -22,6 +22,8 @@ Eso significa que si queremos por ejemplo:
 
 ## Ejemplo con módulo Groups
 
+## Ejemplo sin parámetro de consulta
+
 ```
 RELACIONES
  - Relationship: Group relationship: 
@@ -48,4 +50,26 @@ FILTROS CONTEXTUALES
        - Argumentos multiples: ID Sencillo
        - Acción a tomar si el valor del filtro no pasa la validación: Muestra todos los resultados para el campo especificado
 ```
+
+## Con parámetros de consulta (tipo ?variable=valor)
+
+``` 
+FILTROS CONTEXTUALES
+ - filtro contextual: Grupo: ID
+   - Cuando el filtro NO esta disponible:Proporcionar valor predeterminado
+     - Type: Parametro de constulta
+       - Parametro de consulta: enterprise
+       - Valor de retorno: 
+       - Multiples valores: Y 
+     - Cuando el valor del filtro SI esta disponible: (igual que en la versión anterior)
+       - Especificar criterios de validación:
+         - Convalidador: Grupo
+         - Grupo tipo: Empresa (Es el nombre del grupo)
+         - Validar que el usuario tenga acceso al Grupo
+         - Acceder a la operación de revisar: Ver
+         - Argumentos multiples: ID Sencillo
+         - Acción a tomar si el valor del filtro no pasa la validación: Muestra todos los resultados para el campo especificado
+```
+
+
 
