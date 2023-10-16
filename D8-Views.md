@@ -32,11 +32,13 @@ RELACIONES
  -  Relationship: Group relationship Content
     - Relationship: Group relationship (es el anterior)
     - Filter by plugin: Group node (Webform) 
+    - No exigir relación
  - Relationship: nid
     - Relationship: Group relationship Content (es el anterior)
     - No exigir relación
  - Relationship: User
     - Relationship: nid
+    - No exigir relación
 
 FILTROS CONTEXTUALES
  - filtro contextual: Grupo: ID
@@ -44,11 +46,11 @@ FILTROS CONTEXTUALES
    - Cuando el valor del filtro SI esta disponible:
      - Especificar criterios de validación:
        - Convalidador: Grupo
-       - Grupo tipo: Empresa (Es el nombre del grupo)
-       - Validar que el usuario tenga acceso al Grupo
-       - Acceder a la operación de revisar: Ver
-       - Argumentos multiples: ID Sencillo
-       - Acción a tomar si el valor del filtro no pasa la validación: Muestra todos los resultados para el campo especificado
+       - Group Type: Empresa (Es el nombre del grupo)
+       - Validar que el usuario tenga acceso al _Grupo_
+       - Acceder a la operación de revisar: _Ver_
+       - Argumentos multiples: _ID Sencillo_
+       - Acción a tomar si el valor del filtro no pasa la validación: _Muestra todos los resultados para el campo especificado_
 ```
 
 ## Con parámetros de consulta (tipo ?variable=valor)
