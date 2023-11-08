@@ -27,6 +27,17 @@
  - [Logs](https://github.com/pierregermain/MyDrupal/wiki/D8-Messenger-Logger-Watchdog)
  - [Views](https://github.com/pierregermain/MyDrupal/wiki/D8-Views)
 
+## ddev
+
+When installing ddev with drupal, if you get 403 error have a look at your docroot configuration:
+
+```
+$cat .ddev/config.yaml 
+(...)
+docroot: web
+(...)
+```
+
 ## Backup & restore drupal db
 
     $ mysqldump -h mysql -p -u root drupal-8 > drupal-8-$(date +%Y-%m-%d-%H.%M).sql`  
