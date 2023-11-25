@@ -1,6 +1,6 @@
 # Themes
 
-https://www.drupal.org/project/project_theme
+https://www.drupal.org/project/project_theme   
 https://www.drupal.org/project/project_module
 
 https://www.drupal.org/project/gin
@@ -19,36 +19,36 @@ https://www.drupal.org/project/masquerade
 
 https://www.drupal.org/project/back_to_top
 
-https://www.drupal.org/project/replicate
+https://www.drupal.org/project/replicate  
 https://www.drupal.org/project/replicate_ui
 
 # Taxonomy
 
-https://www.drupal.org/project/taxonomy_menu
-https://www.drupal.org/project/taxonomy_unique
+https://www.drupal.org/project/taxonomy_menu  
+https://www.drupal.org/project/taxonomy_unique  
 https://www.drupal.org/project/taxonomy_manager
 
 # Editors
 
-https://www.drupal.org/project/editor_file
+https://www.drupal.org/project/editor_file  
 https://www.drupal.org/project/editor_advanced_link
 
 # Content Types
 
-https://www.drupal.org/project/field_group
-https://www.drupal.org/project/dynamic_entity_reference
+https://www.drupal.org/project/field_group  
+https://www.drupal.org/project/dynamic_entity_reference  
 https://www.drupal.org/project/simplify
 
 # Media
-https://www.drupal.org/project/image_effects
+https://www.drupal.org/project/image_effects  
 https://www.drupal.org/project/colorbox
 
 
 # SEO
 
-https://www.drupal.org/project/pathauto
-pathauto needs
-https://www.drupal.org/project/token
+https://www.drupal.org/project/pathauto  
+pathauto needs  
+https://www.drupal.org/project/token  
 https://www.drupal.org/project/ctools
 
 
