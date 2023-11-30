@@ -98,7 +98,7 @@ https://www.drupal.org/project/reference_table_formatter
 ### Paragraphs bootstrap:
 
 https://www.drupal.org/project/bootstrap_paragraphs 
-OJO: Necesita https://www.drupal.org/project/viewsreference
+OJO: Necesita https://www.drupal.org/project/viewsreference y https://www.drupal.org/project/bootstrap_library
 
   505  composer require 'drupal/viewsreference:^2.0@beta'
   506  composer require 'drupal/bootstrap_paragraphs:^2.0@beta'
