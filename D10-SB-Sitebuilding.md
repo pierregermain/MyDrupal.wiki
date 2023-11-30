@@ -95,9 +95,15 @@ de contenido. Puedes leer más sobre esta excepción en: Multilang: OJO: https:/
 Para mostar referencia a paragraph cómo tabla:
 https://www.drupal.org/project/reference_table_formatter
 
-Paragraphs bootstrap:
+### Paragraphs bootstrap:
 
-https://www.drupal.org/project/bootstrap_paragraphs OJO: Necesita https://www.drupal.org/project/viewsreference
+https://www.drupal.org/project/bootstrap_paragraphs 
+OJO: Necesita https://www.drupal.org/project/viewsreference
+
+  505  composer require 'drupal/viewsreference:^2.0@beta'
+  506  composer require 'drupal/bootstrap_paragraphs:^2.0@beta'
+
+Luego seguir lo del curso
 
 
 
