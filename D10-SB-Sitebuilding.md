@@ -58,7 +58,7 @@ https://www.drupal.org/project/ctools
 https://www.drupal.org/project/search404
 
 
-$ Multilang
+# Multilang
 
 https://www.drupal.org/project/dropdown_language
 https://www.drupal.org/project/language_access
