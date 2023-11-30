@@ -13,6 +13,8 @@ Bootstrap 4 (https://www.drupal.org/project/bootstrap4)
 Bootstrap 5 (https://www.drupal.org/project/bootstrap5)  
 Zurb Foundation (https://www.drupal.org/project/zurb_foundation)  
 
+https://www.drupal.org/project/d8w3css
+
 
 
 # Administration
@@ -71,13 +73,24 @@ https://www.drupal.org/project/dropdown_language
 
 https://www.drupal.org/project/language_access  
 
+# Feeds
+
+https://www.drupal.org/project/aggregator
+
+http://drupal.org/project/google_analytics
+
+# Backups
+
+https://www.drupal.org/project/backup_migrate
 
 # Paragraphs
+
+https://www.drupal.org/project/paragraphs
 
 Multilang: OJO: https://www.drupal.org/node/2735121
 
 
-
+# 
 
 
 
