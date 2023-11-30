@@ -93,7 +93,7 @@ del tipo de paragraphs, y no en el campo de tipo referencia a paragraph que se a
 de contenido. Puedes leer más sobre esta excepción en: Multilang: OJO: https://www.drupal.org/node/2735121  
 
 
-
+https://www.drupal.org/project/reference_table_formatter
 # 
 
 
