@@ -63,7 +63,9 @@ $ Multilang
 https://www.drupal.org/project/dropdown_language
 https://www.drupal.org/project/language_access
 
+# Paragraphs
 
+Multilang: OJO: https://www.drupal.org/node/2735121
 
 
 
