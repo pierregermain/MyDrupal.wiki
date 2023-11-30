@@ -92,9 +92,12 @@ Para la traducción de paragraphs tenemos que tener en cuenta que debe configura
 del tipo de paragraphs, y no en el campo de tipo referencia a paragraph que se añade al tipo
 de contenido. Puedes leer más sobre esta excepción en: Multilang: OJO: https://www.drupal.org/node/2735121  
 
-
+Para mostar referencia a paragraph cómo tabla:
 https://www.drupal.org/project/reference_table_formatter
-# 
+
+Paragraphs bootstrap:
+
+https://www.drupal.org/project/bootstrap_paragraphs OJO: Necesita https://www.drupal.org/project/viewsreference
 
 
 
