@@ -87,11 +87,11 @@ https://www.drupal.org/project/backup_migrate
 
 https://www.drupal.org/project/paragraphs
 
-Multilang: OJO: https://www.drupal.org/node/2735121  
 
 Para la traducción de paragraphs tenemos que tener en cuenta que debe configurarse a nivel de campo
 del tipo de paragraphs, y no en el campo de tipo referencia a paragraph que se añade al tipo
-de contenido. Puedes leer más sobre esta excepción en:
+de contenido. Puedes leer más sobre esta excepción en: Multilang: OJO: https://www.drupal.org/node/2735121  
+
 
 
 # 
