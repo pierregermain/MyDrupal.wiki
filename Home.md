@@ -29,6 +29,8 @@
 
 ## ddev
 
+[Quick D10 quick start](https://ddev.readthedocs.io/en/latest/users/quickstart/#drupal)
+
 When installing ddev with drupal, if you get 403 error have a look at your docroot configuration:
 
 ```
@@ -37,6 +39,19 @@ $cat .ddev/config.yaml
 docroot: web
 (...)
 ```
+
+Commands once installed
+
+```
+ddev drush uli
+ddev start #to spin up the project.
+ddev launch #to open your project in a browser.
+ddev describe #to get project details
+ddev help #to investigate commands.
+```
+
+[More commands](https://ddev.readthedocs.io/en/latest/users/usage/cli/#lots-of-other-commands)
+[Drupal specific information](https://ddev.readthedocs.io/en/latest/users/usage/cms-settings/#cms-specific-help-and-techniques)
 
 ## Backup & restore drupal db
 
