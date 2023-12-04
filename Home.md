@@ -48,6 +48,7 @@ ddev start #to spin up the project.
 ddev launch #to open your project in a browser.
 ddev describe #to get project details
 ddev help #to investigate commands.
+ddev xdebug off|on
 ```
 
 [More commands](https://ddev.readthedocs.io/en/latest/users/usage/cli/#lots-of-other-commands)
