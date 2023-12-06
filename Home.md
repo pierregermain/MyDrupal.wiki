@@ -50,6 +50,7 @@ ddev describe #to get project details
 ddev help #to investigate commands.
 ddev xdebug off|on
 ddev snapshot #backup db
+ddev stop
 ```
 
 [More commands](https://ddev.readthedocs.io/en/latest/users/usage/cli/#lots-of-other-commands)
