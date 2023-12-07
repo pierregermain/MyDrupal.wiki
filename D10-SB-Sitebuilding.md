@@ -109,6 +109,8 @@ Luego seguir lo del curso
 
 http://drupal.org/project/webform
 
+To enable uploading files in webform you need to enable in your sites/default/settings.php the privates files directory path: $settings['file_private_path'] = '/private'; where '/private' is your privates files directory path. 
+
 
 
 
