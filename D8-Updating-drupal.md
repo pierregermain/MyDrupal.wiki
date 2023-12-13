@@ -22,7 +22,18 @@
 - [Ejemplo completo Uno](#ejemplo-completo-uno)
 - [Ejemplo completo Dos](#ejemplo-completo-dos)
 
-	
+# Rector
+
+https://github.com/palantirnet/drupal-rector
+
+```
+composer require --dev palantirnet/drupal-rector	
+cp vendor/palantirnet/drupal-rector/rector.php .
+# workflow
+$ vendor/bin/rector process web/modules/contrib/[YOUR_MODULE] --dry-run
+#Apply suggested changes:
+$ vendor/bin/rector process web/modules/contrib/[YOUR_MODULE]
+```
 
 # Funciones de actualización
 
