@@ -73,5 +73,31 @@ FILTROS CONTEXTUALES
          - Acción a tomar si el valor del filtro no pasa la validación: Muestra todos los resultados para el campo especificado
 ```
 
+# Views: Vista que muestra productos por categoria pasado por argumento
+
+Ruta: /productos/%
+
+donde % es el nombre de la taxonomia
+
+RELACIONES:
+Ponemos ahi el field "categoria" (es una taxonomia del producto). No hace falta exigir
+
+FILTRO CONTEXTUAL
+Buscamos "Termino de taxonomia:Nombre" en el caso de tener rutas tipo /productos/hogar o "Terminio de taxonomia: Tid" en el caso de tener rutas tipo /productos/2
+
+Una vez puesto eso le ponemos lo siguiente:
+> Cuando el filtro del filtro NO esta en la URL: Muestra todos los resultados para el campo especificado
+> Cuando el filtro del filtro SI esta en la URL o se proporciona valor predeterminado:
+- Sobreescribir titulo: Productos de {{ arguments.name }}
+- Especificar criterios de validación: 
+  - Convalidador: Nombre del término de taxonomia
+  - Vocabulario: Categoria producto (Es el terminio de taxonomia de la url)
+  - Transformar guiones en la URL
+- Patrones reemplazo:
+  - Poner mayuscula primera letra
+  - Pasar a minuscula la ruta
+
+
+
 
 
