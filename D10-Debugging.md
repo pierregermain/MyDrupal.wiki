@@ -1,6 +1,6 @@
 # PHPSTORM + DOCKER COMPOSE
 
-## CONFIGURATION
+## PHPSTORM CONFIGURATION
 
 ### PHP
 
@@ -10,23 +10,23 @@
 
 ![image](https://github.com/pierregermain/MyDrupal/assets/6091588/a7b8da11-a071-4001-9d80-6894b6d9b9e0)
 
-### DBGp Proxy
+### PHP > DBGp Proxy
 
 ![image](https://github.com/pierregermain/MyDrupal/assets/6091588/053c6e94-71b7-4d64-aa81-2c82b5b3481a)
 
-## PHP > Servers
+### PHP > Servers
 
 ![image](https://github.com/pierregermain/MyDrupal/assets/6091588/e2f801d7-6b0b-4842-a715-7565b48a066b)
 
-## PHP > Composer
+### PHP > Composer
 
 ![image](https://github.com/pierregermain/MyDrupal/assets/6091588/4c71c256-7c70-4165-b587-ad8cf99eaaf1)
 
-# Build > Docker
+### Build > Docker
 
 ![image](https://github.com/pierregermain/MyDrupal/assets/6091588/b5b30443-d920-48cf-97ba-b65d7dfbc96a)
 
-# Drush config
+## Drush config
 
 ```
 $ alias dcdrush='docker-compose exec web ./vendor/bin/drush '
@@ -59,7 +59,7 @@ Files, Private   : sites/default/files/private
 Files, Temp      : /tmp  
 ```                          
 
-# Executing a test from cmd
+## Executing a test from cmd
 
 ```
 $ docker-compose exec -e XDEBUG_SESSION=1 web ./vendor/bin/phpunit ./build/modules/custom/(...)/CorporateCountriesFilterTest.php
