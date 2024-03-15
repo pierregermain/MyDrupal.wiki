@@ -1,0 +1,69 @@
+# PHPSTORM + DOCKER COMPOSE
+
+## CONFIGURATION
+
+### PHP
+
+![image](https://github.com/pierregermain/MyDrupal/assets/6091588/f1a0ea0f-be06-494f-ab95-b3d4bf4f7d61)
+
+### PHP > DEBUG
+
+![image](https://github.com/pierregermain/MyDrupal/assets/6091588/a7b8da11-a071-4001-9d80-6894b6d9b9e0)
+
+### DBGp Proxy
+
+![image](https://github.com/pierregermain/MyDrupal/assets/6091588/053c6e94-71b7-4d64-aa81-2c82b5b3481a)
+
+## PHP > Servers
+
+![image](https://github.com/pierregermain/MyDrupal/assets/6091588/e2f801d7-6b0b-4842-a715-7565b48a066b)
+
+## PHP > Composer
+
+![image](https://github.com/pierregermain/MyDrupal/assets/6091588/4c71c256-7c70-4165-b587-ad8cf99eaaf1)
+
+# Build > Docker
+
+![image](https://github.com/pierregermain/MyDrupal/assets/6091588/b5b30443-d920-48cf-97ba-b65d7dfbc96a)
+
+# Drush config
+
+```
+$ alias dcdrush='docker-compose exec web ./vendor/bin/drush '
+$ dcdrush status
+Drupal version   : 10.2.4                                     
+Site URI         : http://web:8080/build                      
+DB driver        : mysql                                      
+DB hostname      : mysql                                      
+DB port          : 3306                                       
+DB username      : root                                       
+DB name          : ...                     
+Database         : Connected                                  
+Drupal bootstrap : Successful                                 
+Default theme    : olivero                                    
+Admin theme      : claro                                      
+PHP binary       : /usr/bin/php8.1                            
+PHP config       : /etc/php/8.1/cli/php.ini                   
+PHP OS           : Linux                                      
+PHP version      : 8.1.27                                     
+Drush script     : /var/www/html/vendor/bin/drush             
+Drush version    : 12.4.4.0                                   
+Drush temp       : /tmp                                       
+Drush configs    : /var/www/html/vendor/drush/drush/drush.yml 
+                   /var/www/html/build/drush/drush.yml        
+Install profile  : minimal                                    
+Drupal root      : /var/www/html/build                        
+Site path        : sites/default                              
+Files, Public    : sites/default/files                        
+Files, Private   : sites/default/files/private                
+Files, Temp      : /tmp  
+```                          
+
+# Executing a test from cmd
+
+```
+$ docker-compose exec -e XDEBUG_SESSION=1 web ./vendor/bin/phpunit ./build/modules/custom/(...)/CorporateCountriesFilterTest.php
+```
+
+
+
