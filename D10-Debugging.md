@@ -6,6 +6,12 @@
 
 ![image](https://github.com/pierregermain/MyDrupal/assets/6091588/f1a0ea0f-be06-494f-ab95-b3d4bf4f7d61)
 
+Important: Configure CLI Interpreter (The name "web" is important)
+
+![image](https://github.com/pierregermain/MyDrupal/assets/6091588/aa0e1b5c-a00d-46f6-bf8b-febb192458be)
+
+
+
 ### PHP > DEBUG
 
 ![image](https://github.com/pierregermain/MyDrupal/assets/6091588/a7b8da11-a071-4001-9d80-6894b6d9b9e0)
