@@ -6,8 +6,12 @@
    * chmod 777 that file before using this function
    */
   function debugToFile(){
-    $content = $this->getCurrentPageContent();
+    $meta = "<meta http-equiv='refresh' content='3' >";
+    $page = $this->getCurrentPageContent();
+    $content = preg_replace('/(<html[^>]*>)/', '$1' . $meta, $page);
+
     $file_path = '/var/www/html/web/sites/default/files/debug.html';
+
 
     // Open the file for writing.
     $file = fopen($file_path, 'w');
