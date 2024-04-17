@@ -1,3 +1,16 @@
+- [PHPSTORM + DOCKER COMPOSE](#phpstorm--docker-compose)
+	- [PHPSTORM CONFIGURATION](#phpstorm-configuration)
+		- [PHP](#php)
+		- [PHP > DEBUG](#php--debug)
+		- [PHP > DBGp Proxy](#php--dbgp-proxy)
+		- [PHP > Servers](#php--servers)
+		- [PHP > Composer](#php--composer)
+		- [Build > Docker](#build--docker)
+	- [Drush config](#drush-config)
+	- [Executing a test from cmd](#executing-a-test-from-cmd)
+- [Debug automatic testing](#debug-automatic-testing)
+
+
 # PHPSTORM + DOCKER COMPOSE
 
 ## PHPSTORM CONFIGURATION
