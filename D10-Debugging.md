@@ -20,6 +20,8 @@
 ![image](https://github.com/pierregermain/MyDrupal/assets/6091588/f1a0ea0f-be06-494f-ab95-b3d4bf4f7d61)
 
 Important: Configure CLI Interpreter (The name "web" is important)
+![image](https://github.com/pierregermain/MyDrupal/assets/6091588/25238b24-ee97-4d3d-bbd8-c56fd62b9088)
+
 
 ![image](https://github.com/pierregermain/MyDrupal/assets/6091588/aa0e1b5c-a00d-46f6-bf8b-febb192458be)
 
