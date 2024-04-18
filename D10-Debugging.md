@@ -13,6 +13,8 @@
 
 # PHPSTORM + DOCKER COMPOSE
 
+FIRST: HAVE A LOOK AT docker-compose.json: You need a image with -dev
+
 ## PHPSTORM CONFIGURATION
 
 ### PHP
