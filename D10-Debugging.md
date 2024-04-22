@@ -39,6 +39,10 @@ Important: Configure CLI Interpreter (The name "web" is important). You need to 
 
 ### PHP > Servers
 
+To know the server url do: docker-compose exec web pwd
+
+
+
 ![image](https://github.com/pierregermain/MyDrupal/assets/6091588/e2f801d7-6b0b-4842-a715-7565b48a066b)
 
 ### PHP > Composer
