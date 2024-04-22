@@ -21,7 +21,7 @@ FIRST: HAVE A LOOK AT docker-compose.json: You need a image with -dev
 
 ![image](https://github.com/pierregermain/MyDrupal/assets/6091588/f1a0ea0f-be06-494f-ab95-b3d4bf4f7d61)
 
-Important: Configure CLI Interpreter (The name "web" is important)
+Important: Configure CLI Interpreter (The name "web" is important). You need to import using: Add from Docker, SSH, Docker Compose, Vagrant > Docker Compose
 ![image](https://github.com/pierregermain/MyDrupal/assets/6091588/25238b24-ee97-4d3d-bbd8-c56fd62b9088)
 
 
