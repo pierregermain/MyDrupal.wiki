@@ -1,4 +1,4 @@
-#PREELIMINARES
+## PREELIMINARES
 
  - *Antes de nada: **Apaga** el **firewall** por si las moscas!*
  - Activa suggestions desde el settings / services
