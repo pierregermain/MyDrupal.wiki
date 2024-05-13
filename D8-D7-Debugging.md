@@ -78,6 +78,11 @@ cp env74 .env
 docker-compose up mysql httpd php bind
 ```
 
+En macOS:
+```
+ifconfig en0 | grep inet | awk '$1=="inet" {print $2}'
+```
+
 ## Modificaciones en el docker-compose 
 
 No se si haga falta, pero añade variable DEBUG y IP del host (mi máquina local)
