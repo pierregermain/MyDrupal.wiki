@@ -1,4 +1,13 @@
-# Hacer login con usuario que tiene todos los permisos del site
+## Tips
+
+- Hacer login con un usuario admin
+
+```
+    $user = $this->createUser([], '', TRUE);
+    $this->drupalLogin($user);
+```
+
+- Hacer login con usuario que tiene todos los permisos del site
 
 ```
     $user = $this->createUser();
