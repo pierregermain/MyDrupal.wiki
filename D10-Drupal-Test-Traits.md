@@ -1,4 +1,4 @@
-## Tips
+## Tipps
 
 - Hacer login con un usuario admin
 
