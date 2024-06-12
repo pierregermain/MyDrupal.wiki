@@ -100,9 +100,9 @@ $ docker-compose exec -e XDEBUG_SESSION=1 web ./vendor/bin/phpunit ./build/modul
    * chmod 777 that file before using this function
    */
   function debugToFile(){
-    $meta = "<meta http-equiv='refresh' content='3' >";
+    //$meta = "<meta http-equiv='refresh' content='3' >";
     $page = $this->getCurrentPageContent();
-    $content = preg_replace('/(<html[^>]*>)/', '$1' . $meta, $page);
+    $content = $page ; //preg_replace('/(<html[^>]*>)/', '$1' . $meta, $page);
     $file_path = '/var/www/html/web/sites/default/files/debug.html';
 
     // Open the file for writing.
