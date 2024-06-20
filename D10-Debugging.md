@@ -95,14 +95,11 @@ $ docker-compose exec -e XDEBUG_SESSION=1 web ./vendor/bin/phpunit ./build/modul
 # Debug automatic testing
 
 ```
-/**
- * Debug content to web/sites/default/files/debug.html.
- * chmod 777 that file before using this function  */
-function debugToFile(){
+function debugToFile($content =''){
   $file_path = '/var/www/html/web/sites/default/files/debug.html';
-  $file = fopen($file_path, 'c+');
-  fwrite($file, date("F j, Y, g:i a")."\n".$this->getCurrentPageContent());
-  fclose($file);
+  $file_data = "<pre>". date("F j, Y, g:i a")."</pre><pre>".(string)$content."</pre>".$this->getCurrentPageContent();
+  $file_data .= file_get_contents($file_path);
+  file_put_contents($file_path, $file_data);
 }
 
 ```
