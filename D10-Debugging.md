@@ -95,12 +95,17 @@ $ docker-compose exec -e XDEBUG_SESSION=1 web ./vendor/bin/phpunit ./build/modul
 # Debug automatic testing
 
 ```
-function debugToFile($content =''){
-  $file_path = '/var/www/html/web/sites/default/files/debug.html';
-  $file_data = "<pre>". date("F j, Y, g:i a")."</pre><pre>".(string)$content."</pre>".$this->getCurrentPageContent();
-  $file_data .= file_get_contents($file_path);
-  file_put_contents($file_path, $file_data);
-}
+  /**
+   *
+   */
+  public function debugToFile($content = '') {
+    $file_path = '/var/www/html/web/sites/default/files/debug.html';
+    $file_data = "<pre>" . date("F j, Y, g:i a")
+      . " </pre><pre> " . (string) $content
+      . " </pre>" . $this->getCurrentPageContent();
+    $file_data = file_get_contents($file_path) . $file_data;
+    file_put_contents($file_path, $file_data);
+  }
 
 ```
 
