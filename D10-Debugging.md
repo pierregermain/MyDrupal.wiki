@@ -118,4 +118,11 @@ docker-compose exec -e XDEBUG_CONFIG="client_host=$MYIP" -e XDEBUG_SESSION=1 web
 
 ```
 
+# If Errors
+
+Press Threads:
+
+![image](https://github.com/pierregermain/MyDrupal/assets/6091588/e59724cd-2eff-4e32-939e-d3b82998a278)
+
+
 
