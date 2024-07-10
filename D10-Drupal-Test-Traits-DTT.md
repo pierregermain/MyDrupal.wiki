@@ -19,3 +19,54 @@
     $user->save();
     $this->drupalLogin($user);
 ```
+
+- Creación nodo multilang
+
+
+```php
+
+  /**
+   * {@inheritdoc}
+   */
+  public function setUp(): void {
+    parent::setUp();
+
+    $this->cleanupEntityType('file');
+    $this->backupSimpleConfig('ewcms_agencies.footer_logo_settings');
+    $this->disableForcedLogin();
+  }
+
+  /**
+   * {@inheritdoc}
+   */
+  public function tearDown(): void {
+    $this->restoreConfiguration();
+    $this->enableForcedLogin();
+    $this->deleteExtraEntities();
+
+    parent::tearDown();
+  }
+
+
+  /**
+   * Test site Footer Logo configuration form override.
+   */
+  public function testSiteFooterLogoOverrideForm() {
+    $user = $this->createUser([], '', TRUE);
+    $this->drupalLogin($user);
+    $role = $this->createRole(['administer EWCMS agencies settings']);
+    $user->addRole($role);
+    $user->save();
+
+    $node = Node::create([
+      'title' => 'Logo test page',
+      'type' => 'oe_page',
+      'moderation_state' => 'draft',
+    ]);
+    $node->addTranslation('de', ['title' => 'Logo test page german']);
+    $node->save();
+    $this->drupalGet($node->toUrl());
+    $this->drupalGet('/node/' . $node->id() . '_de', ['external' => FALSE]);
+    $this->assertSession()->statusCodeEquals(200);
+  }
+```
