@@ -30,9 +30,6 @@
    */
   public function setUp(): void {
     parent::setUp();
-
-    $this->cleanupEntityType('file');
-    $this->backupSimpleConfig('ewcms_agencies.footer_logo_settings');
     $this->disableForcedLogin();
   }
 
