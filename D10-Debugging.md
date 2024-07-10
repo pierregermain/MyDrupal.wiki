@@ -92,6 +92,15 @@ Files, Temp      : /tmp
 $ docker-compose exec -e XDEBUG_SESSION=1 web ./vendor/bin/phpunit ./build/modules/custom/(...)/CorporateCountriesFilterTest.php
 ```
 
+In macOS if you configured a bad IP:
+
+```
+MYIP=$(ifconfig en0 | grep inet | awk '$1=="inet" {print $2}')
+docker-compose exec -e XDEBUG_CONFIG="client_host=$MYIP" -e XDEBUG_SESSION=1 web ./vendor/bin/phpunit ./tests/src/ExistingSite/InteractiveMapTest.php
+```
+
+
+
 # Debug automatic testing
 
 ```
