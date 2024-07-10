@@ -4,14 +4,14 @@
 
 - Hacer login con un usuario admin
 
-```
+```php
     $user = $this->createUser([], '', TRUE);
     $this->drupalLogin($user);
 ```
 
 - Hacer login con usuario que tiene todos los permisos del site
 
-```
+```php
     $user = $this->createUser();
     $permissions = array_keys(\Drupal::service('user.permissions')->getPermissions());
     $role_id = $this->createRole($permissions);
