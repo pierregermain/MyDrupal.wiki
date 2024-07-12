@@ -104,17 +104,17 @@ docker-compose exec -e XDEBUG_CONFIG="client_host=$MYIP" -e XDEBUG_SESSION=1 web
 # Debug automatic testing
 
 ```
-  /**
-   *
-   */
   public function debugToFile($content = '') {
     $file_path = '/var/www/html/web/sites/default/files/debug.html';
+    $file_path_txt = '/var/www/html/web/sites/default/files/debug.txt';
     $file_data = "<pre>" . date("F j, Y, g:i a")
       . " </pre><pre> " . (string) $content
       . " </pre>" . $this->getCurrentPageContent();
-    $file_data = file_get_contents($file_path) . $file_data;
+    //$file_data = file_get_contents($file_path) . $file_data;
     file_put_contents($file_path, $file_data);
+    file_put_contents($file_path_txt, $file_data);
   }
+
 
 ```
 
