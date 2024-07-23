@@ -50,6 +50,7 @@ To know the server url do: docker-compose exec web pwd
 ![image](https://github.com/pierregermain/MyDrupal/assets/6091588/4c71c256-7c70-4165-b587-ad8cf99eaaf1)
 
 ### Build > Docker
+**Build, Execution, Deployment**
 
 ![image](https://github.com/pierregermain/MyDrupal/assets/6091588/b5b30443-d920-48cf-97ba-b65d7dfbc96a)
 
