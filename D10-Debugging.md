@@ -92,6 +92,10 @@ Files, Temp      : /tmp
 $ docker-compose exec -e XDEBUG_SESSION=1 web ./vendor/bin/phpunit ./build/modules/custom/(...)/CorporateCountriesFilterTest.php
 ```
 
+Test only a single function
+```
+phpunit --filter myCustomfunction MyClass.php 
+```
 In macOS if you configured a bad IP:
 
 ```
