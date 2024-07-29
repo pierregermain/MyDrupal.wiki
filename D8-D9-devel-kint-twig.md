@@ -1,5 +1,15 @@
 # Install 
 
+- D10
+
+```
+composer require 'drupal/devel'
+drush en devel
+drush cr
+```
+
+Ir a develop settings y activar twig debug
+
 - D9
 
 ```
