@@ -9,4 +9,13 @@ https://agaric.coop/31-days-drupal-migrations
     - The transform step is provided by [_process_](https://www.drupal.org/docs/8/api/migrate-api/migrate-process-plugins) plugins. Nice to use: [Migrate Plus](https://www.drupal.org/project/migrate_plus)
     - The load step is provided by [_destination_](https://www.drupal.org/docs/8/api/migrate-api/migrate-destination-plugins-examples) plugins
 
+## Drupal migrations: A 2 step process
+
+ - Migration on Drupal is a 2 step process: Write your migration and then execute it!
+ - You can only use one source and one destination for each migration file. 
+ - It is important to only write one migration file per entity bundle (i.e one CT per node).
+ - Usually we will run the migration using drush with [Migrate tools](https://www.drupal.org/project/migrate_tools)
+ - The migrations UI only detect those that have been defined as configuration entities using the [Migrate Plus](https://www.drupal.org/project/migrate_plus) module
+
+
 
