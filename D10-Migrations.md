@@ -17,5 +17,10 @@ https://agaric.coop/31-days-drupal-migrations
  - Usually we will run the migration using drush with [Migrate tools](https://www.drupal.org/project/migrate_tools)
  - The migrations UI only detect those that have been defined as configuration entities using the [Migrate Plus](https://www.drupal.org/project/migrate_plus) module
 
+## Day 2 Writing your first Drupal migration
+
+https://agaric.coop/blog/writing-your-first-drupal-migration
+
+
 
 
