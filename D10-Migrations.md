@@ -1,7 +1,7 @@
 # 31 Days of Drupal Migrations
 https://agaric.coop/31-days-drupal-migrations
 
-## Understanding the ETL process
+## Day 1 Understanding the ETL process
  - A migration is a Extract, transform, and load (ETL) procedure.
  - In Drupal, each step is performed by a Migrate plugin:
 
@@ -9,7 +9,7 @@ https://agaric.coop/31-days-drupal-migrations
     - The transform step is provided by [_process_](https://www.drupal.org/docs/8/api/migrate-api/migrate-process-plugins) plugins. Nice to use: [Migrate Plus](https://www.drupal.org/project/migrate_plus)
     - The load step is provided by [_destination_](https://www.drupal.org/docs/8/api/migrate-api/migrate-destination-plugins-examples) plugins
 
-## Drupal migrations: A 2 step process
+### Drupal migrations: A 2 step process
 
  - Migration on Drupal is a 2 step process: Write your migration and then execute it!
  - You can only use one source and one destination for each migration file. 
