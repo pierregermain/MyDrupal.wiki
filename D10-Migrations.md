@@ -21,6 +21,22 @@ https://agaric.coop/31-days-drupal-migrations
 
 https://agaric.coop/blog/writing-your-first-drupal-migration
 
+```
+cd ~/webapps/ddev-d10$
+ddev gen module
+```
+
+```
+pierre@7550 ~/webapps/ddev-d10/web/modules/ud_migrations_first$ cat ud_migrations_first.info.yml                                                                                
+name: 'ud_migrations_first'
+type: module
+description: 'ud_migrations_first'
+package: Custom
+core_version_requirement: ^10 || ^11
+dependencies:
+  - drupal:migrate
+```
+
 
 
 
