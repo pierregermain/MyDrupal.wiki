@@ -62,7 +62,8 @@ process:
 destination:
   plugin: 'entity:node'
   default_bundle: page
-```                                                              
+```   
+ - A quick glimpse at the migration configuration file reveals the three major parts: **source**, **process**, and **destination**.                                                           
 
 
 
