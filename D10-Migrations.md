@@ -27,7 +27,7 @@ ddev gen module
 ```
 
 File: ~/webapps/ddev-d10/web/modules/ud_migrations_first$ cat ud_migrations_first.info.yml  
-```(yml)                                                                           
+```yml                                                                         
 name: 'ud_migrations_first'
 type: module
 description: 'ud_migrations_first'
