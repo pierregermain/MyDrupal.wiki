@@ -63,7 +63,8 @@ destination:
   plugin: 'entity:node'
   default_bundle: page
 ```   
- - A quick glimpse at the migration configuration file reveals the three major parts: **source**, **process**, and **destination**.                                                           
+ - A quick glimpse at the migration configuration file reveals the three major parts: **source**, **process**, and **destination**.
+ - We use [embedded_data](https://api.drupal.org/api/drupal/core!modules!migrate!src!Plugin!migrate!source!EmbeddedDataSource.php/class/EmbeddedDataSource) source plugin to define the data to migrate right inside the definition file.                                                           
 
 
 
