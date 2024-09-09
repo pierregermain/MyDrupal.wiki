@@ -70,7 +70,23 @@ destination:
 ```bash
 pierre@7550 ~/webapps/ddev-d10$ ddev drush pm:enable migrate ud_migrations_first                                                                       1 ↵  
  [success] Successfully installed: migrate, ud_migrations_first
-```                                                        
+```  
+
+```bash
+pierre@7550 ~/webapps/ddev-d10$ ddev drush ms                                                                                                               
+ -------------- -------- ------- ---------- ------------- --------------- 
+  Migration ID   Status   Total   Imported   Unprocessed   Last Imported  
+ -------------- -------- ------- ---------- ------------- --------------- 
+  udm_first      Idle     2       0          2                            
+ -------------- -------- ------- ---------- ------------- --------------- 
+```
+
+```bash
+pierre@7550 ~/webapps/ddev-d10$ ddev drush migrate:import udm_first                                                                                    1 ↵  
+ 2/2 [▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓] 100%
+ [notice] Processed 2 items (2 created, 0 updated, 0 failed, 0 ignored) in 0.2 seconds (708.9/min) - done with 'udm_first'
+
+```                                                      
 
 
 
