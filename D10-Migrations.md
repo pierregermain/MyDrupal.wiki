@@ -21,7 +21,7 @@ https://agaric.coop/31-days-drupal-migrations
 
 https://agaric.coop/blog/writing-your-first-drupal-migration
 
-```
+```bash
 cd ~/webapps/ddev-d10$
 ddev gen module
 ```
@@ -65,7 +65,12 @@ destination:
 ```   
  - A quick glimpse at the migration configuration file reveals the three major parts: **source**, **process**, and **destination**.
  - We use [embedded_data](https://api.drupal.org/api/drupal/core!modules!migrate!src!Plugin!migrate!source!EmbeddedDataSource.php/class/EmbeddedDataSource) source plugin to define the data to migrate right inside the definition file. 
- - We use as destination CT page.                                                          
+ - We use as destination CT page.  
+
+```bash
+pierre@7550 ~/webapps/ddev-d10$ ddev drush pm:enable migrate ud_migrations_first                                                                       1 ↵  
+ [success] Successfully installed: migrate, ud_migrations_first
+```                                                        
 
 
 
