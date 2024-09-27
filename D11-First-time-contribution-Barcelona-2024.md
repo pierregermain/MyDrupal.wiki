@@ -66,3 +66,4 @@ https://www.drupal.org/project/drupal/issues/3462868
 In our case we had to pull the issue in local and revert the last commit. To push what we did we used the push force command.
 
 9. Once you push the changes put the issue in "needs review" status and put a comment of what needs to be done and what you did.
+10. pasa a RTBC (ready to be commited)
