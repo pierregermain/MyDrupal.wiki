@@ -1,6 +1,6 @@
-Video tutorial
-https://www.youtube.com/watch?v=0K0uIgKaVNQ
+# Oldschool tutorial 
 
+https://www.youtube.com/watch?v=0K0uIgKaVNQ
 This was taken from https://www.drupal.org/community/contributor-guide/role/first-time-contributor-workshop-lead
 
 Steps:
@@ -25,5 +25,18 @@ https://www.drupal.org/community/contributor-guide/reference-information/quick-i
 https://drive.google.com/drive/folders/1_fs5Cs4jHb1Fr5lT9ahkN64uh5Z8vP_5
 
 
+# Barcelona 2024 Tutorial
 
+1. Open issue on your browser
+2. Login to gitpod
+3. Install Chrome extension "Drupalpod helper extension"
+4. On the issue from step 1 click "Push access"
+5. On the Chrome extension, click to open the issue in gitpod. Right now we use the following options:
+ - version 11.x
+ - branch: The work that you are working on
+ - standard install
+
+6. A environment will be created using the fork
+7. Make your changes
+8. rebase and push to the fork
 
