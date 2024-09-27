@@ -48,3 +48,17 @@ https://drive.google.com/drive/folders/1_fs5Cs4jHb1Fr5lT9ahkN64uh5Z8vP_5
 Example:
 https://www.drupal.org/project/drupal/issues/3368857
 https://www.drupal.org/project/drupal/issues/3462868
+
+
+```
+   13  cd repos
+   14  ls
+   15  cd drupal/
+   16  git status
+   17  git branch
+   18  git rebase 11.x
+   19  git status
+   20  git remote -v
+   21  git push drupal-3462868 3462868-replace-url-usage 
+   22  git push drupal-3462868 3462868-replace-url-usage --force
+```
