@@ -67,3 +67,10 @@ In our case we had to pull the issue in local and revert the last commit. To pus
 
 9. Once you push the changes put the issue in "needs review" status and put a comment of what needs to be done and what you did.
 10. pasa a RTBC (ready to be commited)
+
+
+
+------
+2nd issue
+
+https://www.drupal.org/project/drupal/issues/3368857
