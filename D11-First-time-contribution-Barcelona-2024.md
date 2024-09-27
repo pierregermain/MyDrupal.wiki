@@ -62,3 +62,7 @@ https://www.drupal.org/project/drupal/issues/3462868
    21  git push drupal-3462868 3462868-replace-url-usage 
    22  git push drupal-3462868 3462868-replace-url-usage --force
 ```
+
+In our case we had to pull the issue in local and revert the last commit. To push what we did we used the push force command.
+
+9. Once you push the changes put the issue in "needs review" status and put a comment of what needs to be done and what you did.
