@@ -28,6 +28,7 @@ https://drive.google.com/drive/folders/1_fs5Cs4jHb1Fr5lT9ahkN64uh5Z8vP_5
 # Barcelona 2024 Tutorial
 
 1. Open issue on your browser
+1. Have your ssh key configured at https://www.drupal.org/user/2673373/git > ssh > https://git.drupalcode.org/-/user_settings/ssh_keys
 2. Login to gitpod
 3. Install Chrome extension "Drupalpod helper extension"
 4. On the issue from step 1 click "Push access"
@@ -40,3 +41,6 @@ https://drive.google.com/drive/folders/1_fs5Cs4jHb1Fr5lT9ahkN64uh5Z8vP_5
 7. Make your changes
 8. rebase and push to the fork
 
+Example:
+https://www.drupal.org/project/drupal/issues/3368857
+https://www.drupal.org/project/drupal/issues/3462868
