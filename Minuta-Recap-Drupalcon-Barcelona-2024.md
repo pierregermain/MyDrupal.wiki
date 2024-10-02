@@ -1,0 +1,86 @@
+# Drupalcon Barcelona 2024 personal notes
+
+## Keynote Driesnote
+ - Drupal Admin UI / React
+ - Experience Builder (XB)
+
+Starshot is now
+ - Drupal CMS 1.0 15th Jan 2025
+ - Drupal CMS 2.0 stable release March 2025 w/ XB
+
+ - Adopt a document 2400USD
+ - We need a "Documentation Lead"
+
+## Performance Test
+ - We can test our performance test using ExistingSite. We use asserts for that, if performance not okey -> Error
+
+## DDEV + Github + Gitpod extension
+
+## XB
+ - Atomic design
+ - XB for Content Creators + Site Builders (FE) + Designers
+ - Mission: 
+    - Content Creators: Drupal = Powerpoint
+    - FE: Use of SDC (Single Directory Component)
+    - Designers: Dev ---(export code)----> Designers -> change code
+
+## PM Estimations
+ - Product vs. Project. Know what you are using!
+
+## AI and Arts Keynote. Monika RIKIC
+
+Book: Bob Black : Abolition of work 1985
+
+ - Robots more accepted if you use arts
+ - Robots needed for personal assistant
+
+## Reinvent Digital Agency - Palentir Chicago @gdemet (li)
+ - 75 to 90 % of work should be billable
+ - Every 3 to 4 years crisis in Drupal world (Covid, D7 to D8)
+ - DOD is important!
+ - Make a working agreement!
+ - Coaching Paradigm
+
+## Agile contracts - jorgetutor metadrop
+ - First fixed price for trust
+ - After time and materials contract. Like Taxi driver.
+
+Agile contracts to rescue:
+### Fixed Price per Sprint
+
+### Graduated Fixed Price
+
+### If project ends early the remaining budget is split
+
+## IA / SDC (Hounder)
+
+## Defend Island
+
+## UI Patterns w/ DrupalUI and SDC
+
+Problem: Themes based on business model. To many code in there.
+Solution: SDC in core
+
+UI Patterns 2 w/ UI Suite Daisy UI
+
+ui_suite
+
+Slack: #ui-suite-initiative
+
+## Rules Dev
+
+ - Know: HTTP, Design Patterns, Decision making
+ - Start by making your bed
+ - Movie: Colossus the forbidden project
+
+## Cookies
+
+Avoid 3rd party cookies!
+
+## Recipes
+
+```
+ddev drush recipes ../recipes/events
+ddev drush recipes ../recipes/calendar
+
+```
