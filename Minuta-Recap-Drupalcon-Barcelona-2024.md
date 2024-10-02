@@ -45,12 +45,10 @@ Book: Bob Black : Abolition of work 1985
  - First fixed price for trust
  - After time and materials contract. Like Taxi driver.
 
-Agile contracts to rescue:
-### Fixed Price per Sprint
-
-### Graduated Fixed Price
-
-### If project ends early the remaining budget is split
+Agile contracts to rescue: Some types:
+ -  Fixed Price per Sprint
+ - Graduated Fixed Price
+ - If project ends early the remaining budget is split
 
 ## IA / SDC (Hounder)
 
