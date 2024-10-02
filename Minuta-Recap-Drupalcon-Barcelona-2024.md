@@ -82,5 +82,64 @@ Avoid 3rd party cookies!
 ```
 ddev drush recipes ../recipes/events
 ddev drush recipes ../recipes/calendar
-
 ```
+
+# EU DEMO
+
+ - Pirate party
+ - catalogue so that pub. adm. can share software
+ - Nextcloud
+
+# SCHEMA and Drupal
+
+ - Standarize CT's
+
+schemadotorg_demo
+
+Schema.org Blueprints
+
+SEO perfect
+
+Embed with ckeditor okey
+
+fields you dont' need just disable them from the UI
+
+## Drupal Keynote Leads initiatives
+
+ - Dashboard
+ - Media Management
+ - UX
+ - IA
+ - Accesibility
+ - Search
+ - Branding
+
+## NEDA
+
+DA Europe
+
+Common webpage
+
+## Org. Events
+
+Sponsors Sponsors Sponsors!
+Venue
+Uni
+
+## Ragify
+
+## Mentoring
+
+Cursos en li
+
+@yevko
+
+## Dev Core
+
+Fix composer issue #1792310
+
+TODO: See Starshot AI TALK
+
+
+
+
