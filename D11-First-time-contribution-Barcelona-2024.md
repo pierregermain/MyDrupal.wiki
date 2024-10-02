@@ -30,7 +30,7 @@ https://drive.google.com/drive/folders/1_fs5Cs4jHb1Fr5lT9ahkN64uh5Z8vP_5
 1. Login to drupal.org
 1. Open issue on your browser
 1. Have your ssh key configured at https://www.drupal.org/user/2673373/git > click ssh > accept the terms of gitlab for drupal > now here you should have a ssh key (Only needed if you pull to your local) https://git.drupalcode.org/-/user_settings/ssh_keys
-2. Login to gitpod https://www.gitpod.io/
+2. Login to gitpod https://www.gitpod.io/ (use your gmail account)
 3. Install Chrome extension "Drupalpod helper extension"
 4. On the issue click "Push access"
 5. On the Chrome extension, click to open the issue in gitpod. Right now we use the following options:
