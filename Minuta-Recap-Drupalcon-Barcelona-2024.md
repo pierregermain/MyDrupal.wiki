@@ -138,6 +138,12 @@ Fix composer issue #1792310
 
 TODO: See Starshot AI TALK
 
+## Drupal + Modern JS without going headless
+
+ - React = Keypart of Experience Builder.
+ - React is easy without CRUD, Auth, Routing etc. those things Drupal does well.
+ - 
+
 
 
 
