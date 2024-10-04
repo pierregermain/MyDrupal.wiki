@@ -106,6 +106,8 @@ docker-compose exec -e XDEBUG_CONFIG="client_host=$MYIP" -e XDEBUG_SESSION=1 web
 
 In linux
 ```
+export MYIP=$(ip route get 1 | sed 's/^.*src \([^ ]*\).*$/\1/;q')
+echo $MYIP
 $ docker-compose exec -e XDEBUG_MODE=debug -e XDEBUG_CONFIG="client_host=$MYIP" -e XDEBUG_SESSION=1 web ./vendor/bin/phpunit
 ```
 
