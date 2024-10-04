@@ -104,7 +104,10 @@ MYIP=$(ifconfig en0 | grep inet | awk '$1=="inet" {print $2}')
 docker-compose exec -e XDEBUG_CONFIG="client_host=$MYIP" -e XDEBUG_SESSION=1 web ./vendor/bin/phpunit ./tests/src/ExistingSite/InteractiveMapTest.php
 ```
 
-
+In linux
+```
+$ docker-compose exec -e XDEBUG_MODE=debug -e XDEBUG_CONFIG="client_host=$MYIP" -e XDEBUG_SESSION=1 web ./vendor/bin/phpunit
+```
 
 # Debug automatic testing
 
