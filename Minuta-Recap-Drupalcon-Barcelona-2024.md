@@ -139,10 +139,16 @@ Fix composer issue #1792310
 TODO: See Starshot AI TALK
 
 ## Drupal + Modern JS without going headless
+https://www.youtube.com/watch?v=l2oU3sVwro0&list=PLpeDXSh4nHjQOfQV-BUgoxHXlr4tHlhPO&index=12
 
  - React = Keypart of Experience Builder.
  - React is easy without CRUD, Auth, Routing etc. those things Drupal does well.
- - 
+ - Projects: 
+    - jsx POC: https://www.drupal.org/project/jsx
+    - experience_builder
+ - Easy to translate a twig block to jsx
+
+
 
 
 
