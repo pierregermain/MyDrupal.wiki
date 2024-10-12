@@ -148,8 +148,12 @@ https://www.youtube.com/watch?v=l2oU3sVwro0&list=PLpeDXSh4nHjQOfQV-BUgoxHXlr4tHl
     - experience_builder
  - Easy to translate a twig block to jsx
 
+## Drupal AI module 
+https://www.youtube.com/watch?v=C7kZsemZJDo&list=PLpeDXSh4nHjQOfQV-BUgoxHXlr4tHlhPO&index=61
 
+ - Doodle to code using Kanban statuses:
 
+![image](https://github.com/user-attachments/assets/058ed0ad-fbe1-4476-a18a-2d11e6e3fb01)
 
-
-
+ - Provider Agnostic
+    - Mistral good to translate to french.
