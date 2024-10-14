@@ -157,3 +157,48 @@ https://www.youtube.com/watch?v=C7kZsemZJDo&list=PLpeDXSh4nHjQOfQV-BUgoxHXlr4tHl
 
  - Provider Agnostic
     - Mistral good to translate to french.
+
+## AI with Drupal - Using LLM technology is easy, but how do you actually build useful applications? (breidert)
+
+https://www.youtube.com/watch?v=wrAWjMiJrXo&list=PLpeDXSh4nHjQOfQV-BUgoxHXlr4tHlhPO&index=83
+
+A LLM (Large Language Model ) generates text
+
+```
+Text input --> LLM --> Text output
+```
+
+Should I train my own model ? No (probably not)
+
+Basically a LLM is a SW that can "talk" about what it "knows".
+
+### Preprompting in custom apps
+
+```
+Prompt --> (Instructions + Data Input) --> LLM --> Text output
+```
+
+
+### RAG
+
+Quizas mas barato
+
+```
+Prompt --> (Instructions + Data Input + Internal Servers) --> LLM --> Text output
+```
+
+![image](https://github.com/user-attachments/assets/9d774739-360f-41f9-b385-de5e8a86ce2e)
+
+
+### About nice apps
+
+![image](https://github.com/user-attachments/assets/c85c3546-d78e-4caa-a90d-9788282f76f3)
+
+
+
+
+
+
+
+
+
