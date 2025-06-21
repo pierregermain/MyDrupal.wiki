@@ -1,5 +1,6 @@
 # Barcamp 2025 Perpignan
-https://www.drupal.org/project/issues/drupal_fr?categories=All
+https://www.drupal.org/project/issues/drupal_fr?categories=All  
+https://www.drupal.org/project/drupal/issues/3530862
 
 # Barcelona 2024 Tutorial
 
