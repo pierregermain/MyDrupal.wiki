@@ -29,19 +29,19 @@
 
 ## ddev
 
-[Quick D10 quick start](https://ddev.readthedocs.io/en/latest/users/quickstart/#drupal)
+[Quick D11 quick start]
 
 When installing ddev with drupal, if you get 403 error have a look at your docroot configuration:
 
 ```
-$cat .ddev/config.yaml 
-(...)
-docroot: web
-(...)
+brew update && brew upgrade ddev/ddev/ddev
+mkdir my-project && cd my-project
+ddev config --project-type=drupal11 --docroot=web --create-docroot
+ddev composer create-project drupal/cms
+ddev add-on get ddev/ddev-adminer
 ```
 
 Commands once installed
-
 ```
 ddev drush uli
 ddev start #to spin up the project.
