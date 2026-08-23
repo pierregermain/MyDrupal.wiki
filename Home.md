@@ -36,6 +36,7 @@ When installing ddev with drupal, if you get 403 error have a look at your docro
 ```
 brew update && brew upgrade ddev/ddev/ddev
 mkdir d11cms && cd d11cms
+ddev config --project-type=drupal11 --docroot=web
 dddev start
 ddev composer create-project drupal/cms
 ddev add-on get ddev/ddev-adminer
