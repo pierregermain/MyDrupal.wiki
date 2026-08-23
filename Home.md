@@ -40,6 +40,7 @@ ddev config --project-type=drupal11 --docroot=web
 dddev start
 ddev composer create-project drupal/cms
 ddev add-on get ddev/ddev-adminer
+ddev launch
 ```
 
 Commands once installed
